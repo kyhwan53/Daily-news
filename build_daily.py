@@ -23,9 +23,11 @@ from pathlib import Path
 import indicators
 import cards
 import news_english
+import blogs
+import plant
 import portfolio
 import reports
-from sources import ARTICLES, BASE_URL, FEED_DAYS, MAX_MINUTES, MEETINGS, RECIPIENT, REPORTS, SCHEDULE, SOURCES
+from sources import ARTICLES, BASE_URL, FEED_DAYS, MAX_MINUTES, BLOGS, MEETINGS, PLANT, RECIPIENT, REPORTS, SCHEDULE, SOURCES
 
 ROOT = Path(__file__).parent
 STATE = ROOT / "state.json"
@@ -239,7 +241,7 @@ def build_articles(day, state):
 
 
 def render_email(queue, articles, day, markets_html="", reports_html="", cards_html="", weekly_html="", global_html="",
-                 portfolio_html="", earnings_html=""):
+                 portfolio_html="", earnings_html="", plant_html="", blogs_html=""):
     total = sum(e["minutes"] or 0 for e in queue)
     card = "background:#fff;border:1px solid #e3e6ea;border-radius:10px;padding:14px 16px;margin:0 0 10px"
     tag = "display:inline-block;font-size:11px;font-weight:600;color:#fff;background:#2f6fed;border-radius:4px;padding:2px 7px"
@@ -271,6 +273,8 @@ def render_email(queue, articles, day, markets_html="", reports_html="", cards_h
         return (f"<div style='font-size:15px;font-weight:700;color:#fff;background:{color};border-radius:8px;"
                 f"padding:8px 14px;margin:26px 0 4px'>{text}</div>")
     study = banner("STUDY · 영어·일본어 공부", "#2f6fed") + english_article + cards_html if (english_article or cards_html) else ""
+    plant_block = (banner("PLANT · 플랜트 엔지니어링", "#0f766e") + plant_html) if plant_html else ""
+    blog_block = (banner("BLOGS · 구독 블로그", "#92400e") + blogs_html) if blogs_html else ""
     economy = (banner("ECONOMY · 경제", "#1f2937") + global_html + reports_html + markets_html + earnings_html) if (
         global_html or reports_html or markets_html or earnings_html) else ""
     return (
@@ -284,7 +288,9 @@ def render_email(queue, articles, day, markets_html="", reports_html="", cards_h
         + "<div style='font-size:12px;font-weight:700;letter-spacing:.06em;color:#6b7280;margin:16px 0 6px'>READ</div>"
         f"{read or '<div style=color:#6b7280>No new articles today.</div>'}"
         f"{study}"
+        f"{plant_block}"
         f"{economy}"
+        f"{blog_block}"
         f"{portfolio_html}"
         "<div style='font-size:12px;color:#6b7280;margin-top:14px;line-height:1.5'>"
         "Tip: while reading, note 3 phrases you could reuse in a meeting or presentation.</div></div>"
@@ -355,10 +361,13 @@ def main():
     global_html = indicators.render_global(markets, reports.render(korea, "overnight"))
     parts = (queue, articles, day, indicators.render(markets), reports.render(korea), cards_html, weekly_html, global_html)
     earnings_html = indicators.render_earnings(markets)
-    html = render_email(*parts, earnings_html=earnings_html)
+    plant_html = cards.render_water(day) + (plant.render(plant.pick(day, state, PLANT)) if PLANT else "")
+    blogs_html = blogs.render(blogs.pick(day, state, BLOGS)) if BLOGS else ""
+    html = render_email(*parts, earnings_html=earnings_html, plant_html=plant_html, blogs_html=blogs_html)
     # Portfolio buy candidates go only into the owner's copy (never to EXTRA_RECIPIENTS, never printed: public repo)
     mine_html = portfolio.render(portfolio.load(day))
-    html_me = render_email(*parts, portfolio_html=mine_html, earnings_html=earnings_html) if mine_html else html
+    html_me = (render_email(*parts, portfolio_html=mine_html, earnings_html=earnings_html, plant_html=plant_html,
+                          blogs_html=blogs_html) if mine_html else html)
     print(f"  portfolio section: {'included (owner only)' if mine_html else 'none'}")
     OUT.mkdir(exist_ok=True)
     (OUT / "email.html").write_text(html_me, encoding="utf-8")

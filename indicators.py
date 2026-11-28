@@ -149,6 +149,16 @@ def _bok_rate():
     return None
 
 
+BOK_SCHEDULE = "https://www.bok.or.kr/portal/singl/crncyPolicyDrcMtg/listYear.do?mtgSe=A&menuNo=200755&pYear={}"
+
+
+def bok_meetings(year):
+    """Rate-decision dates ('YYYY-MM-DD') the BOK has published for `year` (empty until it announces them)."""
+    html = _get(BOK_SCHEDULE.format(year))
+    text = re.sub(r"\s+", " ", unescape(re.sub(r"<[^>]+>", " ", re.sub(r"<script.*?</script>|<style.*?</style>", " ", html, flags=re.S))))
+    return [f"{year}-{m}-{d}" for m, d in re.findall(r"(\d{2})월 (\d{2})일\([월화수목금토일]\)", text)]
+
+
 def central_banks(day, meetings=None):
     """Fed target range + EFFR (NY Fed) and the BOK base rate from its latest decision; next meetings from config."""
     meetings = meetings or {}
@@ -164,10 +174,18 @@ def central_banks(day, meetings=None):
             out["bok"] = bok
     except Exception as e:  # noqa: BLE001
         print(f"  (bok rate failed: {e})")
-    for key, dates in (("fed", meetings.get("fomc", [])), ("bok", meetings.get("bok", []))):
-        nxt = next((d for d in sorted(dates) if date.fromisoformat(d) >= day), None)
-        if key in out and nxt:
-            out[key]["next"] = nxt
+    bok_dates = list(meetings.get("bok", []))
+    try:
+        for year in (day.year, day.year + 1):
+            bok_dates += bok_meetings(year)
+            if any(date.fromisoformat(d) >= day for d in bok_dates):
+                break
+    except Exception as e:  # noqa: BLE001 - fall back to the dates in config
+        print(f"  (bok schedule failed: {e})")
+    for key, dates in (("fed", meetings.get("fomc", [])), ("bok", bok_dates)):
+        nxt = next((d for d in sorted(set(dates)) if date.fromisoformat(d) >= day), None)
+        if key in out:
+            out[key]["next"] = nxt   # None = not announced yet
     if not out:
         raise RuntimeError("no central bank data")
     return out
@@ -193,7 +211,7 @@ def headlines(day):
     return out
 
 
-EARNINGS_MIN_CAP = 20e9   # only companies worth $20B+ (the ones that move the index)
+EARNINGS_MIN_CAP = 100e9   # only companies worth $100B+ (the ones that move the index)
 EARNINGS_PER_DAY = 8
 EARNINGS_TIME = {"time-pre-market": "장 전 · 한국 밤", "time-after-hours": "장 마감 후 · 한국 다음 날 새벽"}
 WEEK_KO = "월화수목금토일"
@@ -280,35 +298,26 @@ def _md(d):
 
 
 def render_global(data, overnight_html=""):
-    """Overnight US recap, world indices, commodities & risk, central banks, economy headlines."""
+    """Overnight US recap, next central-bank decision dates, economy headlines (world indices and commodities are
+    still fetched for the Sunday weekly chart but not shown daily)."""
     card = "background:#fff;border:1px solid #e3e6ea;border-radius:10px;padding:12px 16px;margin:0 0 10px"
     head = "font-size:12px;font-weight:700;letter-spacing:.06em;color:#6b7280;margin:16px 0 6px"
     parts = [overnight_html]
-    for key, title in (("world", "WORLD MARKETS"), ("commodities", "COMMODITIES & RISK")):
-        if data.get(key):
-            asof, rows = data[key]
-            body = "".join(
-                f"<tr><td style='padding:3px 0'>{escape(n)}</td><td style='text-align:right;font-weight:600'>{escape(v)}</td>"
-                f"<td style='text-align:right;padding-left:12px;font-size:13px'>{_arrow(d, u)}</td></tr>"
-                for n, v, d, u in rows
-            )
-            parts.append(f"<div style='{head}'>{title}</div><div style='{card}'><table style='width:100%;font-size:14px'>{body}"
-                         f"<tr><td colspan=3 style='font-size:11px;color:#9ca3af'>latest close, local time (as of {escape(asof)})</td></tr></table></div>")
     banks = data.get("banks") or {}
     cells = []
     if "fed" in banks:
         f = banks["fed"]
-        cells.append(("미 연준 목표 금리", f["range"], f"실효금리 {f['effr']} ({_md(f['asof'])})"
-                      + (f"<br>다음 FOMC 결정 {_md(f['next'])} (한국은 다음 날 새벽)" if f.get("next") else "")))
+        cells.append(("미 연준 FOMC", f"다음 결정 {_md(f['next'])}" if f.get("next") else "일정 미발표",
+                      f"현재 {f['range']}" + ("<br>한국은 다음 날 새벽" if f.get("next") else "")))
     if "bok" in banks:
         b = banks["bok"]
-        cells.append(("한국은행 기준금리", b["rate"], f"최근 결정 {escape(b['decision'])}"
-                      + (f"<br>다음 회의 {_md(b['next'])}" if b.get("next") else "")))
+        cells.append(("한국은행 금통위", f"다음 결정 {_md(b['next'])}" if b.get("next") else "일정 미발표",
+                      f"현재 {escape(b['rate'])} (최근 {escape(b['decision'])})" + ("" if b.get("next") else "<br>한국은행이 다음 일정을 아직 공표하지 않음")))
     if cells:
         tds = "".join(f"<td style='vertical-align:top;padding:4px 10px 4px 0;width:50%'><div style='font-size:12px;color:#6b7280'>{escape(t)}</div>"
-                      f"<div style='font-size:18px;font-weight:700'>{escape(v)}</div><div style='font-size:12px;color:#6b7280'>{sub}</div></td>"
+                      f"<div style='font-size:17px;font-weight:700'>{escape(v)}</div><div style='font-size:12px;color:#6b7280'>{sub}</div></td>"
                       for t, v, sub in cells)
-        parts.append(f"<div style='{head}'>CENTRAL BANKS</div><div style='{card}'><table style='width:100%'><tr>{tds}</tr></table></div>")
+        parts.append(f"<div style='{head}'>NEXT RATE DECISIONS · 다음 금리 결정</div><div style='{card}'><table style='width:100%'><tr>{tds}</tr></table></div>")
     if data.get("headlines"):
         lis = "".join(f"<li style='margin:0 0 5px'><a style='color:#111;text-decoration:none' href='{escape(link)}'>{escape(t)}</a>"
                       f" <span style='color:#6b7280;font-size:12px'>· {escape(label)}</span></li>" for label, t, link in data["headlines"])
@@ -368,4 +377,4 @@ def render_earnings(data):
         blocks += (f"<div style='font-size:13px;font-weight:700;margin:6px 0 2px'>{us.month}/{us.day} ({WEEK_KO[us.weekday()]}) 미국</div>"
                    f"<table style='width:100%;font-size:14px;border-collapse:collapse'>{lines}</table>")
     return (f"<div style='{head}'>EARNINGS · 미국 주요 기업 실적 발표</div><div style='{card}'>{blocks}"
-            "<div style='font-size:11px;color:#9ca3af;margin-top:6px'>시가총액 $20B 이상, 날짜는 미국 기준</div></div>")
+            "<div style='font-size:11px;color:#9ca3af;margin-top:6px'>시가총액 $100B 이상, 날짜는 미국 기준</div></div>")

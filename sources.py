@@ -68,6 +68,8 @@ def load():
         "base_url": st.get("base_url", ""),
         "cards_start": st.get("cards_start", "2026-11-05"),
         "meetings": cfg.get("central_banks", {}),
+        "plant": cfg.get("plant", {}),
+        "blogs": cfg.get("blog", []),
     }
 
 
@@ -82,6 +84,8 @@ RECIPIENT = _cfg["recipient"]
 BASE_URL = _cfg["base_url"]
 CARDS_START = _cfg["cards_start"]
 MEETINGS = _cfg["meetings"]
+PLANT = _cfg["plant"]
+BLOGS = _cfg["blogs"]
 ESTATE = _cfg["estate"]
 ESTATE_SETTINGS = _cfg["estate_settings"]
 ESTATE_DEALS = _cfg["estate_deals"]

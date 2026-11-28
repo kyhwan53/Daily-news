@@ -15,13 +15,15 @@ from pathlib import Path
 from urllib.parse import quote
 
 from indicators import COMMODITIES, WORLD
-from sources import BASE_URL, CARDS_START
+from sources import BASE_URL, CARDS_START, PLANT
 
 CONTENT = Path(__file__).parent / "content"
 KANA_PER_DAY = 3
 
 with open(CONTENT / "business_english.toml", "rb") as f:
     PHRASES = tomllib.load(f)["phrase"]
+with open(CONTENT / "water_plant.toml", "rb") as f:
+    WATER_CARDS = tomllib.load(f)["card"]
 with open(CONTENT / "japanese.toml", "rb") as f:
     _jp = tomllib.load(f)
 KANA = [("히라가나", k, r) for k, r in _jp["hiragana"]] + [("가타카나", k, r) for k, r in _jp["katakana"]]
@@ -153,6 +155,27 @@ def _youglish(en):
 
 def _translate(jp):
     return f"https://translate.google.com/?sl=ja&tl=ko&op=translate&text={quote(jp)}"
+
+
+def water_card(day):
+    """(card, number, total): one water-plant basics card a day, from CARDS_START, wrapping around."""
+    i = max((day - date.fromisoformat(PLANT.get("cards_start", CARDS_START))).days, 0) % len(WATER_CARDS)
+    return WATER_CARDS[i], i + 1, len(WATER_CARDS)
+
+
+def render_water(day):
+    c, i, total = water_card(day)
+    items = "".join(f"<li style='margin:0 0 4px'>{escape(x)}</li>" for x in c["lines"])
+    tag = "display:inline-block;font-size:11px;font-weight:600;color:#fff;background:#115e59;border-radius:4px;padding:2px 7px"
+    return (
+        f"<div style='{CARD};border-color:#99d5cf;background:#f3fbfa'>"
+        f"<span style='{tag}'>수처리 기초 {i}/{total} · {escape(c['tag'])}</span>"
+        f"<div style='font-size:17px;font-weight:700;margin:8px 0 0'>{escape(c['title'])}</div>"
+        f"<div style='font-size:12px;color:#6b7280;margin:0 0 6px'>{escape(c['en'])}</div>"
+        f"<ul style='font-size:13.5px;color:#374151;line-height:1.55;margin:0;padding-left:18px'>{items}</ul>"
+        f"<div style='font-size:13px;color:#115e59;margin-top:8px'><b>현장 체크</b> · {escape(c['check'])}</div>"
+        "<div style='font-size:11px;color:#9ca3af;margin-top:6px'>숫자는 통상 범위의 참고값입니다. 설계에는 최신 기준서와 시방서가 우선입니다.</div></div>"
+    )
 
 
 def render_english(p):
