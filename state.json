@@ -1313,7 +1313,8 @@
     "2026-11-27": [],
     "2026-11-28": [],
     "2026-11-29": [],
-    "2026-11-30": []
+    "2026-11-30": [],
+    "2026-12-01": []
   },
   "articles": {
     "2026-10-11": [
@@ -2346,6 +2347,32 @@
         "link": "https://www.theguardian.com/environment/2026/nov/29/blue-planet-fund-honouring-david-attenborough-appears-cut",
         "summary": "Campaigners say drop in climate finance calls into question UK goal of protecting 30% of land and sea by 2030 A fund set up after Sir David Attenborough’s revelations of marine pollution shocked the UK appears to be facing a £200m cut, the …"
       }
+    ],
+    "2026-12-01": [
+      {
+        "label": "BBC World",
+        "section": "top",
+        "guid": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo#0",
+        "title": "Spain's right wing seeks coalition as PM resigns as party leader over election loss",
+        "link": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss",
+        "summary": "Alberto Núñez Feijóo's People's Party can command a majority in Spain if it works with the anti-immigration Vox."
+      },
+      {
+        "label": "Guardian Business",
+        "section": "business",
+        "guid": "https://www.theguardian.com/technology/2026/nov/30/nvidia-jensen-huang-house-panels",
+        "title": "Nvidia’s Jensen Huang to face House questioning after affair with alleged Chinese spy",
+        "link": "https://www.theguardian.com/technology/2026/nov/30/nvidia-jensen-huang-house-panels",
+        "summary": "Nvidia CEO to answer questions from three House panels about chip smuggling to China, among other related topics Jensen Huang , the recently reinstated CEO of Nvidia , is set to face questions from lawmakers this week about his ties to a wo…"
+      },
+      {
+        "label": "NPR Climate",
+        "section": "environment",
+        "guid": "https://www.npr.org/2026/11/29/nx-s1-6057169/storms-post-thanksgiving-holiday-travel-weather",
+        "title": "Storms expected to affect travel for some as millions head home after Thanksgiving",
+        "link": "https://www.npr.org/2026/11/29/nx-s1-6057169/storms-post-thanksgiving-holiday-travel-weather",
+        "summary": "Stormy weather is forecast for one of the busiest periods of the year for travel, with the TSA saying it will screen three million people at U.S. airports on Sunday alone."
+      }
     ]
   },
   "articles_used": [
@@ -2367,6 +2394,7 @@
     "https://www.bbc.co.uk/news/articles/ckregdgnl0xpo#0",
     "https://www.bbc.co.uk/news/articles/cm4g1zrl2nrqo#0",
     "https://www.bbc.co.uk/news/articles/cmewv2kzq2e5o#3",
+    "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo#0",
     "https://www.bbc.co.uk/news/articles/cmlyd76kyx44o#0",
     "https://www.bbc.co.uk/news/articles/cmn04705rd8jo#0",
     "https://www.bbc.co.uk/news/articles/cmn06w5x9g25o#0",
@@ -2426,6 +2454,7 @@
     "https://www.npr.org/2026/11/27/nx-s1-6047460/record-spending-expected-on-black-friday",
     "https://www.npr.org/2026/11/27/nx-s1-6054884/thanksgiving-weather-black-friday",
     "https://www.npr.org/2026/11/29/nx-s1-6054115/whats-behind-the-recent-stock-market-swings-and-whats-coming-next",
+    "https://www.npr.org/2026/11/29/nx-s1-6057169/storms-post-thanksgiving-holiday-travel-weather",
     "https://www.npr.org/sections/planet-money/2026/10/09/nx-s1-5995606/why-american-investors-love-european-defense-startups",
     "https://www.npr.org/sections/planet-money/2026/10/16/nx-s1-6001828/what-this-bankruptcy-says-about-ai-startups",
     "https://www.npr.org/sections/planet-money/2026/11/02/g-s1-151009/two-economists-studied-californias-billionaire-tax-they-reached-wildly-different-conclusions",
@@ -2464,6 +2493,7 @@
     "https://www.theguardian.com/technology/2026/nov/16/trump-backs-calls-for-reinstatement-of-jensen-huang-as-nvidia-ceo",
     "https://www.theguardian.com/technology/2026/nov/24/donald-trump-nvidia-stock-jensen-huang-stock-market",
     "https://www.theguardian.com/technology/2026/nov/24/nvidia-staff-what-do-you-think-jensen-huang-return-chief-executive",
+    "https://www.theguardian.com/technology/2026/nov/30/nvidia-jensen-huang-house-panels",
     "https://www.theguardian.com/technology/2026/oct/26/iphone-duo-owners-cracks-apple-first-foldable-handset",
     "https://www.theguardian.com/technology/live/2026/nov/13/microsoft-outage-down-today-live-update-outlook-teams-365-when-fixed-latest-status-cause-news",
     "https://www.theguardian.com/us-news/2026/nov/25/trump-new-china-tariffs-europe",
@@ -2495,6 +2525,14 @@
       {
         "title": "OPEC Meetings",
         "country": "All",
+        "date": "2026-11-29T06:15:00-05:00",
+        "impact": "Medium",
+        "forecast": "",
+        "previous": ""
+      },
+      {
+        "title": "Spanish Parliamentary Election",
+        "country": "EUR",
         "date": "2026-11-29T06:15:00-05:00",
         "impact": "Medium",
         "forecast": "",
@@ -2647,7 +2685,7 @@
       {
         "title": "Net Lending to Individuals m/m",
         "country": "GBP",
-        "date": "2026-11-30T04:30:00-05:00",
+        "date": "2026-11-30T04:32:00-05:00",
         "impact": "Low",
         "forecast": "5.6B",
         "previous": "5.8B"
@@ -2705,7 +2743,7 @@
         "country": "JPY",
         "date": "2026-11-30T18:50:00-05:00",
         "impact": "Low",
-        "forecast": "4.3%",
+        "forecast": "4.2%",
         "previous": "1.6%"
       },
       {
@@ -2713,7 +2751,7 @@
         "country": "GBP",
         "date": "2026-11-30T19:01:00-05:00",
         "impact": "Low",
-        "forecast": "2.4%",
+        "forecast": "2.3%",
         "previous": "2.1%"
       },
       {
@@ -2721,7 +2759,7 @@
         "country": "AUD",
         "date": "2026-11-30T19:30:00-05:00",
         "impact": "Low",
-        "forecast": "-3.7%",
+        "forecast": "-3.8%",
         "previous": "5.1%"
       },
       {
@@ -2729,7 +2767,7 @@
         "country": "AUD",
         "date": "2026-11-30T19:30:00-05:00",
         "impact": "Low",
-        "forecast": "-25.2B",
+        "forecast": "-25.5B",
         "previous": "-27.2B"
       },
       {
@@ -2745,7 +2783,7 @@
         "country": "CNY",
         "date": "2026-11-30T20:45:00-05:00",
         "impact": "Low",
-        "forecast": "51.5",
+        "forecast": "51.4",
         "previous": "52.0"
       },
       {
@@ -2769,7 +2807,7 @@
         "country": "CHF",
         "date": "2026-12-01T02:30:00-05:00",
         "impact": "Low",
-        "forecast": "1.3%",
+        "forecast": "1.8%",
         "previous": "1.6%"
       },
       {
@@ -2793,7 +2831,7 @@
         "country": "CHF",
         "date": "2026-12-01T03:30:00-05:00",
         "impact": "Low",
-        "forecast": "56.4",
+        "forecast": "56.2",
         "previous": "56.7"
       },
       {
@@ -2801,7 +2839,7 @@
         "country": "EUR",
         "date": "2026-12-01T03:45:00-05:00",
         "impact": "Low",
-        "forecast": "49.9",
+        "forecast": "50.0",
         "previous": "49.4"
       },
       {
@@ -2809,7 +2847,7 @@
         "country": "EUR",
         "date": "2026-12-01T03:50:00-05:00",
         "impact": "Low",
-        "forecast": "48.0",
+        "forecast": "47.9",
         "previous": "47.9"
       },
       {
@@ -2889,7 +2927,7 @@
         "country": "USD",
         "date": "2026-12-01T10:00:00-05:00",
         "impact": "Medium",
-        "forecast": "55.2",
+        "forecast": "55.0",
         "previous": "55.5"
       },
       {
@@ -2897,7 +2935,7 @@
         "country": "USD",
         "date": "2026-12-01T10:00:00-05:00",
         "impact": "Medium",
-        "forecast": "7.49M",
+        "forecast": "7.44M",
         "previous": "7.52M"
       },
       {
@@ -2905,7 +2943,7 @@
         "country": "USD",
         "date": "2026-12-01T10:00:00-05:00",
         "impact": "Low",
-        "forecast": "0.8%",
+        "forecast": "0.7%",
         "previous": "-1.9%"
       },
       {
@@ -2921,7 +2959,7 @@
         "country": "USD",
         "date": "2026-12-01T10:00:00-05:00",
         "impact": "Low",
-        "forecast": "71.1",
+        "forecast": "71.4",
         "previous": "75.2"
       },
       {
@@ -2937,7 +2975,7 @@
         "country": "USD",
         "date": "2026-12-01T10:15:00-05:00",
         "impact": "Low",
-        "forecast": "15.7M",
+        "forecast": "15.8M",
         "previous": "15.5M"
       },
       {
@@ -2969,7 +3007,7 @@
         "country": "NZD",
         "date": "2026-12-01T16:45:00-05:00",
         "impact": "Low",
-        "forecast": "3.5%",
+        "forecast": "3.1%",
         "previous": "-9.0%"
       },
       {
@@ -2993,7 +3031,7 @@
         "country": "JPY",
         "date": "2026-12-02T00:00:00-05:00",
         "impact": "Low",
-        "forecast": "34.7",
+        "forecast": "34.6",
         "previous": "35.0"
       },
       {
@@ -3001,7 +3039,7 @@
         "country": "CHF",
         "date": "2026-12-02T02:30:00-05:00",
         "impact": "High",
-        "forecast": "-0.3%",
+        "forecast": "-0.2%",
         "previous": "0.2%"
       },
       {
@@ -3017,7 +3055,7 @@
         "country": "EUR",
         "date": "2026-12-02T03:00:00-05:00",
         "impact": "Low",
-        "forecast": "-4.8K",
+        "forecast": "14.2K",
         "previous": "43.1K"
       },
       {
@@ -3081,7 +3119,7 @@
         "country": "AUD",
         "date": "2026-12-02T19:30:00-05:00",
         "impact": "Low",
-        "forecast": "1.52B",
+        "forecast": "1.55B",
         "previous": "2.83B"
       },
       {
@@ -3089,7 +3127,7 @@
         "country": "CNY",
         "date": "2026-12-02T20:45:00-05:00",
         "impact": "Low",
-        "forecast": "50.5",
+        "forecast": "50.7",
         "previous": "50.8"
       },
       {
@@ -3105,7 +3143,7 @@
         "country": "EUR",
         "date": "2026-12-03T03:15:00-05:00",
         "impact": "Low",
-        "forecast": "56.0",
+        "forecast": "56.1",
         "previous": "57.2"
       },
       {
@@ -3113,7 +3151,7 @@
         "country": "EUR",
         "date": "2026-12-03T03:45:00-05:00",
         "impact": "Low",
-        "forecast": "51.6",
+        "forecast": "51.8",
         "previous": "52.0"
       },
       {
@@ -3161,7 +3199,7 @@
         "country": "EUR",
         "date": "2026-12-03T05:00:00-05:00",
         "impact": "Low",
-        "forecast": "1.4%",
+        "forecast": "1.5%",
         "previous": "2.5%"
       },
       {
@@ -3185,7 +3223,7 @@
         "country": "CAD",
         "date": "2026-12-03T08:30:00-05:00",
         "impact": "Low",
-        "forecast": "1.1%",
+        "forecast": "-0.3%",
         "previous": "1.0%"
       },
       {
@@ -3193,7 +3231,7 @@
         "country": "USD",
         "date": "2026-12-03T08:30:00-05:00",
         "impact": "Low",
-        "forecast": "188K",
+        "forecast": "190K",
         "previous": "189K"
       },
       {
@@ -3201,7 +3239,7 @@
         "country": "USD",
         "date": "2026-12-03T09:45:00-05:00",
         "impact": "Low",
-        "forecast": "54.7",
+        "forecast": "54.8",
         "previous": "54.7"
       },
       {
@@ -3233,7 +3271,7 @@
         "country": "EUR",
         "date": "2026-12-04T02:45:00-05:00",
         "impact": "Low",
-        "forecast": "0.3%",
+        "forecast": "0.2%",
         "previous": "-0.5%"
       },
       {
@@ -3241,7 +3279,7 @@
         "country": "GBP",
         "date": "2026-12-04T04:30:00-05:00",
         "impact": "Low",
-        "forecast": "44.3",
+        "forecast": "44.2",
         "previous": "43.6"
       },
       {
@@ -3257,7 +3295,7 @@
         "country": "EUR",
         "date": "2026-12-04T05:00:00-05:00",
         "impact": "Low",
-        "forecast": "0.4%",
+        "forecast": "0.3%",
         "previous": "-0.7%"
       },
       {
@@ -3265,7 +3303,7 @@
         "country": "CAD",
         "date": "2026-12-04T08:30:00-05:00",
         "impact": "High",
-        "forecast": "20.3K",
+        "forecast": "19.2K",
         "previous": "-4.7K"
       },
       {
@@ -3289,7 +3327,7 @@
         "country": "USD",
         "date": "2026-12-04T08:30:00-05:00",
         "impact": "High",
-        "forecast": "92K",
+        "forecast": "94K",
         "previous": "165K"
       },
       {
@@ -3299,6 +3337,14 @@
         "impact": "High",
         "forecast": "4.1%",
         "previous": "4.1%"
+      },
+      {
+        "title": "German Buba President Nagel Speaks",
+        "country": "EUR",
+        "date": "2026-12-04T09:30:00-05:00",
+        "impact": "Low",
+        "forecast": "",
+        "previous": ""
       },
       {
         "title": "Ivey PMI",
@@ -3313,7 +3359,7 @@
         "country": "USD",
         "date": "2026-12-04T10:00:00-05:00",
         "impact": "Medium",
-        "forecast": "53.1",
+        "forecast": "53.4",
         "previous": "51.0"
       },
       {
@@ -3323,65 +3369,10 @@
         "impact": "Medium",
         "forecast": "",
         "previous": "4.3%"
-      },
-      {
-        "title": "German Buba President Nagel Speaks",
-        "country": "EUR",
-        "date": "2026-12-04T10:30:00-05:00",
-        "impact": "Low",
-        "forecast": "",
-        "previous": ""
       }
     ]
   },
   "reports": {
-    "2026-11-17": [
-      {
-        "label": "밤사이 미국 시장",
-        "slot": "overnight",
-        "summary": [
-          "AI 제국의 설계자 젠슨 황의 전격 퇴진에 성장 핵심주 엔비디아가 흔들렸지만, 경쟁사 AMD·브로드컴이 반사이익을 누리며 AI 거래의 지형이 재편된 하루였습니다.",
-          "여기에 연준의 추가 금리인상 우려가 국채금리를 밀어올리며 안전자산인 금마저 3% 넘게 밀렸습니다."
-        ],
-        "date": "2026-11-16",
-        "guid": "naver:market:38176",
-        "title": "유안타 AI 미국 주식시장 마감 시황 (26.11.13)",
-        "link": "https://stock.naver.com/research/market/38176",
-        "by": "유안타증권"
-      },
-      {
-        "label": "증권사 경제분석",
-        "slot": "",
-        "summary": [
-          "주간 동향: 미 연준 추가 긴축우려 강화로 달러 강세",
-          "미국 10월 소비자물가와 생산자물가 발표이후 미 연준의 금리인상 우려가 강화되면서 달러화는 전주대비 1% 이상 상승함.",
-          "유로화는 양호한 3분기 성장률 발표에도 불구하고 미 연준의 금리인상 기조 강화 우려로 전주대비 1% 넘는 약세를 보임",
-          "달러-엔 환율이 재차 160엔 수준에 육박한 가운데 일본 정부의 추가 시장 개입 우려 경계감으로 159엔대에서 눈치보기 장세를 보임",
-          "위안화도 약보합세를 보임."
-        ],
-        "date": "2026-11-16",
-        "guid": "naver:economy:14034",
-        "title": "다시 강화된 달러와 미 국채 금리간 상관관계",
-        "link": "https://stock.naver.com/research/economy/14034",
-        "by": "iM증권"
-      },
-      {
-        "label": "증권사 투자전략",
-        "slot": "",
-        "summary": [
-          "RISE 미국 초대형주 TOP10: 미국 증시의 시가총액 상위 10개 종목으로 구성하는 패시브 ETF이다.",
-          "AI와 반도체, 클라우드, 플랫폼 등 주요 산업을 주도하는 대형기업들의 성장 기회를 반영하되, 특정 테마의 키워드나 고정된 기업 명단을 기준으로 종목을 선정하지 않는다.",
-          "미국 증시에 상장된 보통주와 ADR 가운데 최근 3개월 평균 거래대금이 100만달러 이상의 조건을 충족하는 종목들을 투자 대상 유니버스로 설정한다.",
-          "개별 종목의 편입 비중은 시가총액 가중방식으로 결정하고, 최대 비중은 25%의 Cap Rate을 적용하며, 상위 4개 종목의 합산 비중은 80%로 제한한다.",
-          "상장일(11/17) 기준의 포트폴리오는 NVIDIA, Apple, Alphabet, Microsoft, Amazon, SpaceX, TSMC, Meta, Broadcom, Tesla의 10개 …"
-        ],
-        "date": "2026-11-16",
-        "guid": "naver:invest:40836",
-        "title": "[New K-ETF] 미국 초대형주 TOP10",
-        "link": "https://stock.naver.com/research/invest/40836",
-        "by": "하나증권"
-      }
-    ],
     "2026-11-18": [
       {
         "label": "밤사이 미국 시장",
@@ -4065,6 +4056,54 @@
         "link": "https://www.bok.or.kr/portal/bbs/P0002353/view.do?nttId=11067182&menuNo=200433",
         "by": ""
       }
+    ],
+    "2026-12-01": [
+      {
+        "label": "밤사이 미국 시장",
+        "slot": "overnight",
+        "summary": [
+          "지난 주는 젠슨 황의 엔비디아 복귀 뉴스가 촉매가 되어 금요일 대형 반등이 터지면서, 대형·소형·기술주가 일제히 5% 이상 급등한 전면적 위험자산 랠리의 한 주였습니다.",
+          "다만 지수 급등에도 투자심리는 여전히 '극도의 공포'에 머물러, 이번 반등의 성격을 둘러싼 논쟁이 이어졌습니다.",
+          "[이번 주 키워드: 엔비디아 전환점 · 공포 속 랠리 · 고용지표 시험대]"
+        ],
+        "date": "2026-11-30",
+        "guid": "naver:market:38347",
+        "title": "유안타 AI 미국 주식시장 주간 시황 (26.11.30)",
+        "link": "https://stock.naver.com/research/market/38347",
+        "by": "유안타증권"
+      },
+      {
+        "label": "증권사 경제분석",
+        "slot": "",
+        "summary": [
+          "여전히 공급 주도인 인플레이션, 연준도 과잉 대응은 삼가는 중",
+          "월 Core PCE 물가가 +3.3%YoY 로 3 년 만의 최고치를 경신하면서 12 월 FOMC 에서 금리 인상은 사실상 확정되었다.",
+          "시장의 관심은 내년 금리 인상 경로에 집중된 상태다.",
+          "연준은 지난해 고용 악화에 대응하기 위해 금리를 75bp 인하했고, 올해 초에도 연내 1 회 정도의 추가 인하를 예상했다.",
+          "그렇다고 명색이 중앙은행인데 3%가 넘는 인플레이션에 대응을 안 할 수는 없다."
+        ],
+        "date": "2026-11-30",
+        "guid": "naver:economy:14077",
+        "title": "정점을 향해가는 강한 경제의 역설",
+        "link": "https://stock.naver.com/research/economy/14077",
+        "by": "대신증권"
+      },
+      {
+        "label": "증권사 투자전략",
+        "slot": "",
+        "summary": [
+          "AI 투자심리 위축과 추가 긴축 부담, 글로벌 위험자산 동반 약세",
+          "11월 글로벌 증시는 미국 중간선거 이후 AI 데이터센터 규제 우려와 엔비디아 경영 불확실성, 연준의 추가 긴축 경계감이 맞물리며 전반적인 약세.",
+          "미국 증시는 AI 투자 규제 우려로 하락한 가운데, 젠슨 황의 CEO 사임과 대중국 반도체 수출규제 불확실성까지 가세하며 낙폭 확대.",
+          "원자재 시장에서는 국제 유가와 산업 금속 약세가 뚜렷.",
+          "통화 시장에서는 달러화가 연준의 추가 긴축 기대와 안전자산 선호심리 강화에 힘입어 강세 전개."
+        ],
+        "date": "2026-11-30",
+        "guid": "naver:invest:41002",
+        "title": "조정의 끝자락! 젠슨 황, FOMC, 마이크론을 넘어 정상화로... 27년 KOSPI Band 4,300 ~ 7,500p로 하향, 상고하저 유지",
+        "link": "https://stock.naver.com/research/invest/41002",
+        "by": "대신증권"
+      }
     ]
   },
   "reports_used": [
@@ -4113,6 +4152,7 @@
     "naver:economy:14062",
     "naver:economy:14065",
     "naver:economy:14068",
+    "naver:economy:14077",
     "naver:invest:40559",
     "naver:invest:40569",
     "naver:invest:40571",
@@ -4150,6 +4190,7 @@
     "naver:invest:40958",
     "naver:invest:40960",
     "naver:invest:40971",
+    "naver:invest:41002",
     "naver:market:38041",
     "naver:market:38056",
     "naver:market:38069",
@@ -4175,10 +4216,10 @@
     "naver:market:38299",
     "naver:market:38311",
     "naver:market:38325",
-    "naver:market:38328"
+    "naver:market:38328",
+    "naver:market:38347"
   ],
   "sent": [
-    "2026-11-17",
     "2026-11-18",
     "2026-11-19",
     "2026-11-20",
@@ -4191,33 +4232,10 @@
     "2026-11-27",
     "2026-11-28",
     "2026-11-29",
-    "2026-11-30"
+    "2026-11-30",
+    "2026-12-01"
   ],
   "markets_history": {
-    "2026-11-10": {
-      "KOSPI": "5,018.85",
-      "KOSDAQ": "638.97",
-      "KR 3Y": "3.63%",
-      "US 2Y": "4.56%",
-      "US 10Y": "4.88%",
-      "US 30Y": "5.26%",
-      "10Y-2Y spread": "+32bp",
-      "USD/KRW": "1,346.8",
-      "USD/JPY": "157.95",
-      "USD/EUR": "0.8934",
-      "S&P 500": "7,549.83",
-      "나스닥": "25,253.14",
-      "다우": "52,389.93",
-      "유로스톡스 50": "6,290.45",
-      "니케이 225": "58,775.50",
-      "상해종합": "3,660.79",
-      "항셍": "24,448.95",
-      "WTI": "$86.87",
-      "브렌트유": "$92.67",
-      "금": "$4,149.20",
-      "구리 (경기 선행)": "$6.3740",
-      "VIX (공포 지수)": "19.90"
-    },
     "2026-11-11": {
       "KOSPI": "5,239.13",
       "KOSDAQ": "667.61",
@@ -4697,6 +4715,30 @@
       "금": "$3,639.60",
       "구리 (경기 선행)": "$5.5170",
       "VIX (공포 지수)": "23.81"
+    },
+    "2026-12-01": {
+      "KOSPI": "5,221.17",
+      "KOSDAQ": "736.55",
+      "KR 3Y": "3.67%",
+      "US 2Y": "4.69%",
+      "US 10Y": "4.94%",
+      "US 30Y": "5.33%",
+      "10Y-2Y spread": "+25bp",
+      "USD/KRW": "1,330.9",
+      "USD/JPY": "159.64",
+      "USD/EUR": "0.9179",
+      "S&P 500": "7,344.48",
+      "나스닥": "24,479.21",
+      "다우": "50,822.90",
+      "유로스톡스 50": "6,092.09",
+      "니케이 225": "60,070.75",
+      "상해종합": "3,674.49",
+      "항셍": "22,902.43",
+      "WTI": "$82.72",
+      "브렌트유": "$95.62",
+      "금": "$3,626.20",
+      "구리 (경기 선행)": "$5.4715",
+      "VIX (공포 지수)": "21.68"
     }
   },
   "estate": {
@@ -7965,6 +8007,22 @@
         "link": "https://blog.naver.com/palmarius/222630496115",
         "summary": "터보기계(turbo-machinery), 유체기계(fluid machinery), 회전기기(rotating equip.) 엄밀하게 구분하면 분명히 차이가 있지만, 모두 펌프 및 터빈을 아우르는 의미로 많이 사용된다."
       }
+    ],
+    "2026-12-01": [
+      {
+        "kind": "새 글",
+        "label": "플랜트공학",
+        "title": "발전소의 에너지 변환과 열소비율(Heat Rate)",
+        "link": "https://blog.naver.com/palmarius/224478190075",
+        "summary": "이 포스팅에서는 연료의 화학 에너지가 열, 회전, 전기로 바뀌는 네 단계와 극수로 정해지는 동기속도, 열효율과 열소비율의 환산을 설명한다. 화력발전소와 복합화력발전소는 연료의 화학 에너지를 열에너지로 바꾸고, 그 열로 터빈을 돌려 기계 에너지를 얻은 뒤, 발전기에서 회전을 전기 에너지로 바꾼다."
+      },
+      {
+        "kind": "이어 읽기",
+        "label": "공정설계",
+        "title": "화학공정 설계의 기본 개념과 제조 공정의 구성",
+        "link": "https://blog.naver.com/palmarius/224259949147",
+        "summary": "저렇게 뚝딱 해낼 수 있는 일인가 싶지만, 이후의 카프로니의 행보를 보면 공학적으로 뛰어난 사람임은 분명해보인다. 대학을 졸업한 이후 항공기 엔진과 항공기를 설계하고 제작하였고(이건 심지어 기계공학임), 세계 대전에서 사용된 폭격기 카프로니 Ca.32도 개발하였다."
+      }
     ]
   },
   "plant_pool": {
@@ -9608,6 +9666,8 @@
   "plant_seen": [
     "222630496115",
     "223867117043",
+    "224259949147",
+    "224478190075",
     "224478202374",
     "224479873309"
   ],
@@ -9702,6 +9762,25 @@
         "more": 0,
         "home": "https://blog.naver.com/juliuschun"
       }
+    ],
+    "2026-12-01": [
+      {
+        "label": "메르의 블로그",
+        "posts": [
+          {
+            "title": "일본을 보면, 재건축이 다르게 보일지도 (feat 아파트 이야기 5)",
+            "link": "https://blog.naver.com/ranto28/224498423856",
+            "category": "경제/주식/국제정세/사회"
+          },
+          {
+            "title": "올해는 산타랠리가 올까?",
+            "link": "https://blog.naver.com/ranto28/224497652697",
+            "category": "피드메이커4기(경제)"
+          }
+        ],
+        "more": 0,
+        "home": "https://blog.naver.com/ranto28"
+      }
     ]
   },
   "blogs_seen": [
@@ -9713,6 +9792,8 @@
     "https://blog.naver.com/ranto28/224495442492",
     "https://blog.naver.com/ranto28/224495991930",
     "https://blog.naver.com/ranto28/224497059172",
+    "https://blog.naver.com/ranto28/224497652697",
+    "https://blog.naver.com/ranto28/224498423856",
     "https://blog.naver.com/tosoha1/224496213240"
   ]
 }
