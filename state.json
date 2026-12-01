@@ -1314,7 +1314,8 @@
     "2026-11-28": [],
     "2026-11-29": [],
     "2026-11-30": [],
-    "2026-12-01": []
+    "2026-12-01": [],
+    "2026-12-02": []
   },
   "articles": {
     "2026-10-11": [
@@ -2373,6 +2374,32 @@
         "link": "https://www.npr.org/2026/11/29/nx-s1-6057169/storms-post-thanksgiving-holiday-travel-weather",
         "summary": "Stormy weather is forecast for one of the busiest periods of the year for travel, with the TSA saying it will screen three million people at U.S. airports on Sunday alone."
       }
+    ],
+    "2026-12-02": [
+      {
+        "label": "BBC World",
+        "section": "top",
+        "guid": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo#0",
+        "title": "China's Xi vows 'firm support' to Kim on first day of North Korean leader's state visit",
+        "link": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+        "summary": "This marks Kim's second meeting with Xi Jinping this year, after Xi's trip to Pyongyang in June."
+      },
+      {
+        "label": "BBC Business",
+        "section": "business",
+        "guid": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o#0",
+        "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+        "link": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
+        "summary": "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill."
+      },
+      {
+        "label": "Guardian Environment",
+        "section": "environment",
+        "guid": "https://www.theguardian.com/environment/2026/dec/02/global-heating-makes-current-el-nino-six-times-more-likely-and-more-intense-study-finds",
+        "title": "Global heating makes current El Niño six times more likely and more intense, study finds",
+        "link": "https://www.theguardian.com/environment/2026/dec/02/global-heating-makes-current-el-nino-six-times-more-likely-and-more-intense-study-finds",
+        "summary": "Techniques from emerging field of climate attribution science determine that ‘we’re changing something very intrinsic to the climate system’, says researcher The climate crisis has made the current El Niño six times more likely to have occu…"
+      }
     ]
   },
   "articles_used": [
@@ -2384,8 +2411,10 @@
     "https://www.bbc.co.uk/news/articles/c6ly5w40eg07o#0",
     "https://www.bbc.co.uk/news/articles/c6n49w1r2zxjo#3",
     "https://www.bbc.co.uk/news/articles/c6qj5dl29zqro#0",
+    "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo#0",
     "https://www.bbc.co.uk/news/articles/c804wzp20ddvo#0",
     "https://www.bbc.co.uk/news/articles/c9p8gz7zx4peo#0",
+    "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o#0",
     "https://www.bbc.co.uk/news/articles/ck20v651473qo#3",
     "https://www.bbc.co.uk/news/articles/ck79py02p1jlo#0",
     "https://www.bbc.co.uk/news/articles/ckd71ypy9e8eo#0",
@@ -2468,6 +2497,7 @@
     "https://www.theguardian.com/business/nils-pratley-on-finance/2026/oct/14/the-uk-energy-secretary-is-flirting-with-a-bad-idea-for-bills-the-rising-block-tariff",
     "https://www.theguardian.com/business/nils-pratley-on-finance/2026/oct/29/hold-your-nose-125bn-subsidy-rolls-royces-engine-justified-budget",
     "https://www.theguardian.com/commentisfree/2026/nov/04/the-guardian-view-on-eu-made-in-europe-rules-a-fatal-blow-to-brexiter-delusions",
+    "https://www.theguardian.com/environment/2026/dec/02/global-heating-makes-current-el-nino-six-times-more-likely-and-more-intense-study-finds",
     "https://www.theguardian.com/environment/2026/nov/06/uk-dairy-farmers-face-squeeze-as-milk-processor-cuts-prices",
     "https://www.theguardian.com/environment/2026/nov/10/leadbeaters-possum-victoria-endangered-species-australia-wildlife-conservation-haining-farm",
     "https://www.theguardian.com/environment/2026/nov/15/el-nino-cop31-turkey-climate",
@@ -2907,6 +2937,14 @@
         "previous": ""
       },
       {
+        "title": "GDT Price Index",
+        "country": "NZD",
+        "date": "2026-12-01T09:13:00-05:00",
+        "impact": "Low",
+        "forecast": "",
+        "previous": "0.0%"
+      },
+      {
         "title": "Manufacturing PMI",
         "country": "CAD",
         "date": "2026-12-01T09:30:00-05:00",
@@ -2965,7 +3003,7 @@
       {
         "title": "RCM/TIPP Economic Optimism",
         "country": "USD",
-        "date": "2026-12-01T10:10:00-05:00",
+        "date": "2026-12-01T10:02:00-05:00",
         "impact": "Low",
         "forecast": "49.3",
         "previous": "48.5"
@@ -2977,14 +3015,6 @@
         "impact": "Low",
         "forecast": "15.8M",
         "previous": "15.5M"
-      },
-      {
-        "title": "GDT Price Index",
-        "country": "NZD",
-        "date": "2026-12-01T10:50:00-05:00",
-        "impact": "Low",
-        "forecast": "",
-        "previous": "0.0%"
       },
       {
         "title": "API Weekly Statistical Bulletin",
@@ -3103,7 +3133,7 @@
         "country": "USD",
         "date": "2026-12-02T10:30:00-05:00",
         "impact": "Low",
-        "forecast": "",
+        "forecast": "1.0M",
         "previous": "1.1M"
       },
       {
@@ -3231,7 +3261,7 @@
         "country": "USD",
         "date": "2026-12-03T08:30:00-05:00",
         "impact": "Low",
-        "forecast": "190K",
+        "forecast": "192K",
         "previous": "189K"
       },
       {
@@ -3239,7 +3269,7 @@
         "country": "USD",
         "date": "2026-12-03T09:45:00-05:00",
         "impact": "Low",
-        "forecast": "54.8",
+        "forecast": "54.7",
         "previous": "54.7"
       },
       {
@@ -3263,7 +3293,7 @@
         "country": "USD",
         "date": "2026-12-03T10:30:00-05:00",
         "impact": "Low",
-        "forecast": "",
+        "forecast": "-21B",
         "previous": "-24B"
       },
       {
@@ -3373,68 +3403,6 @@
     ]
   },
   "reports": {
-    "2026-11-18": [
-      {
-        "label": "밤사이 미국 시장",
-        "slot": "overnight",
-        "summary": [
-          "엔비디아 실적 발표를 앞둔 긴장과 AI 생태계 자금줄 우려가 반도체주 투매로 번진 가운데, 필수소비재·유틸리티 같은 방어주만 홀로 버틴 전형적인 리스크오프 하루였습니다."
-        ],
-        "date": "2026-11-17",
-        "guid": "naver:market:38196",
-        "title": "유안타 AI 미국 주식시장 마감 시황 (26.11.17)",
-        "link": "https://stock.naver.com/research/market/38196",
-        "by": "유안타증권"
-      },
-      {
-        "label": "증권사 경제분석",
-        "slot": "",
-        "summary": [
-          "한국과 대만은 AI 수출 의존도가 높다.",
-          "AI 수출의 미국 의존도는 대만이 한국보다 높다.",
-          "IT가 올해 상반기 한국과 대만 성장의 절반 정도를 창출했다.",
-          "AI 투자 불확실성이 커지는 국면에서는 AI와 연관이 적고 미국 의존도가 낮은 국가와 업종에 관심을 가져야 한다.",
-          "국내에서는 소비재와 바이오가 Non-AI 및 비미국 포트폴리오로 적합한 것 같다."
-        ],
-        "date": "2026-11-16",
-        "guid": "naver:economy:14037",
-        "title": "AI 의존도와 Non-AI",
-        "link": "https://stock.naver.com/research/economy/14037",
-        "by": "한화투자증권"
-      },
-      {
-        "label": "증권사 투자전략",
-        "slot": "",
-        "summary": [
-          "AI 인프라 수요 강세 재확인: 하이퍼스케일러에 이어 네오클라우드 업체들도 호실적을 기록.",
-          "MW 당 계약 단가는 2,000 만달러 이상으로 상승했으며, 3 분기 계약 선급금의 캐팩스 커버율은 최대 90~100% 수준.",
-          "젠슨황 CEO 사임: 젠슨황의 사임도 밸류체인 전반의 불확실성을 확대하는 요인.",
-          "젠슨황은 엔비디아를 넘어 AI 산업의 중심축으로, 그 역할은 ① 공급망 병목 해소와 ② 금융 지원을 통한 수요 창출로 구분.",
-          "앤트로픽 IPO 임박: IPO 공모가 밴드는 70~78 달러, 희석 기준 밸류에이션은 1.23~1.36 조달러로 예상."
-        ],
-        "date": "2026-11-17",
-        "guid": "naver:invest:40850",
-        "title": "글로벌 테크 - 기장 잃은 야간비행",
-        "link": "https://stock.naver.com/research/invest/40850",
-        "by": "유진투자증권"
-      },
-      {
-        "label": "한국은행 이슈노트",
-        "slot": "",
-        "summary": [
-          "지난해에 이어 근로자 대표 표본을 구성하고 생성형 AI 활용 조사를 실시하였다.",
-          "둘째, 개인의 유료 구독이 확산되고 있다.",
-          "셋째, 업무시간 절감 효과가 크게 확대되었다.",
-          "넷째, 업무시간 절감이 실제 산출이나 품질 개선으로 이어지는 효과는 아직 제한적이다.",
-          "이러한 결과는 AI 활용을 통해 앞으로 실현할 수 있는 경제적 가치가 상당히 크다는 점을 시사한다."
-        ],
-        "date": "2026-11-17",
-        "guid": "https://www.bok.or.kr/portal/bbs/P0002353/view.do?nttId=11066699&menuNo=200433",
-        "title": "[제2026-29호] AI 확산과 생산성 효과: 더 널리, 더 효율적으로, 그러나 아직 얕게",
-        "link": "https://www.bok.or.kr/portal/bbs/P0002353/view.do?nttId=11066699&menuNo=200433",
-        "by": ""
-      }
-    ],
     "2026-11-19": [
       {
         "label": "밤사이 미국 시장",
@@ -4104,6 +4072,68 @@
         "link": "https://stock.naver.com/research/invest/41002",
         "by": "대신증권"
       }
+    ],
+    "2026-12-02": [
+      {
+        "label": "밤사이 미국 시장",
+        "slot": "overnight",
+        "summary": [
+          "11월 마지막 거래일, 기술·성장주(나스닥 +1.45%)가 AI 랠리를 재점화하며 알파벳과 Anthropic이 시장을 끌어올린 반면 필수소비재·부동산 등 방어주는 소외됐고, 신흥국 특히 …"
+        ],
+        "date": "2026-12-01",
+        "guid": "naver:market:38361",
+        "title": "유안타 AI 미국 주식시장 마감 시황 (26.12.01)",
+        "link": "https://stock.naver.com/research/market/38361",
+        "by": "유안타증권"
+      },
+      {
+        "label": "증권사 경제분석",
+        "slot": "",
+        "summary": [
+          "엔비디아발 안전자산 선호 현상 및 미 연준 긴축 우려가 달러화 강세 지지",
+          "젠슨 황 CEO 복귀에도 불구하고 엔비디아발 금융시장 불확실성 확대 및 AI 투자심리 우려 등이 안전자산 선호 현상을 강화시키고 있음.",
+          "특히 AI 중앙은행 역할을 하던 엔비디아의 주가 불안이 순환금융 리스크 우려를 증폭시키고 있음",
+          "인플레이션 압력 지속에 따른 미 연준의 매파 목소리 강화도 달러 강세 압력.",
+          "특히, 금융시장에서는 미 연준의 금리인상 사이클이 27년 4월까지도 이어질 수 있음을 우려하고 있음"
+        ],
+        "date": "2026-12-01",
+        "guid": "naver:economy:14081",
+        "title": "페트로 달러 시대에서 칩 달러 시대로",
+        "link": "https://stock.naver.com/research/economy/14081",
+        "by": "iM증권"
+      },
+      {
+        "label": "증권사 투자전략",
+        "slot": "",
+        "summary": [
+          "핵심 리스크는 여전히 잔존: 젠슨황 복귀 효과로 SOX 지수는 주중 14% 수준 반등했으나, ① 앤트로픽 성장 둔화, ② 데이터센터 지연 불확실성 등 핵심 리스크는 미해결로 남아 상승분 일부를 …",
+          "AI 하드웨어 밸류체인의 밸류에이션은 여전히 매력적이나, 명확한 추세 전환 트리거도 부재.",
+          "엔비디아 GTC: 금주 GTC 2026 DC 에서 신규 프로세서 2 종의 발표가 예상되나, 젠슨황은 중국향 칩 밀반출 의혹 관련 청문회 일정으로 불참 예정.",
+          "반등 트리거는 여전히 ARR: 데이터센터 지연 리스크는 단기 해소가 어려운 만큼, 단기적으로 변화 가능한 요인은 앤트로픽 ARR.",
+          "금주 AI 하드웨어 주가의 주요 변수는 젠슨황 청문회와 앤트로픽 11 월 ARR 이며, 급락 이후 낮아진 밸류에이션을 감안하면 긍정 요인이 더 크게 반영될 수 있는 구간으로 판단."
+        ],
+        "date": "2026-12-01",
+        "guid": "naver:invest:41017",
+        "title": "글로벌 테크 - 돌고 돌아 ARR",
+        "link": "https://stock.naver.com/research/invest/41017",
+        "by": "유진투자증권"
+      },
+      {
+        "label": "한국은행 이슈노트",
+        "slot": "",
+        "summary": [
+          "최근 북한 시장의 물가와 환율은 2024년 하반기부터 급등하여 2025년에는 각각 전년대비 63.1%, 119.9% 상승하였다.",
+          "최근의 물가·환율 급등은 대규모 임금 인상에 따른 통화량 증가가 주된 요인으로 작용한 가운데, 시장공급 제약과 외화수급 불 균형 등이 복합적으로 영향을 미친 결과로 해석된다.",
+          "이러한 변화의 배경에는 북한당국이 추진하는 경제관리체계 개편이 자리하고 있다.",
+          "한편 환율의 오름폭이 물가에 비해 상대적으로 크게 나타나는 현상은 통화량 증가 외에 외화수급 불균형이 영향을 미쳤을 가능성 을 시사한다.",
+          "종합하면 최근의 물가·환율 급등은 가격·임금 조정과 국가상업체계 복원을 통해 국가의 경제관리 기능을 강화하는 과정에서 발생한 거시경제적 불안정으로 이해할 수 있다."
+        ],
+        "date": "2026-12-01",
+        "guid": "https://www.bok.or.kr/portal/bbs/P0002353/view.do?nttId=11067249&menuNo=200433",
+        "title": "[제2026-32호] 최근 북한 시장의 물가&middot;환율 급등 배경과 시사점",
+        "link": "https://www.bok.or.kr/portal/bbs/P0002353/view.do?nttId=11067249&menuNo=200433",
+        "by": ""
+      }
     ]
   },
   "reports_used": [
@@ -4115,6 +4145,7 @@
     "https://www.bok.or.kr/portal/bbs/P0002353/view.do?nttId=11066699&menuNo=200433",
     "https://www.bok.or.kr/portal/bbs/P0002353/view.do?nttId=11066803&menuNo=200433",
     "https://www.bok.or.kr/portal/bbs/P0002353/view.do?nttId=11067182&menuNo=200433",
+    "https://www.bok.or.kr/portal/bbs/P0002353/view.do?nttId=11067249&menuNo=200433",
     "naver:economy:13935",
     "naver:economy:13939",
     "naver:economy:13941",
@@ -4153,6 +4184,7 @@
     "naver:economy:14065",
     "naver:economy:14068",
     "naver:economy:14077",
+    "naver:economy:14081",
     "naver:invest:40559",
     "naver:invest:40569",
     "naver:invest:40571",
@@ -4191,6 +4223,7 @@
     "naver:invest:40960",
     "naver:invest:40971",
     "naver:invest:41002",
+    "naver:invest:41017",
     "naver:market:38041",
     "naver:market:38056",
     "naver:market:38069",
@@ -4217,10 +4250,10 @@
     "naver:market:38311",
     "naver:market:38325",
     "naver:market:38328",
-    "naver:market:38347"
+    "naver:market:38347",
+    "naver:market:38361"
   ],
   "sent": [
-    "2026-11-18",
     "2026-11-19",
     "2026-11-20",
     "2026-11-21",
@@ -4233,33 +4266,10 @@
     "2026-11-28",
     "2026-11-29",
     "2026-11-30",
-    "2026-12-01"
+    "2026-12-01",
+    "2026-12-02"
   ],
   "markets_history": {
-    "2026-11-11": {
-      "KOSPI": "5,239.13",
-      "KOSDAQ": "667.61",
-      "KR 3Y": "3.63%",
-      "US 2Y": "4.73%",
-      "US 10Y": "4.98%",
-      "US 30Y": "5.35%",
-      "10Y-2Y spread": "+25bp",
-      "USD/KRW": "1,339.0",
-      "USD/JPY": "158.18",
-      "USD/EUR": "0.8917",
-      "S&P 500": "7,521.11",
-      "나스닥": "25,065.87",
-      "다우": "52,233.32",
-      "유로스톡스 50": "6,327.87",
-      "니케이 225": "60,459.58",
-      "상해종합": "3,663.72",
-      "항셍": "24,557.04",
-      "WTI": "$86.36",
-      "브렌트유": "$91.93",
-      "금": "$4,042.10",
-      "구리 (경기 선행)": "$6.2740",
-      "VIX (공포 지수)": "19.81"
-    },
     "2026-11-12": {
       "KOSPI": "5,375.36",
       "KOSDAQ": "705.10",
@@ -4739,6 +4749,26 @@
       "금": "$3,626.20",
       "구리 (경기 선행)": "$5.4715",
       "VIX (공포 지수)": "21.68"
+    },
+    "2026-12-02": {
+      "KOSPI": "5,284.58",
+      "KOSDAQ": "731.72",
+      "KR 3Y": "3.69%",
+      "USD/KRW": "1,327.5",
+      "USD/JPY": "159.87",
+      "USD/EUR": "0.9168",
+      "S&P 500": "7,404.74",
+      "나스닥": "24,800.05",
+      "다우": "50,937.35",
+      "유로스톡스 50": "6,137.36",
+      "니케이 225": "60,355.85",
+      "상해종합": "3,653.22",
+      "항셍": "22,800.89",
+      "WTI": "$86.25",
+      "브렌트유": "$95.66",
+      "금": "$3,601.60",
+      "구리 (경기 선행)": "$5.5095",
+      "VIX (공포 지수)": "19.31"
     }
   },
   "estate": {
@@ -8023,6 +8053,22 @@
         "link": "https://blog.naver.com/palmarius/224259949147",
         "summary": "저렇게 뚝딱 해낼 수 있는 일인가 싶지만, 이후의 카프로니의 행보를 보면 공학적으로 뛰어난 사람임은 분명해보인다. 대학을 졸업한 이후 항공기 엔진과 항공기를 설계하고 제작하였고(이건 심지어 기계공학임), 세계 대전에서 사용된 폭격기 카프로니 Ca.32도 개발하였다."
       }
+    ],
+    "2026-12-02": [
+      {
+        "kind": "새 글",
+        "label": "기계설계",
+        "title": "메커니컬 실(Single, Dual, Balanced, Cartridge Seal)의 종류와 선정",
+        "link": "https://blog.naver.com/palmarius/224477922616",
+        "summary": "메커니컬 실은 밀봉면에 걸리는 압력을 줄이는 방식(밸런스), 면을 미는 구조(푸셔, 벨로즈), 공급 형태(부품식, 카트리지), 실의 개수와 배열(단일, 이중)로 나눈다. 실을 고를 때는 압력과 온도에서 밀봉면이 견딜 수 있는지, 그리고 누설이 생겼을 때 그 유체가 대기로 나가도 되는지를 함께 판단한다."
+      },
+      {
+        "kind": "이어 읽기",
+        "label": "배관기술",
+        "title": "플랜트 배관재료 : 철금속(Ferrous Material) / 강재(Steel Material)",
+        "link": "https://blog.naver.com/palmarius/222612568341",
+        "summary": "미국재료시험학회(ASTM, American Society for Testing and Materials)에 의해 규정된 배관 재료에 사용되는 재료는 150여 가지가 넘는다. 이 150여 가지의 재료에는 탄소강, 합금강, 비철금속 등이 포함되어 있다."
+      }
     ]
   },
   "plant_pool": {
@@ -9664,9 +9710,11 @@
     ]
   },
   "plant_seen": [
+    "222612568341",
     "222630496115",
     "223867117043",
     "224259949147",
+    "224477922616",
     "224478190075",
     "224478202374",
     "224479873309"
@@ -9781,10 +9829,54 @@
         "more": 0,
         "home": "https://blog.naver.com/ranto28"
       }
+    ],
+    "2026-12-02": [
+      {
+        "label": "메르의 블로그",
+        "posts": [
+          {
+            "title": "일론 머스크는 데이터센터에 태세전환을 했나?",
+            "link": "https://blog.naver.com/ranto28/224499688303",
+            "category": "피드메이커4기(경제)"
+          },
+          {
+            "title": "긴급 시장안정조치 A/S (feat 증안펀드, SK하닉 자사주 매입확대)",
+            "link": "https://blog.naver.com/ranto28/224499176543",
+            "category": "피드메이커4기(경제)"
+          }
+        ],
+        "more": 0,
+        "home": "https://blog.naver.com/ranto28"
+      },
+      {
+        "label": "시장을 보는 눈 (홍춘욱)",
+        "posts": [
+          {
+            "title": "코스피 9000때 판 두 고수 “11월부터 이 종목 다시 샀다(2026.11.20)” - 중앙일보와 인터뷰",
+            "link": "https://blog.naver.com/hong8706/224499334927",
+            "category": "프리즘 투자자문"
+          },
+          {
+            "title": "\"밀턴 프리드먼 - 최후의 보수주의자\" - 추천사",
+            "link": "https://blog.naver.com/hong8706/224499222970",
+            "category": "경제학"
+          },
+          {
+            "title": "\"능력 있고 젊은 중국 관료들이 사라지고 있다\" - WSJ(2026.11.29)",
+            "link": "https://blog.naver.com/hong8706/224499206828",
+            "category": "중국경제/증시"
+          }
+        ],
+        "more": 0,
+        "home": "https://blog.naver.com/hong8706"
+      }
     ]
   },
   "blogs_seen": [
     "https://blog.naver.com/hong8706/224495498384",
+    "https://blog.naver.com/hong8706/224499206828",
+    "https://blog.naver.com/hong8706/224499222970",
+    "https://blog.naver.com/hong8706/224499334927",
     "https://blog.naver.com/juliuschun/224495014287",
     "https://blog.naver.com/juliuschun/224496732062",
     "https://blog.naver.com/ranto28/224494575952",
@@ -9794,6 +9886,8 @@
     "https://blog.naver.com/ranto28/224497059172",
     "https://blog.naver.com/ranto28/224497652697",
     "https://blog.naver.com/ranto28/224498423856",
+    "https://blog.naver.com/ranto28/224499176543",
+    "https://blog.naver.com/ranto28/224499688303",
     "https://blog.naver.com/tosoha1/224496213240"
   ]
 }
