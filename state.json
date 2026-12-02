@@ -1315,7 +1315,8 @@
     "2026-11-29": [],
     "2026-11-30": [],
     "2026-12-01": [],
-    "2026-12-02": []
+    "2026-12-02": [],
+    "2026-12-03": []
   },
   "articles": {
     "2026-10-11": [
@@ -2400,6 +2401,32 @@
         "link": "https://www.theguardian.com/environment/2026/dec/02/global-heating-makes-current-el-nino-six-times-more-likely-and-more-intense-study-finds",
         "summary": "Techniques from emerging field of climate attribution science determine that ‘we’re changing something very intrinsic to the climate system’, says researcher The climate crisis has made the current El Niño six times more likely to have occu…"
       }
+    ],
+    "2026-12-03": [
+      {
+        "label": "Guardian World",
+        "section": "top",
+        "guid": "https://www.theguardian.com/world/2026/dec/02/germany-rejects-call-nato-shoot-down-russian-missiles-over-ukraine",
+        "title": "German embassy damaged in wave of Russian attacks on Kyiv",
+        "link": "https://www.theguardian.com/world/2026/dec/02/germany-rejects-call-nato-shoot-down-russian-missiles-over-ukraine",
+        "summary": "Drone strike near building comes hours after Moscow again calls on western diplomats to leave Ukrainian capital A Russian drone struck near the entrance to the German embassy in Kyiv, damaging the building, hours after Moscow again called o…"
+      },
+      {
+        "label": "Guardian Business",
+        "section": "business",
+        "guid": "https://www.theguardian.com/business/2026/dec/01/warren-buffett-dies",
+        "title": "Warren Buffett, famed investor and philanthropist, dies aged 96",
+        "link": "https://www.theguardian.com/business/2026/dec/01/warren-buffett-dies",
+        "summary": "‘Oracle of Omaha’ led Berkshire Hathaway for more than 60 years and made investing in firms accessible Paying cash and ‘swimming naked’: Warren Buffett’s words of wisdom Go long and don’t bet your house: Warren Buffett’s best investment tip…"
+      },
+      {
+        "label": "NPR Climate",
+        "section": "environment",
+        "guid": "https://www.npr.org/sections/the-picture-show/2026/12/02/nx-s1-6061788/photos-southern-california-storm",
+        "title": "Photos:  A deluge of rain triggers flooding and mudslides in Southern California",
+        "link": "https://www.npr.org/sections/the-picture-show/2026/12/02/nx-s1-6061788/photos-southern-california-storm",
+        "summary": "A slow-moving storm swamped Southern California with several inches of rain on Tuesday, triggering flooding and mudslides."
+      }
     ]
   },
   "articles_used": [
@@ -2487,7 +2514,9 @@
     "https://www.npr.org/sections/planet-money/2026/10/09/nx-s1-5995606/why-american-investors-love-european-defense-startups",
     "https://www.npr.org/sections/planet-money/2026/10/16/nx-s1-6001828/what-this-bankruptcy-says-about-ai-startups",
     "https://www.npr.org/sections/planet-money/2026/11/02/g-s1-151009/two-economists-studied-californias-billionaire-tax-they-reached-wildly-different-conclusions",
+    "https://www.npr.org/sections/the-picture-show/2026/12/02/nx-s1-6061788/photos-southern-california-storm",
     "https://www.theguardian.com/australia-news/2026/oct/21/odds-of-fifth-interest-rate-hike-this-year-likely-to-shorten-as-rba-deputy-warns-inflation-outlook-worsening",
+    "https://www.theguardian.com/business/2026/dec/01/warren-buffett-dies",
     "https://www.theguardian.com/business/2026/nov/01/investors-take-out-36bn-from-binance-after-record-hack-that-stole-billions",
     "https://www.theguardian.com/business/2026/nov/20/global-stock-markets-slump-anthropic-ipo-ai-sell-off",
     "https://www.theguardian.com/business/2026/nov/27/norse-atlantic-airways-files-for-bankruptcy-cancels-all-future-flights",
@@ -2530,6 +2559,7 @@
     "https://www.theguardian.com/us-news/2026/oct/23/father-killed-oregon-shooter-speaks-out",
     "https://www.theguardian.com/us-news/live/2026/oct/26/donald-trump-abdul-el-sayed-midterms-michigan-rally-space-latest-us-politics-news-updates",
     "https://www.theguardian.com/us-news/live/2026/oct/29/midterm-elections-politics-trump-obama-california-alaska-latest-news-updates",
+    "https://www.theguardian.com/world/2026/dec/02/germany-rejects-call-nato-shoot-down-russian-missiles-over-ukraine",
     "https://www.theguardian.com/world/2026/nov/07/paraguay-ueno-bank-collapse-santiago-pena",
     "https://www.theguardian.com/world/2026/nov/10/french-police-raid-ritz-hotel-in-mohamed-al-fayed-sexual-abuse-investigation",
     "https://www.theguardian.com/world/2026/nov/17/how-ukraine-struck-kerch-bridge-symbol-vladimir-putin-rule",
@@ -3293,7 +3323,7 @@
         "country": "USD",
         "date": "2026-12-03T10:30:00-05:00",
         "impact": "Low",
-        "forecast": "-21B",
+        "forecast": "-22B",
         "previous": "-24B"
       },
       {
@@ -3357,7 +3387,7 @@
         "country": "USD",
         "date": "2026-12-04T08:30:00-05:00",
         "impact": "High",
-        "forecast": "94K",
+        "forecast": "92K",
         "previous": "165K"
       },
       {
@@ -3403,53 +3433,6 @@
     ]
   },
   "reports": {
-    "2026-11-19": [
-      {
-        "label": "밤사이 미국 시장",
-        "slot": "overnight",
-        "summary": [
-          "엔비디아 실적 발표를 앞두고 황 CEO 사임 여파와 SEC 조사, 전방위 기술 장애까지 겹친 가운데 연준 인사들의 추가 인상 시사가 더해지며 블루칩(다우 -1.64%)이 가장 크게 밀렸습니다.",
-          "성장주(나스닥 -0.74%)보다 금융주(XLF -1.91%)가 흔들린 리스크오프 하루였습니다."
-        ],
-        "date": "2026-11-18",
-        "guid": "naver:market:38212",
-        "title": "유안타 AI 미국 주식시장 마감 시황 (26.11.18)",
-        "link": "https://stock.naver.com/research/market/38212",
-        "by": "유안타증권"
-      },
-      {
-        "label": "증권사 경제분석",
-        "slot": "",
-        "summary": [
-          "10월 미국 소매판매는 전월대비 0.2%(전년동월대비 6.8%) 증가하며 예상치 부합.",
-          "주유소(+1.5%) 판매 증가세가 이어졌고, 무점포(+1.2%) 판매가 늘었음.",
-          "헬스케어(+1.5%) 판매도 9개월 연속 증가.",
-          "반면 가구(-2.3%)와 자동차(-1.6%) 판매는 감소.",
-          "자동차를 제외한 소매판매는 전월대비 0.6% 증가"
-        ],
-        "date": "2026-11-18",
-        "guid": "naver:economy:14045",
-        "title": "10월 미국 소매판매: 선별적인 소비와 신중한 회복",
-        "link": "https://stock.naver.com/research/economy/14045",
-        "by": "한화투자증권"
-      },
-      {
-        "label": "증권사 투자전략",
-        "slot": "",
-        "summary": [
-          "TPU 밸류체인, AI모델사에는기회.",
-          "11월 11일, NVIDIA를 30년 넘게 이끌어온 젠슨 황이 CEO와 이사직에서 사임했다.",
-          "젠슨 황이 이끈 NVIDIA는 기술을 선도하는 빅테크를 넘어 세 가지 역할을 수행해왔다.",
-          "젠슨 황의 부재로 가장 큰 부담이 예상되는 기업은 NVIDIA의 금융지원에 의존해온 네오클라우드다.",
-          "NVIDIA의 생태계 금융지원 축소 기조가 확인되면 주주환원 여력이 확대될 수 있어 단기 주가에 긍정적일 수 있다."
-        ],
-        "date": "2026-11-18",
-        "guid": "naver:invest:40871",
-        "title": "[DS 미국주식] 젠슨 황이 떠난 자리, 흔들리는 AI 산업의 지형도",
-        "link": "https://stock.naver.com/research/invest/40871",
-        "by": "DS투자증권"
-      }
-    ],
     "2026-11-20": [
       {
         "label": "밤사이 미국 시장",
@@ -4134,6 +4117,69 @@
         "link": "https://www.bok.or.kr/portal/bbs/P0002353/view.do?nttId=11067249&menuNo=200433",
         "by": ""
       }
+    ],
+    "2026-12-03": [
+      {
+        "label": "밤사이 미국 시장",
+        "slot": "overnight",
+        "summary": [
+          "10년물 금리가 다시 5%를 넘고 유가가 4.8% 급등했음에도, 트럼프 행정부의 엔비디아 지분 검토 보도에 불붙은 AI·반도체 매수세가 나스닥을 끌어올린 하루였습니다.",
+          "안전자산인 금이 밀린 가운데 위험선호가 금리 부담을 압도했습니다."
+        ],
+        "date": "2026-12-02",
+        "guid": "naver:market:38375",
+        "title": "유안타 AI 미국 주식시장 마감 시황 (26.12.02)",
+        "link": "https://stock.naver.com/research/market/38375",
+        "by": "유안타증권"
+      },
+      {
+        "label": "증권사 경제분석",
+        "slot": "",
+        "summary": [
+          "외화예금 증가, 잠재적 달러 공급에 주목",
+          "한국은행이 발표한 10 월 거주자외화예금은 1,570.3 억 달러로 달러화 및 기업 예금을 중심으로 전월 말 대비 23.2 억 달러 증가했다.",
+          "올해 7 월 이후 원/달러 환율이 하락했음을 고려할 때 기업의 외화예금 증가는 반도체 수출 호조에 따른 외화자금 유입이 지속되는 가운데 달러 보유 유인도 여전히 높음을 시사한다.",
+          "한국은행의 환율 변동과 수출입 기업의 현물환 거래 행태에 관한 연구 결과에 따르면 환율 변동성이 확대될 경우 수출기업의 현물환 매도가 감소하고 외화예금은 증가하는 것으로 나타났다.",
+          "다만, 기업의 외화예금 증가는 향후 외환시장 내 달러 공급 여력이 확대되고 있다는 측면에서도 살펴볼 필요가 있다."
+        ],
+        "date": "2026-12-01",
+        "guid": "naver:economy:14082",
+        "title": "(Macro Snapshot) 외화예금 증가, 잠재적 달러 공급에 주목",
+        "link": "https://stock.naver.com/research/economy/14082",
+        "by": "키움증권"
+      },
+      {
+        "label": "증권사 투자전략",
+        "slot": "",
+        "summary": [
+          "너무 지나쳤던 투매, 기술적 반등 나와도 이상하지 않을 구간",
+          "12월 미국 주식시장은 전술적 관점에서는 기술적 반등과 되돌림이 유효한 구간으로 인식한다.",
+          "가격은 기술주들의 이익 침체와 전면적인 AI 사이클의 부정을 반영하고 있으며, 지금보다 주가가 더 악화된다는 것은 기술적으로 닷컴 버블 붕괴나 금융위기 같은 완전한 붕괴 내지 경기 침체를 상정해야 …",
+          "현재 주식시장의 펀더멘탈 모멘텀이 이전보다 체감하는 것은 사실이지만 시스템 붕괴에 가까운 상황이라는 데에는 동의하기 어렵다.",
+          "기술적 반등 기대감이 유효하다."
+        ],
+        "date": "2026-12-01",
+        "guid": "naver:invest:41014",
+        "title": "12월 미국 주식시장 전략:드래곤볼",
+        "link": "https://stock.naver.com/research/invest/41014",
+        "by": "신한투자증권"
+      },
+      {
+        "label": "한국은행 이슈노트",
+        "slot": "",
+        "summary": [
+          "최근 우리 경제가 글로벌 AI 산업 호황에 따른 반도체 수출 호조와 관련 설비투자 확대 등에 힘입어 높은 성장세를 보임에 따라, 그간 하락세를 이어온 우리나라의 잠재성장률 재평가에 대한 관심이 …",
+          "지난 2024년 잠재성장률 추정 이후 미국 통상정책 변화, 국내 정치 불확실성 증대, 글로벌 AI 산업 호황 등 대내외 여건 변화로 인해 우리 경제의 성장 흐름에 상당한 변화가 있었으며 앞으로도 …",
+          "이러한 성장 흐름의 변화를 반영한 우리 경제의 잠재성장률은 2021~25년 2.3% 수준에서 2026~28년 2.4% 수준으로 소폭 반등할 것으로 추정된다.",
+          "다만, 2026~28년 잠재성장률 추정치는 향후 실제 성장 흐름에 따라 달라질 수 있는 만큼 적지 않은 불확실성이 내포되어 있다.",
+          "이러한 불확실성에도 불구하고 최근의 AI 확산 흐름은 우리 경제의 성장잠재력 제고를 위한 기회요인으로 작용할 수 있다."
+        ],
+        "date": "2026-12-02",
+        "guid": "https://www.bok.or.kr/portal/bbs/P0002353/view.do?nttId=11067301&menuNo=200433",
+        "title": "[제2026-33호] 우리 경제의 잠재성장률 재추정",
+        "link": "https://www.bok.or.kr/portal/bbs/P0002353/view.do?nttId=11067301&menuNo=200433",
+        "by": ""
+      }
     ]
   },
   "reports_used": [
@@ -4146,6 +4192,7 @@
     "https://www.bok.or.kr/portal/bbs/P0002353/view.do?nttId=11066803&menuNo=200433",
     "https://www.bok.or.kr/portal/bbs/P0002353/view.do?nttId=11067182&menuNo=200433",
     "https://www.bok.or.kr/portal/bbs/P0002353/view.do?nttId=11067249&menuNo=200433",
+    "https://www.bok.or.kr/portal/bbs/P0002353/view.do?nttId=11067301&menuNo=200433",
     "naver:economy:13935",
     "naver:economy:13939",
     "naver:economy:13941",
@@ -4185,6 +4232,7 @@
     "naver:economy:14068",
     "naver:economy:14077",
     "naver:economy:14081",
+    "naver:economy:14082",
     "naver:invest:40559",
     "naver:invest:40569",
     "naver:invest:40571",
@@ -4223,6 +4271,7 @@
     "naver:invest:40960",
     "naver:invest:40971",
     "naver:invest:41002",
+    "naver:invest:41014",
     "naver:invest:41017",
     "naver:market:38041",
     "naver:market:38056",
@@ -4251,10 +4300,10 @@
     "naver:market:38325",
     "naver:market:38328",
     "naver:market:38347",
-    "naver:market:38361"
+    "naver:market:38361",
+    "naver:market:38375"
   ],
   "sent": [
-    "2026-11-19",
     "2026-11-20",
     "2026-11-21",
     "2026-11-22",
@@ -4267,33 +4316,10 @@
     "2026-11-29",
     "2026-11-30",
     "2026-12-01",
-    "2026-12-02"
+    "2026-12-02",
+    "2026-12-03"
   ],
   "markets_history": {
-    "2026-11-12": {
-      "KOSPI": "5,375.36",
-      "KOSDAQ": "705.10",
-      "KR 3Y": "3.73%",
-      "US 2Y": "4.73%",
-      "US 10Y": "4.98%",
-      "US 30Y": "5.35%",
-      "10Y-2Y spread": "+25bp",
-      "USD/KRW": "1,336.9",
-      "USD/JPY": "159.23",
-      "USD/EUR": "0.8987",
-      "S&P 500": "7,619.34",
-      "나스닥": "25,466.19",
-      "다우": "52,484.82",
-      "유로스톡스 50": "6,393.39",
-      "니케이 225": "61,248.59",
-      "상해종합": "3,680.64",
-      "항셍": "24,315.92",
-      "WTI": "$86.37",
-      "브렌트유": "$92.51",
-      "금": "$3,994.40",
-      "구리 (경기 선행)": "$6.2720",
-      "VIX (공포 지수)": "17.56"
-    },
     "2026-11-13": {
       "KOSPI": "5,342.73",
       "KOSDAQ": "696.53",
@@ -4769,6 +4795,26 @@
       "금": "$3,601.60",
       "구리 (경기 선행)": "$5.5095",
       "VIX (공포 지수)": "19.31"
+    },
+    "2026-12-03": {
+      "KOSPI": "5,348.86",
+      "KOSDAQ": "732.20",
+      "KR 3Y": "3.73%",
+      "USD/KRW": "1,327.4",
+      "USD/JPY": "161.36",
+      "USD/EUR": "0.9212",
+      "S&P 500": "7,401.45",
+      "나스닥": "24,689.01",
+      "다우": "51,257.85",
+      "유로스톡스 50": "6,210.59",
+      "니케이 225": "60,632.73",
+      "상해종합": "3,667.76",
+      "항셍": "22,663.35",
+      "WTI": "$87.18",
+      "브렌트유": "$95.51",
+      "금": "$3,665.10",
+      "구리 (경기 선행)": "$5.5855",
+      "VIX (공포 지수)": "18.20"
     }
   },
   "estate": {
@@ -8069,6 +8115,22 @@
         "link": "https://blog.naver.com/palmarius/222612568341",
         "summary": "미국재료시험학회(ASTM, American Society for Testing and Materials)에 의해 규정된 배관 재료에 사용되는 재료는 150여 가지가 넘는다. 이 150여 가지의 재료에는 탄소강, 합금강, 비철금속 등이 포함되어 있다."
       }
+    ],
+    "2026-12-03": [
+      {
+        "kind": "새 글",
+        "label": "배관기술",
+        "title": "배관 구성품 약어(BW, SW, WN, RF, ECC)와 치수 규격",
+        "link": "https://blog.naver.com/palmarius/224478371714",
+        "summary": "도면과 자재 목록의 약어를 접합 방법, 플랜지 형식, 부품 모양별로 나누고 각 약어가 따르는 ASME 치수 규격과 연결한다. 배관 도면, 배관 등급표, 자재 목록에 적힌 BW, SW, WN, RF, ECC RED 같은 약어는 부품의 접합 방법, 플랜지 형식, 면 형상, 모양을 줄여 쓴 것이다."
+      },
+      {
+        "kind": "이어 읽기",
+        "label": "재료역학 톺아보기",
+        "title": "재료역학 톺아보기 (1) : 도심, 단면 1차 모멘트, 단면 2차 모멘트의 물리적, 공학적 의미",
+        "link": "https://blog.naver.com/palmarius/222635475131",
+        "summary": "도심, 단면 1차 모멘트, 단면 2차 모멘트(= 관성모멘트)는 기계공학과나 토목공학과에서 가장 먼저 배우는 정역학, 재료역학에서 다룬다. 때문에 몇 가지 공식 암기와 예제풀이를 통해서 교과서의 연습문제나 일반기계기사, 건설기계설비기사 등에서 출제되는 문제를 해결하는 데 큰 어려움이 없다."
+      }
     ]
   },
   "plant_pool": {
@@ -9707,16 +9769,22 @@
     "224478202374": [
       "플랜트공학",
       "복합화력발전소(CCPP)의 구성"
+    ],
+    "224478371714": [
+      "배관기술",
+      "배관 구성품 약어(BW, SW, WN, RF, ECC)와 치수 규격"
     ]
   },
   "plant_seen": [
     "222612568341",
     "222630496115",
+    "222635475131",
     "223867117043",
     "224259949147",
     "224477922616",
     "224478190075",
     "224478202374",
+    "224478371714",
     "224479873309"
   ],
   "blogs": {
@@ -9870,6 +9938,47 @@
         "more": 0,
         "home": "https://blog.naver.com/hong8706"
       }
+    ],
+    "2026-12-03": [
+      {
+        "label": "메르의 블로그",
+        "posts": [
+          {
+            "title": "아파트 관리비는 얼마까지 올라갈까? (feat 아파트 이야기 6)",
+            "link": "https://blog.naver.com/ranto28/224501339118",
+            "category": "경제/주식/국제정세/사회"
+          },
+          {
+            "title": "워렌 버핏 선생님의 명복을 빕니다.",
+            "link": "https://blog.naver.com/ranto28/224500740013",
+            "category": "주절주절"
+          },
+          {
+            "title": "앤트로픽 주가가 바닥을 찍고 올라오는 이유는?",
+            "link": "https://blog.naver.com/ranto28/224500694625",
+            "category": "피드메이커4기(경제)"
+          }
+        ],
+        "more": 0,
+        "home": "https://blog.naver.com/ranto28"
+      },
+      {
+        "label": "시장을 보는 눈 (홍춘욱)",
+        "posts": [
+          {
+            "title": "\"메가스피드 내부 문건, 알리바바 자회사 및 중국군의 핵심 거래회사와 130억 달러 규모 엔비디아 칩을 거래한 내역 보여주다” - 로이터 특종(2026.12.2)",
+            "link": "https://blog.naver.com/hong8706/224501088123",
+            "category": "산업/기업분석"
+          },
+          {
+            "title": "\"일본은행의 100조 엔 횡재, 어떻게 활용해야 할까?” - Bloomberg(2026.12.2)",
+            "link": "https://blog.naver.com/hong8706/224500736748",
+            "category": "일본경제/증시"
+          }
+        ],
+        "more": 0,
+        "home": "https://blog.naver.com/hong8706"
+      }
     ]
   },
   "blogs_seen": [
@@ -9877,6 +9986,8 @@
     "https://blog.naver.com/hong8706/224499206828",
     "https://blog.naver.com/hong8706/224499222970",
     "https://blog.naver.com/hong8706/224499334927",
+    "https://blog.naver.com/hong8706/224500736748",
+    "https://blog.naver.com/hong8706/224501088123",
     "https://blog.naver.com/juliuschun/224495014287",
     "https://blog.naver.com/juliuschun/224496732062",
     "https://blog.naver.com/ranto28/224494575952",
@@ -9888,6 +9999,9 @@
     "https://blog.naver.com/ranto28/224498423856",
     "https://blog.naver.com/ranto28/224499176543",
     "https://blog.naver.com/ranto28/224499688303",
+    "https://blog.naver.com/ranto28/224500694625",
+    "https://blog.naver.com/ranto28/224500740013",
+    "https://blog.naver.com/ranto28/224501339118",
     "https://blog.naver.com/tosoha1/224496213240"
   ]
 }
