@@ -1318,7 +1318,8 @@
     "2026-12-02": [],
     "2026-12-03": [],
     "2026-12-04": [],
-    "2026-12-05": []
+    "2026-12-05": [],
+    "2026-12-06": []
   },
   "articles": {
     "2026-10-11": [
@@ -2481,6 +2482,32 @@
         "link": "https://www.bbc.co.uk/news/articles/cxnv4g5n9qd9o?at_medium=RSS&at_campaign=rss",
         "summary": "Sightings of common dolphins in Scotland are 80 times higher than when monitoring began in 2003."
       }
+    ],
+    "2026-12-06": [
+      {
+        "label": "BBC World",
+        "section": "top",
+        "guid": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o#0",
+        "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+        "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+        "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan."
+      },
+      {
+        "label": "BBC Business",
+        "section": "business",
+        "guid": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do#0",
+        "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+        "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+        "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected."
+      },
+      {
+        "label": "Guardian Environment",
+        "section": "environment",
+        "guid": "https://www.theguardian.com/uk-news/2026/dec/05/seized-russia-tanker-oil-spill-threat-uk-coast-dorset",
+        "title": "Fears grow that seized Russian tanker could spill oil on Jurassic Coast",
+        "link": "https://www.theguardian.com/uk-news/2026/dec/05/seized-russia-tanker-oil-spill-threat-uk-coast-dorset",
+        "summary": "Exclusive: Dorset council tells ministers Unesco heritage site at risk amid storms and threat of retaliatory strike A fully laden Russia-linked oil tanker seized by Royal Marines is a threat to the stretch of British coast where it has been…"
+      }
     ]
   },
   "articles_used": [
@@ -2503,6 +2530,8 @@
     "https://www.bbc.co.uk/news/articles/ckr5g8edl94eo#0",
     "https://www.bbc.co.uk/news/articles/ckregdgnl0xpo#0",
     "https://www.bbc.co.uk/news/articles/cm4g1zrl2nrqo#0",
+    "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do#0",
+    "https://www.bbc.co.uk/news/articles/cm782xw1dw56o#0",
     "https://www.bbc.co.uk/news/articles/cmewv2kzq2e5o#3",
     "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo#0",
     "https://www.bbc.co.uk/news/articles/cmlyd76kyx44o#0",
@@ -2615,6 +2644,7 @@
     "https://www.theguardian.com/technology/2026/nov/30/nvidia-jensen-huang-house-panels",
     "https://www.theguardian.com/technology/2026/oct/26/iphone-duo-owners-cracks-apple-first-foldable-handset",
     "https://www.theguardian.com/technology/live/2026/nov/13/microsoft-outage-down-today-live-update-outlook-teams-365-when-fixed-latest-status-cause-news",
+    "https://www.theguardian.com/uk-news/2026/dec/05/seized-russia-tanker-oil-spill-threat-uk-coast-dorset",
     "https://www.theguardian.com/us-news/2026/nov/25/trump-new-china-tariffs-europe",
     "https://www.theguardian.com/us-news/2026/oct/23/father-killed-oregon-shooter-speaks-out",
     "https://www.theguardian.com/us-news/live/2026/oct/26/donald-trump-abdul-el-sayed-midterms-michigan-rally-space-latest-us-politics-news-updates",
@@ -3485,56 +3515,6 @@
     ]
   },
   "reports": {
-    "2026-11-22": [
-      {
-        "label": "밤사이 미국 시장",
-        "slot": "overnight",
-        "summary": [
-          "앤트로픽 IPO 흥행에도 위험회피 심리 부각되며 기술주 차익실현.",
-          "앤트로픽 장중 상승폭 축소, 공모가 대비 +17% 상승 마감.",
-          "AMD, 중국 수출 규제 위반 의혹 제기되며 -7%.",
-          "경기둔화 우려도 부각, 11월 필라델피아 연은 제조업 지수 6.3으로 전월 (20.9) 및 예상치 (20.0) 크게 하회",
-          "미국 10년물 국채수익률 5.05% (-2.2bp), 부진한 경제지표와 증시 약세에 하락"
-        ],
-        "date": "2026-11-20",
-        "guid": "naver:market:38232",
-        "title": "11/20 KB 리서치 모닝코멘트",
-        "link": "https://stock.naver.com/research/market/38232",
-        "by": "KB증권"
-      },
-      {
-        "label": "증권사 경제분석",
-        "slot": "",
-        "summary": [
-          "10월 CPI가 코어 확산 조짐을 보이며 인플레이션 부담을 다시 상기시키는 소재로 작용한 상태.",
-          "12월 8~9일 FOMC를 앞두고 PCE도 관심의 대상.",
-          "PCE 물가 역시 전반적으로 지난달보다 높아지는 방향으로 컨센서스가 형성되고 있으며, 예상치를 상회하거나 항목 상 확산 조짐이 뚜렷해질 경우 25bp 이상 인상 속도와 최종 금리 상향 경계심이 …",
-          "전일(19일) 연간 수출 누적 금액 1조달러가 돌파된 상황.",
-          "최근 6개월간 월 평균 1,072억달러로 산술적으로 연간 1.1조달러 중반대로까지 기록이 무난해 보이는 상황."
-        ],
-        "date": "2026-11-20",
-        "guid": "naver:economy:14050",
-        "title": "Market Weekly Check ME up!",
-        "link": "https://stock.naver.com/research/economy/14050",
-        "by": "다올투자증권"
-      },
-      {
-        "label": "증권사 투자전략",
-        "slot": "",
-        "summary": [
-          "상무부는 11 월 16 일 중국 기업이 해외 데이터센터의 미국 AI 칩을 빌려쓰는 ‘원격 접근’에도 허가를 요구했다.",
-          "이날 엔비디아가 4.1% 하락한 것은 중국 고객이 빠지는 만큼 매출이 줄어든다는 해석 때문으로 보인다.",
-          "그러나 매출이 줄어들려면 중국 고객에게 가지 못한 칩이 다른 고객에게도 팔리지 않고 남아야 한다.",
-          "지금은 반대로 칩이 모자란다.",
-          "엔비디아는 8 월에 고객 수요가 FY28(’27 년 2 월~’28 년 1 월) 매출을 두 배로 늘릴 규모라고 밝혔지만, 공급 제약으로 성장률 전망은 75%에 그친다."
-        ],
-        "date": "2026-11-20",
-        "guid": "naver:invest:40887",
-        "title": "[미국은 지금] 美 AI 칩 규제, 줄 선 맛집에 빈자린 없다",
-        "link": "https://stock.naver.com/research/invest/40887",
-        "by": "키움증권"
-      }
-    ],
     "2026-11-23": [
       {
         "label": "밤사이 미국 시장",
@@ -4216,6 +4196,56 @@
         "link": "https://stock.naver.com/research/invest/41033",
         "by": "하나증권"
       }
+    ],
+    "2026-12-06": [
+      {
+        "label": "밤사이 미국 시장",
+        "slot": "overnight",
+        "summary": [
+          "KOSPI는 2.1% 상승한 5,460.8p.",
+          ":美 11월 ADP 비농업고용(+7.6만건) 예상치 하회 불구 10Y 여전히 5.06%대 유지 가운데 증시 영향 제한",
+          ":Jensen Huang GTC 참석 및 정부 협력 필요성 강조.",
+          ":美 반도체 전반 단기 반등 따른 숨고르기(SOX 3일 간 12.6% 상승 후 -2.6%) 속 금융·헬스케어 순환매",
+          ":GOOGL(-2.8%), 170억$ 규모 Georgia DC 투자 발표."
+        ],
+        "date": "2026-12-03",
+        "guid": "naver:market:38388",
+        "title": "마켓레이더 - 미국 대비 아시아 선전, 외국인 5일 연속 KOSPI 순매수 (12월 3일)",
+        "link": "https://stock.naver.com/research/market/38388",
+        "by": "신한투자증권"
+      },
+      {
+        "label": "증권사 경제분석",
+        "slot": "",
+        "summary": [
+          "FOMC 직후 미국 CPI가 발표될 예정.",
+          "11월은 유가가 80$ 대에서 등락했던 만큼 유가 발 헤드라인 부담은 완화.",
+          "그러나 최근 미국 코어 CPI 쪽에서 상승 항목 수 확산이 나타나고 있음.",
+          "최근 엔/달러 환율이 다시 160엔대로 상승.",
+          "환율과 물가의 순환적 상방 압력에 대한 대응으로 금리 인상 템포를 높이고 있는 일본인 만큼 인플레이션의 추가 상방 압력이 심화되는지 여부가 BOJ 통화정책회의를 앞두고 영향력을 발휘할 수 있음."
+        ],
+        "date": "2026-12-04",
+        "guid": "naver:economy:14096",
+        "title": "Market Weekly Check ME up!",
+        "link": "https://stock.naver.com/research/economy/14096",
+        "by": "다올투자증권"
+      },
+      {
+        "label": "증권사 투자전략",
+        "slot": "",
+        "summary": [
+          "12월 FOMC 25bp 금리 인상은 이미 선 반영, 27년 스탠스가 더 중요",
+          "다음 주 12월 9일 FOMC는 25bp 금리 인상이 유력하다.",
+          "연준의 50bp 인상 우려는 쇼크 재료가 될 수 있으나, 그럴 가능성은 제한적이라 판단된다.",
+          "따라서, 다음 주 연준의 25bp 인상은 불확실성 해소로 작용할 가능성이 크고 금리 인상 자체보다 더 중요한 것은 27년 점도표와 스탠스이다.",
+          "9월 연준 점도표는 내년 말 4.375%로 타게팅되고 있으나, 시장은 이미 4.875%로 연준보다 2회 정도 더 인상할 수 있다고 가정하고 있어 점도표의 상향 조정 가능성이 부각될 전망이다."
+        ],
+        "date": "2026-12-04",
+        "guid": "naver:invest:41053",
+        "title": "[IBKS Market Comment] 다음 주 FOMC는 경계, 11월 물가는 기대",
+        "link": "https://stock.naver.com/research/invest/41053",
+        "by": "IBK투자증권"
+      }
     ]
   },
   "reports_used": [
@@ -4271,6 +4301,7 @@
     "naver:economy:14082",
     "naver:economy:14089",
     "naver:economy:14094",
+    "naver:economy:14096",
     "naver:invest:40559",
     "naver:invest:40569",
     "naver:invest:40571",
@@ -4313,6 +4344,7 @@
     "naver:invest:41017",
     "naver:invest:41033",
     "naver:invest:41049",
+    "naver:invest:41053",
     "naver:market:38041",
     "naver:market:38056",
     "naver:market:38069",
@@ -4343,10 +4375,10 @@
     "naver:market:38361",
     "naver:market:38375",
     "naver:market:38385",
+    "naver:market:38388",
     "naver:market:38406"
   ],
   "sent": [
-    "2026-11-22",
     "2026-11-23",
     "2026-11-24",
     "2026-11-25",
@@ -4359,33 +4391,10 @@
     "2026-12-02",
     "2026-12-03",
     "2026-12-04",
-    "2026-12-05"
+    "2026-12-05",
+    "2026-12-06"
   ],
   "markets_history": {
-    "2026-11-15": {
-      "KOSPI": "5,290.53",
-      "KOSDAQ": "699.66",
-      "KR 3Y": "3.76%",
-      "US 2Y": "4.88%",
-      "US 10Y": "5.15%",
-      "US 30Y": "5.47%",
-      "10Y-2Y spread": "+27bp",
-      "USD/KRW": "1,337.1",
-      "USD/JPY": "160.00",
-      "USD/EUR": "0.9048",
-      "S&P 500": "7,561.67",
-      "나스닥": "25,136.27",
-      "다우": "52,347.55",
-      "유로스톡스 50": "6,386.86",
-      "니케이 225": "61,142.35",
-      "상해종합": "3,634.35",
-      "항셍": "23,637.60",
-      "WTI": "$88.56",
-      "브렌트유": "$95.84",
-      "금": "$3,886.30",
-      "구리 (경기 선행)": "$6.0905",
-      "VIX (공포 지수)": "19.30"
-    },
     "2026-11-16": {
       "KOSPI": "5,290.53",
       "KOSDAQ": "699.66",
@@ -4853,6 +4862,30 @@
       "금": "$3,782.40",
       "구리 (경기 선행)": "$5.5920",
       "VIX (공포 지수)": "21.79"
+    },
+    "2026-12-06": {
+      "KOSPI": "5,241.55",
+      "KOSDAQ": "711.39",
+      "KR 3Y": "3.74%",
+      "US 2Y": "4.86%",
+      "US 10Y": "5.08%",
+      "US 30Y": "5.42%",
+      "10Y-2Y spread": "+22bp",
+      "USD/KRW": "1,319.8",
+      "USD/JPY": "161.05",
+      "USD/EUR": "0.9258",
+      "S&P 500": "7,297.07",
+      "나스닥": "24,186.78",
+      "다우": "50,760.79",
+      "유로스톡스 50": "6,201.54",
+      "니케이 225": "59,944.73",
+      "상해종합": "3,618.69",
+      "항셍": "22,272.52",
+      "WTI": "$83.15",
+      "브렌트유": "$91.63",
+      "금": "$3,756.40",
+      "구리 (경기 선행)": "$5.5780",
+      "VIX (공포 지수)": "21.67"
     }
   },
   "estate": {
@@ -8136,6 +8169,22 @@
         "link": "https://blog.naver.com/palmarius/222705637126",
         "summary": "물이 수증기로 기화할 때, 부피가 크게 늘어나며 팽창한다. 화력발전소의 기동은 물에 열에너지를 가하여 증기가 될 때 발생하는 힘을 이용한다."
       }
+    ],
+    "2026-12-06": [
+      {
+        "kind": "새 글",
+        "label": "플랜트공학",
+        "title": "가스터빈과 브레이턴 사이클(Brayton Cycle)",
+        "link": "https://blog.naver.com/palmarius/224488125554",
+        "summary": "압축기, 연소기, 터빈을 지나는 공기의 압력과 온도 변화, 압력비로 정해지는 이상 효율, 압축기가 쓰는 일의 비율을 설명한다. 가스터빈은 압축기로 공기를 압축하고, 연소기에서 연료를 태워 온도를 높인 뒤, 터빈에서 팽창시켜 축을 돌리는 열기관이다."
+      },
+      {
+        "kind": "이어 읽기",
+        "label": "배관기술",
+        "title": "플랜트 배관재료 : 철(Fe)의 주요 첨가 원소(합금원소 첨가에 따른 강재의 성질 변화, 합금강에 영향을 주는 원소)",
+        "link": "https://blog.naver.com/palmarius/222612838152",
+        "summary": "앞선 포스트처럼 순수한 철(Fe)는 무르고 약한 특성 때문에 일반적으로 다른 합금원소를 첨가하여 사용한다. 특히, 자연에서 발견되는 철은 항상 불순물과 함께 섞인 형태를 하고 있는데 철과 함께 자주 발견되는 원소 5가지를 '철의 5대 원소'라 한다."
+      }
     ]
   },
   "plant_pool": {
@@ -9798,6 +9847,7 @@
   },
   "plant_seen": [
     "222612568341",
+    "222612838152",
     "222630496115",
     "222635475131",
     "222655485637",
@@ -9809,6 +9859,7 @@
     "224478202374",
     "224478371714",
     "224479873309",
+    "224488125554",
     "224503333785",
     "224504602476"
   ],
@@ -10090,6 +10141,25 @@
         "more": 0,
         "home": "https://blog.naver.com/tosoha1"
       }
+    ],
+    "2026-12-06": [
+      {
+        "label": "메르의 블로그",
+        "posts": [
+          {
+            "title": "아파트 관리비의 숨겨진 폭탄, 지하주차장 (feat 아파트 이야기 7)",
+            "link": "https://blog.naver.com/ranto28/224505110422",
+            "category": "피드메이커4기(경제)"
+          },
+          {
+            "title": "일론 머스크의 뇌 임플란트, 뉴럴링크 근황",
+            "link": "https://blog.naver.com/ranto28/224504751534",
+            "category": "건강/의학/맛집/일상/역사등"
+          }
+        ],
+        "more": 0,
+        "home": "https://blog.naver.com/ranto28"
+      }
     ]
   },
   "blogs_seen": [
@@ -10120,6 +10190,8 @@
     "https://blog.naver.com/ranto28/224502096487",
     "https://blog.naver.com/ranto28/224503424510",
     "https://blog.naver.com/ranto28/224504083345",
+    "https://blog.naver.com/ranto28/224504751534",
+    "https://blog.naver.com/ranto28/224505110422",
     "https://blog.naver.com/tosoha1/224496213240",
     "https://blog.naver.com/tosoha1/224504310783"
   ]
