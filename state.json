@@ -1320,7 +1320,8 @@
     "2026-12-04": [],
     "2026-12-05": [],
     "2026-12-06": [],
-    "2026-12-07": []
+    "2026-12-07": [],
+    "2026-12-08": []
   },
   "articles": {
     "2026-10-11": [
@@ -2535,6 +2536,32 @@
         "link": "https://www.theguardian.com/environment/2026/dec/05/farmers-england-nature-environment-conservation-funding",
         "summary": "Exclusive: Under proposed changes to SFI initiative, only farmers with ‘ambitious, joined-up plans’ would get payments Payments to farmers in England for restoring nature could be cut under plans to clamp down on pollution and destruction o…"
       }
+    ],
+    "2026-12-08": [
+      {
+        "label": "BBC World",
+        "section": "top",
+        "guid": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o#0",
+        "title": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
+        "link": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
+        "summary": "Gadi Eisenkot has been negotiating with former coalition partners of Benjamin Netanyahu for weeks."
+      },
+      {
+        "label": "Guardian Business",
+        "section": "business",
+        "guid": "https://www.theguardian.com/technology/2026/dec/07/elon-musk-tesla-spacex-end-merger-talks",
+        "title": "Elon Musk’s Tesla and SpaceX end merger talks",
+        "link": "https://www.theguardian.com/technology/2026/dec/07/elon-musk-tesla-spacex-end-merger-talks",
+        "summary": "Carmaker reveals valuation was a sticking point as it says tech companies were ‘unable to reach agreement’ The billionaire Elon Musk’s Tesla and SpaceX ventures have abruptly abandoned talks about a mooted mega merger that would have create…"
+      },
+      {
+        "label": "NPR Climate",
+        "section": "environment",
+        "guid": "https://www.npr.org/2026/12/06/nx-s1-6058225/snow-season-is-off-to-a-good-start-in-the-sierra-nevada-mountain-range",
+        "title": "Snow season is off to a good start in the Sierra Nevada mountain range",
+        "link": "https://www.npr.org/2026/12/06/nx-s1-6058225/snow-season-is-off-to-a-good-start-in-the-sierra-nevada-mountain-range",
+        "summary": "After little snow last year, California's Sierra Nevada mountain range has had a solid start to its winter snowfall giving skiers and ski operators hope for a better season."
+      }
     ]
   },
   "articles_used": [
@@ -2565,6 +2592,7 @@
     "https://www.bbc.co.uk/news/articles/cmlywz07290po#0",
     "https://www.bbc.co.uk/news/articles/cmn04705rd8jo#0",
     "https://www.bbc.co.uk/news/articles/cmn06w5x9g25o#0",
+    "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o#0",
     "https://www.bbc.co.uk/news/articles/cmp8ggn9gpjjo#1",
     "https://www.bbc.co.uk/news/articles/cmq8n513x523o#1",
     "https://www.bbc.co.uk/news/articles/cmy498kdkx3xo#0",
@@ -2625,6 +2653,7 @@
     "https://www.npr.org/2026/11/29/nx-s1-6054115/whats-behind-the-recent-stock-market-swings-and-whats-coming-next",
     "https://www.npr.org/2026/11/29/nx-s1-6057169/storms-post-thanksgiving-holiday-travel-weather",
     "https://www.npr.org/2026/12/04/nx-s1-6063981/fort-hood-execution-nidal-hasan-scotus",
+    "https://www.npr.org/2026/12/06/nx-s1-6058225/snow-season-is-off-to-a-good-start-in-the-sierra-nevada-mountain-range",
     "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza",
     "https://www.npr.org/sections/planet-money/2026/10/09/nx-s1-5995606/why-american-investors-love-european-defense-startups",
     "https://www.npr.org/sections/planet-money/2026/10/16/nx-s1-6001828/what-this-bankruptcy-says-about-ai-startups",
@@ -2667,6 +2696,7 @@
     "https://www.theguardian.com/sport/2026/oct/11/eliud-kipchoge-sends-message-melbourne-marathon-win-record",
     "https://www.theguardian.com/sport/live/2026/nov/07/sao-paulo-formula-one-grand-prix-qualifying-in-brazil-live",
     "https://www.theguardian.com/technology/2026/dec/03/jensen-huang-testimony-nvidia-china",
+    "https://www.theguardian.com/technology/2026/dec/07/elon-musk-tesla-spacex-end-merger-talks",
     "https://www.theguardian.com/technology/2026/nov/14/jensen-huang-affair-nvidia-nightmare",
     "https://www.theguardian.com/technology/2026/nov/16/trump-backs-calls-for-reinstatement-of-jensen-huang-as-nvidia-ceo",
     "https://www.theguardian.com/technology/2026/nov/24/donald-trump-nvidia-stock-jensen-huang-stock-market",
@@ -2697,18 +2727,18 @@
       {
         "title": "ANZ Job Advertisements m/m",
         "country": "AUD",
-        "date": "2026-12-06T19:35:00-05:00",
+        "date": "2026-12-06T19:29:00-05:00",
         "impact": "Low",
         "forecast": "",
-        "previous": ""
+        "previous": "2.2%"
       },
       {
         "title": "ANZ Job Advertisements m/m",
         "country": "AUD",
-        "date": "2026-12-06T19:40:00-05:00",
+        "date": "2026-12-06T19:30:00-05:00",
         "impact": "Low",
         "forecast": "",
-        "previous": "2.2%"
+        "previous": "4.1%"
       },
       {
         "title": "Leading Indicators",
@@ -2729,7 +2759,7 @@
       {
         "title": "Lloyds HPI m/m",
         "country": "GBP",
-        "date": "2026-12-07T02:00:00-05:00",
+        "date": "2026-12-07T02:04:00-05:00",
         "impact": "Low",
         "forecast": "0.2%",
         "previous": "-0.6%"
@@ -2811,7 +2841,7 @@
         "country": "USD",
         "date": "2026-12-07T15:00:00-05:00",
         "impact": "Low",
-        "forecast": "14.2B",
+        "forecast": "12.6B",
         "previous": "27.8B"
       },
       {
@@ -2835,7 +2865,7 @@
         "country": "JPY",
         "date": "2026-12-07T18:30:00-05:00",
         "impact": "Low",
-        "forecast": "-2.3%",
+        "forecast": "-2.1%",
         "previous": "-6.8%"
       },
       {
@@ -2851,7 +2881,7 @@
         "country": "JPY",
         "date": "2026-12-07T18:50:00-05:00",
         "impact": "Low",
-        "forecast": "2.31T",
+        "forecast": "2.32T",
         "previous": "1.82T"
       },
       {
@@ -2891,7 +2921,7 @@
         "country": "CNY",
         "date": "2026-12-07T22:03:00-05:00",
         "impact": "Low",
-        "forecast": "745B",
+        "forecast": "810B",
         "previous": "713B"
       },
       {
@@ -2899,7 +2929,7 @@
         "country": "CNY",
         "date": "2026-12-07T22:04:00-05:00",
         "impact": "Low",
-        "forecast": "118.5B",
+        "forecast": "120.4B",
         "previous": "105.3B"
       },
       {
@@ -2939,7 +2969,7 @@
         "country": "JPY",
         "date": "2026-12-08T00:00:00-05:00",
         "impact": "Low",
-        "forecast": "45.8",
+        "forecast": "45.7",
         "previous": "46.1"
       },
       {
@@ -2963,7 +2993,7 @@
         "country": "EUR",
         "date": "2026-12-08T02:45:00-05:00",
         "impact": "Low",
-        "forecast": "-6.9B",
+        "forecast": "-6.4B",
         "previous": "-7.3B"
       },
       {
@@ -2979,7 +3009,7 @@
         "country": "USD",
         "date": "2026-12-08T06:00:00-05:00",
         "impact": "Low",
-        "forecast": "98.3",
+        "forecast": "98.0",
         "previous": "97.8"
       },
       {
@@ -3011,7 +3041,7 @@
         "country": "USD",
         "date": "2026-12-08T08:30:00-05:00",
         "impact": "Low",
-        "forecast": "4.3%",
+        "forecast": "4.5%",
         "previous": "3.6%"
       },
       {
@@ -3027,7 +3057,7 @@
         "country": "USD",
         "date": "2026-12-08T08:30:00-05:00",
         "impact": "Low",
-        "forecast": "-119.4B",
+        "forecast": "-119.3B",
         "previous": "-105.0B"
       },
       {
@@ -3127,6 +3157,14 @@
         "previous": ""
       },
       {
+        "title": "MPC Member Breeden Speaks",
+        "country": "GBP",
+        "date": "2026-12-09T05:00:00-05:00",
+        "impact": "Low",
+        "forecast": "",
+        "previous": ""
+      },
+      {
         "title": "BOC Rate Statement",
         "country": "CAD",
         "date": "2026-12-09T09:45:00-05:00",
@@ -3147,7 +3185,7 @@
         "country": "USD",
         "date": "2026-12-09T10:00:00-05:00",
         "impact": "Low",
-        "forecast": "3.67B",
+        "forecast": "3.65B",
         "previous": "3.75M"
       },
       {
@@ -3155,7 +3193,7 @@
         "country": "USD",
         "date": "2026-12-09T10:00:00-05:00",
         "impact": "Low",
-        "forecast": "0.9%",
+        "forecast": "0.8%",
         "previous": "0.9%"
       },
       {
@@ -3235,7 +3273,7 @@
         "country": "JPY",
         "date": "2026-12-09T18:50:00-05:00",
         "impact": "Low",
-        "forecast": "7.2%",
+        "forecast": "7.1%",
         "previous": "7.1%"
       },
       {
@@ -3243,7 +3281,7 @@
         "country": "GBP",
         "date": "2026-12-09T19:01:00-05:00",
         "impact": "Low",
-        "forecast": "-38%",
+        "forecast": "-37%",
         "previous": "-36%"
       },
       {
@@ -3339,7 +3377,7 @@
         "country": "USD",
         "date": "2026-12-10T08:30:00-05:00",
         "impact": "Low",
-        "forecast": "193K",
+        "forecast": "192K",
         "previous": "181K"
       },
       {
@@ -3363,7 +3401,7 @@
         "country": "USD",
         "date": "2026-12-10T14:00:00-05:00",
         "impact": "Low",
-        "forecast": "",
+        "forecast": "-264.7B",
         "previous": "-404.1B"
       },
       {
@@ -3373,6 +3411,14 @@
         "impact": "Low",
         "forecast": "",
         "previous": "54.9"
+      },
+      {
+        "title": "Mid-Year Economic and Fiscal Outlook",
+        "country": "AUD",
+        "date": "2026-12-10T19:03:00-05:00",
+        "impact": "Low",
+        "forecast": "",
+        "previous": ""
       },
       {
         "title": "GDP m/m",
@@ -3387,7 +3433,7 @@
         "country": "GBP",
         "date": "2026-12-11T02:00:00-05:00",
         "impact": "Low",
-        "forecast": "-0.4%",
+        "forecast": "-0.3%",
         "previous": "0.8%"
       },
       {
@@ -3411,7 +3457,7 @@
         "country": "GBP",
         "date": "2026-12-11T02:00:00-05:00",
         "impact": "Low",
-        "forecast": "0.0%",
+        "forecast": "-0.1%",
         "previous": "0.3%"
       },
       {
@@ -3419,7 +3465,7 @@
         "country": "GBP",
         "date": "2026-12-11T02:00:00-05:00",
         "impact": "Low",
-        "forecast": "0.1%",
+        "forecast": "0.0%",
         "previous": "0.7%"
       },
       {
@@ -3435,7 +3481,7 @@
         "country": "EUR",
         "date": "2026-12-11T04:00:00-05:00",
         "impact": "Low",
-        "forecast": "-0.3%",
+        "forecast": "-0.2%",
         "previous": "1.2%"
       },
       {
@@ -3458,14 +3504,6 @@
         "title": "ECOFIN Meetings",
         "country": "EUR",
         "date": "2026-12-11T05:15:00-05:00",
-        "impact": "Low",
-        "forecast": "",
-        "previous": ""
-      },
-      {
-        "title": "Italian 10-y Bond Auction",
-        "country": "EUR",
-        "date": "2026-12-11T05:33:00-05:00",
         "impact": "Low",
         "forecast": "",
         "previous": ""
@@ -3521,54 +3559,6 @@
     ]
   },
   "reports": {
-    "2026-11-24": [
-      {
-        "label": "밤사이 미국 시장",
-        "slot": "overnight",
-        "summary": [
-          "지난 주는 AI 반도체·인프라·소프트웨어가 동반 급락하며 나스닥이 주간 -10.02%로 2020년 이후 최악의 한 주를 기록한 'AI 트레이드 되돌림' 국면이었습니다.",
-          "엔비디아와 마이크론이 20% 넘게 무너지며 하락을 이끌었고, 충격은 금·원자재·신흥국으로 광범위하게 번졌습니다.",
-          "[이번 주 키워드: AI 버블 논쟁 · 광범위한 디레버리징 · PCE]"
-        ],
-        "date": "2026-11-23",
-        "guid": "naver:market:38266",
-        "title": "유안타 AI 미국 주식시장 주간 시황 (26.11.23)",
-        "link": "https://stock.naver.com/research/market/38266",
-        "by": "유안타증권"
-      },
-      {
-        "label": "증권사 경제분석",
-        "slot": "",
-        "summary": [
-          "성장률 전망 상향은 반도체 가중치 확대, 2027년 성장은 물량 증가율이 좌우",
-          "2027년 성장률 전망에 대한 눈높이가 올라가고 있음, 이는 경기 가속이 아닌 반도체 가중치의 확대에 기인.",
-          "실질 GDP 성장률은 업종별 물량 증가율을 전년 명목 비중으로 가중 합산한 값인데, 반도체 가격 급등으로 반도체가 속한 업종이 명목 GDP에서 차지하는 비중이 2025년 9.0%에서 2026년 …",
-          "결국 2027년 성장률 전망의 차이는 반도체 물량 가정의 차이.",
-          "당사는 2027년 반도체 물량 증가율이 횡보할 것으로 판단하며 성장률 전망 2.8%를 유지."
-        ],
-        "date": "2026-11-23",
-        "guid": "naver:economy:14057",
-        "title": "[11월 3주차] 경제의 판도를 움직이는 변수들: 성장률 상향 조정에도 금리와 환율의 경로는 바뀌지 않는다",
-        "link": "https://stock.naver.com/research/economy/14057",
-        "by": "유안타증권"
-      },
-      {
-        "label": "증권사 투자전략",
-        "slot": "",
-        "summary": [
-          "금주 증시는 젠슨 황 복귀 거부, 중국 AI 규제 우려, 금리 인상 경계 등이 기술주를 압박.",
-          "엔비디아 호실적·앤트로픽 상장에도 지수 반등 제한",
-          "차주는 추수감사절 단축 주간으로 유동성이 줄어드는 가운데 GDP·근원 PCE가 금리 기대를 좌우할 전망.",
-          "물가 둔화 시 성장·기술주 반등 여지가 있으나, HPE·Dell 실적을 통한 AI 서버 수요 확인 필요",
-          "미·일 금리차에 따른 환헤지 캐리와 AI주 조정 국면의 방어력에 주목해, 일본 수출·배당주에 환헤지로 투자하는 ETF ‘DXJ’ 소개"
-        ],
-        "date": "2026-11-23",
-        "guid": "naver:invest:40897",
-        "title": "키움 글로벌 키차트(11월 3주)",
-        "link": "https://stock.naver.com/research/invest/40897",
-        "by": "키움증권"
-      }
-    ],
     "2026-11-25": [
       {
         "label": "밤사이 미국 시장",
@@ -4253,6 +4243,52 @@
         "link": "https://stock.naver.com/research/invest/41051",
         "by": "키움증권"
       }
+    ],
+    "2026-12-08": [
+      {
+        "label": "밤사이 미국 시장",
+        "slot": "overnight",
+        "summary": [
+          "지난주는 미 장기금리 급등과 암호자산 붕괴가 맞물리며 AI 대형주에서 산업재·신흥국으로 자금이 이동한 한 주였습니다.",
+          "지수 자체는 보합권에 머물렀으나 내부에서는 뚜렷한 로테이션이 진행됐습니다.",
+          "[이번 주 키워드: 금리 급등 · AI 리더십 균열 · 비트코인 디레버리징]"
+        ],
+        "date": "2026-12-07",
+        "guid": "naver:market:38426",
+        "title": "유안타 AI 미국 주식시장 주간 시황 (26.12.07)",
+        "link": "https://stock.naver.com/research/market/38426",
+        "by": "유안타증권"
+      },
+      {
+        "label": "증권사 경제분석",
+        "slot": "",
+        "summary": [
+          "11월 미국 비농업부문 고용은 전월대비 0.6만 명 감소하면서 예상치(+9.0만 명, Bloomberg 기준) 하회.",
+          "9월과 10월 고용도 하향 조정.",
+          "실업률은 4.0%로 전월대비 0.1%p 하락, 경제활동참가율도 61.8%로 0.1%p 하락.",
+          "풀타임 취업자가 4개월 연속으로 늘어난 반면, 실업자는 2개월 연속 감소.",
+          "시간당 평균임금은 전월대비 0.2%(전년동월대비 3.0%) 상승."
+        ],
+        "date": "2026-12-07",
+        "guid": "naver:economy:14112",
+        "title": "11월 미국 고용: 회복을 논하기에는 이르다",
+        "link": "https://stock.naver.com/research/economy/14112",
+        "by": "한화투자증권"
+      },
+      {
+        "label": "증권사 투자전략",
+        "slot": "",
+        "summary": [
+          "금주 증시는 AI 투자심리 회복에도 금리·엔비디아 중국 칩 밀반출 논란으로 상승폭 제한",
+          "차주는 FOMC 금리 결정과 CPI, 브로드컴·어도비 실적을 확인하는 가운데 연방정부 임시예산 시한 등으로 변동성 확대 전망",
+          "AI 데이터센터발 전력 수요 확대와 송전망 인허가 개혁법 서명으로 본격화되는 전력망 투자 사이클에 주목해, 송배전·전력기기·엔지니어링 기업에 분산 투자하는 ETF 'GRID' 소개"
+        ],
+        "date": "2026-12-07",
+        "guid": "naver:invest:41065",
+        "title": "키움 글로벌 키차트(12월 1주)",
+        "link": "https://stock.naver.com/research/invest/41065",
+        "by": "키움증권"
+      }
     ]
   },
   "reports_used": [
@@ -4310,6 +4346,7 @@
     "naver:economy:14094",
     "naver:economy:14095",
     "naver:economy:14096",
+    "naver:economy:14112",
     "naver:invest:40559",
     "naver:invest:40569",
     "naver:invest:40571",
@@ -4354,6 +4391,7 @@
     "naver:invest:41049",
     "naver:invest:41051",
     "naver:invest:41053",
+    "naver:invest:41065",
     "naver:market:38041",
     "naver:market:38056",
     "naver:market:38069",
@@ -4386,10 +4424,10 @@
     "naver:market:38385",
     "naver:market:38388",
     "naver:market:38396",
-    "naver:market:38406"
+    "naver:market:38406",
+    "naver:market:38426"
   ],
   "sent": [
-    "2026-11-24",
     "2026-11-25",
     "2026-11-26",
     "2026-11-27",
@@ -4402,33 +4440,10 @@
     "2026-12-04",
     "2026-12-05",
     "2026-12-06",
-    "2026-12-07"
+    "2026-12-07",
+    "2026-12-08"
   ],
   "markets_history": {
-    "2026-11-17": {
-      "KOSPI": "5,100.50",
-      "KOSDAQ": "665.65",
-      "KR 3Y": "3.74%",
-      "US 2Y": "4.83%",
-      "US 10Y": "5.12%",
-      "US 30Y": "5.46%",
-      "10Y-2Y spread": "+29bp",
-      "USD/KRW": "1,334.9",
-      "USD/JPY": "159.60",
-      "USD/EUR": "0.9079",
-      "S&P 500": "7,416.99",
-      "나스닥": "24,509.76",
-      "다우": "51,608.88",
-      "유로스톡스 50": "6,348.35",
-      "니케이 225": "59,662.02",
-      "상해종합": "3,602.57",
-      "항셍": "23,753.84",
-      "WTI": "$85.57",
-      "브렌트유": "$92.42",
-      "금": "$3,856.80",
-      "구리 (경기 선행)": "$5.9905",
-      "VIX (공포 지수)": "24.00"
-    },
     "2026-11-18": {
       "KOSPI": "4,968.48",
       "KOSDAQ": "650.06",
@@ -4896,6 +4911,30 @@
       "금": "$3,756.40",
       "구리 (경기 선행)": "$5.5780",
       "VIX (공포 지수)": "21.67"
+    },
+    "2026-12-08": {
+      "KOSPI": "5,223.94",
+      "KOSDAQ": "707.27",
+      "KR 3Y": "3.70%",
+      "US 2Y": "4.86%",
+      "US 10Y": "5.08%",
+      "US 30Y": "5.42%",
+      "10Y-2Y spread": "+22bp",
+      "USD/KRW": "1,312.3",
+      "USD/JPY": "160.43",
+      "USD/EUR": "0.9204",
+      "S&P 500": "7,222.57",
+      "나스닥": "23,826.04",
+      "다우": "50,420.85",
+      "유로스톡스 50": "6,188.39",
+      "니케이 225": "59,623.36",
+      "상해종합": "3,600.62",
+      "항셍": "22,351.86",
+      "WTI": "$81.28",
+      "브렌트유": "$89.53",
+      "금": "$3,772.90",
+      "구리 (경기 선행)": "$5.4895",
+      "VIX (공포 지수)": "23.34"
     }
   },
   "estate": {
@@ -8211,6 +8250,22 @@
         "link": "https://blog.naver.com/palmarius/222631179554",
         "summary": "공동현상(Cavitation)은 액체가 빠른 속도로 운동할 때, 액체의 압력이 증기압 이하로 낮아져서 액체 내에 증기 기포가 발생하는 현상을 의미한다. 이때 기포에 의해 생긴 공동(빈 공간, cavity)이 유체와 함께 이동하는데, 다시 압력이 높아지면 급격히 액화하면서 충격이 발생한다."
       }
+    ],
+    "2026-12-08": [
+      {
+        "kind": "이어 읽기",
+        "label": "플랜트공학",
+        "title": "2. 방사선 방호 원칙(ICRP 방호원칙, 방사선 방호 3대원칙, 외부피폭, 내부피폭)",
+        "link": "https://blog.naver.com/palmarius/222656526206",
+        "summary": "■ ICRP(International Commission on Radiological Protection, 국제방사선방어위원회) 방호 원칙 ① 행위의 정당화(Justification of a Practice)"
+      },
+      {
+        "kind": "이어 읽기",
+        "label": "배관기술",
+        "title": "플랜트 배관재료 : 금속재료의 기계적 성질 (1) (강도, 경도, 인성, 응력-변형률 선도, 강도와 경도의 관계)",
+        "link": "https://blog.naver.com/palmarius/222613681838",
+        "summary": "금속재료의 성질을 분류하는 여러 가지 방법이 있지만, 가장 대표적인 4가지 성질로 물리적 성질, 기계적 성질, 화학적 성질, 가공적 성질이 있다. 먼저, 물리적 성질은 물질 자체가 갖고 있는 고유의 성질로 비중, 용융점, 비열, 열전도율 등이 있다."
+      }
     ]
   },
   "plant_pool": {
@@ -9874,10 +9929,12 @@
   "plant_seen": [
     "222612568341",
     "222612838152",
+    "222613681838",
     "222630496115",
     "222631179554",
     "222635475131",
     "222655485637",
+    "222656526206",
     "222705637126",
     "223867117043",
     "224259949147",
@@ -10231,6 +10288,25 @@
         "more": 0,
         "home": "https://blog.naver.com/tosoha1"
       }
+    ],
+    "2026-12-08": [
+      {
+        "label": "메르의 블로그",
+        "posts": [
+          {
+            "title": "SK하이닉스가 미국 공장을 포기한 비밀 (feat 삼성전자)",
+            "link": "https://blog.naver.com/ranto28/224507167574",
+            "category": "경제/주식/국제정세/사회"
+          },
+          {
+            "title": "오픈AI에 무슨 일이 생긴 걸까?",
+            "link": "https://blog.naver.com/ranto28/224506722778",
+            "category": "피드메이커4기(경제)"
+          }
+        ],
+        "more": 0,
+        "home": "https://blog.naver.com/ranto28"
+      }
     ]
   },
   "blogs_seen": [
@@ -10266,6 +10342,8 @@
     "https://blog.naver.com/ranto28/224505110422",
     "https://blog.naver.com/ranto28/224505759730",
     "https://blog.naver.com/ranto28/224506161916",
+    "https://blog.naver.com/ranto28/224506722778",
+    "https://blog.naver.com/ranto28/224507167574",
     "https://blog.naver.com/tosoha1/224496213240",
     "https://blog.naver.com/tosoha1/224504310783",
     "https://blog.naver.com/tosoha1/224505730160"
