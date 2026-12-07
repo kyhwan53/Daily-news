@@ -240,7 +240,7 @@ def build_articles(day, state):
     return picks
 
 
-def render_email(queue, articles, day, markets_html="", reports_html="", cards_html="", weekly_html="", global_html="",
+def render_email(queue, articles, day, ahead_html="", reports_html="", cards_html="", weekly_html="", now_html="",
                  portfolio_html="", earnings_html="", plant_html="", blogs_html=""):
     total = sum(e["minutes"] or 0 for e in queue)
     card = "background:#fff;border:1px solid #e3e6ea;border-radius:10px;padding:14px 16px;margin:0 0 10px"
@@ -267,16 +267,19 @@ def render_email(queue, articles, day, markets_html="", reports_html="", cards_h
         )
     read = article_cards([a for a in articles if a.get("section") != "business"])
     english_article = article_cards([a for a in articles if a.get("section") == "business"])
-    # Two blocks under banners: STUDY (the English business article is reading practice, next to the phrase
-    # cards drawn from articles) and ECONOMY (data, reports, earnings; earnings last)
+    # Every block sits under a banner. STUDY: the English business article is reading practice, next to the phrase
+    # cards drawn from articles. ECONOMY: last night (US close, markets) -> reading (headlines, reports) -> what is
+    # ahead (rate decisions, calendar, earnings) -> the owner's portfolio picks.
     def banner(text, color):
         return (f"<div style='font-size:15px;font-weight:700;color:#fff;background:{color};border-radius:8px;"
                 f"padding:8px 14px;margin:26px 0 4px'>{text}</div>")
-    study = banner("STUDY · 영어·일본어 공부", "#2f6fed") + english_article + cards_html if (english_article or cards_html) else ""
+    tip = ("<div style='font-size:12px;color:#6b7280;margin:4px 0 0;line-height:1.5'>"
+           "Tip: while reading, note 3 phrases you could reuse in a meeting or presentation.</div>")
+    study = banner("STUDY · 영어·일본어 공부", "#2f6fed") + english_article + cards_html + tip if (english_article or cards_html) else ""
     plant_block = (banner("PLANT · 플랜트 엔지니어링", "#0f766e") + plant_html) if plant_html else ""
     blog_block = (banner("BLOGS · 구독 블로그", "#92400e") + blogs_html) if blogs_html else ""
-    economy = (banner("ECONOMY · 경제", "#1f2937") + global_html + reports_html + markets_html + earnings_html) if (
-        global_html or reports_html or markets_html or earnings_html) else ""
+    economy_parts = now_html + reports_html + ahead_html + earnings_html + portfolio_html
+    economy = (banner("ECONOMY · 경제", "#1f2937") + economy_parts) if economy_parts else ""
     return (
         "<div style='max-width:600px;margin:0 auto;background:#f4f6f8;padding:18px;"
         "font-family:Segoe UI,Arial,sans-serif;color:#111'>"
@@ -285,15 +288,13 @@ def render_email(queue, articles, day, markets_html="", reports_html="", cards_h
         f"{weekly_html}"
         + (("<div style='font-size:12px;font-weight:700;letter-spacing:.06em;color:#6b7280;margin:16px 0 6px'>LISTEN"
             f" · about {total} min</div>{listen}") if queue else "")
-        + "<div style='font-size:12px;font-weight:700;letter-spacing:.06em;color:#6b7280;margin:16px 0 6px'>READ</div>"
-        f"{read or '<div style=color:#6b7280>No new articles today.</div>'}"
+        + banner("READ · 오늘의 주요 뉴스", "#0f9d58")
+        + f"{read or '<div style=color:#6b7280>No new articles today.</div>'}"
         f"{study}"
         f"{plant_block}"
         f"{economy}"
         f"{blog_block}"
-        f"{portfolio_html}"
-        "<div style='font-size:12px;color:#6b7280;margin-top:14px;line-height:1.5'>"
-        "Tip: while reading, note 3 phrases you could reuse in a meeting or presentation.</div></div>"
+        "</div>"
     )
 
 
@@ -358,8 +359,10 @@ def main():
     cards_html = (cards.render_english(cards.english(day)) + news_english.render(news_en)
                   + cards.render_japanese(cards.japanese(day), day))
     weekly_html = cards.render_weekly(state, day) if day.weekday() == 6 else ""
-    global_html = indicators.render_global(markets, reports.render(korea, "overnight"))
-    parts = (queue, articles, day, indicators.render(markets), reports.render(korea), cards_html, weekly_html, global_html)
+    now_html = (indicators.render_overnight(markets, reports.render(korea, "overnight")) + indicators.render(markets)
+                + indicators.render_headlines(markets))
+    ahead_html = indicators.render_banks(markets) + indicators.render_calendar(markets)
+    parts = (queue, articles, day, ahead_html, reports.render(korea), cards_html, weekly_html, now_html)
     earnings_html = indicators.render_earnings(markets)
     plant_html = cards.render_water(day) + (plant.render(plant.pick(day, state, PLANT)) if PLANT else "")
     blogs_html = blogs.render(blogs.pick(day, state, BLOGS)) if BLOGS else ""

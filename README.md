@@ -70,9 +70,9 @@
 > 로컬 테스트는 `python build_daily.py`(발송 없음)만 쓰고, 그 뒤 `git checkout state.json docs/feed.xml`로 되돌리거나 `git pull`로 최신 상태를 받으세요.
 
 ## 시장 지표 / 경제 일정 (`indicators.py`)
-메일 하단에 코스피·코스닥·국고채 3년(네이버 증권 비공식 JSON), 미국채 2Y/10Y/30Y 금리와 10Y-2Y 스프레드(US Treasury 공식 CSV), USD/KRW·JPY·EUR(Frankfurter/ECB),
+메일 하단에 코스피·코스닥(네이버 증권 일별 종가 — 장 시작 전 실시간 시세는 변동이 0으로 나와서 쓰지 않음)·국고채 3년(네이버 증권 비공식 JSON), 미국채 2Y/10Y/30Y 금리와 10Y-2Y 스프레드(네이버 증권 시세, 실패하면 US Treasury 공식 CSV — 공식 CSV는 06:00 KST 이후에 올라와 2~4일 늦었음), USD/KRW·JPY·EUR(Frankfurter/ECB),
 앞으로 3일간 주요 통화(USD/EUR/GBP/JPY/CNY)의 고영향 경제지표 일정(Forex Factory 주간 JSON, KST 환산)을 넣습니다.
-세계 경제 칸에는 밤사이 미국 시장 요약(증권사 미국 마감 시황, `slot = "overnight"`), 세계 증시 7개(미·유럽·일·중·홍콩),
+세계 경제 칸에는 밤사이 미국(S&P 500·나스닥·다우·VIX 마감 + 증권사 미국 시황 리포트, `slot = "overnight"`; 리포트는 06:00 이후 나오므로 전날 것이 오고, 이미 보낸 것보다 새 리포트가 없으면 빠짐), 세계 증시 7개(미·유럽·일·중·홍콩),
 원자재·위험 지표(WTI, 브렌트, 금, 구리, VIX; 네이버 증권 비공식 JSON), 중앙은행 금리(뉴욕 연준 공식 API의 연준 목표·실효금리,
 한국은행 통화정책 RSS의 기준금리, 다음 회의일은 `config.toml`의 `[central_banks]`), 해외 경제 헤드라인(CNBC Economy, 연준 통화정책
 보도자료 RSS; 제목과 링크만)을 넣습니다.

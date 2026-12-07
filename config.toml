@@ -137,7 +137,7 @@ rss = "https://feeds.npr.org/1167/rss.xml"
 # prefer: 제목에 이 단어가 있는 리포트를 우선 (없으면 조회수 1위)
 [[report]]
 key = "nv_us_close"
-label = "밤사이 미국 시장"
+label = "미국 시황 리포트"
 naver = "market"
 slot = "overnight"
 order = "newest"

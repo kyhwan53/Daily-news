@@ -119,11 +119,18 @@ def pick(sources, day, state):
         pool = [r for r in items if r["guid"] not in seen and since <= r["date"] <= day and r["title"]]
         prefer = src.get("prefer", [])
         newest = src.get("order") == "newest"
+        if newest:
+            # A daily market wrap is only worth it if it is newer than the last one shown: on weekends the pool
+            # still held older unseen wraps, so the email went back to an earlier session (12/6 showed a 12/3 wrap).
+            last = max((p["date"] for d, ps in cache.items() if d < str(day) for p in ps
+                        if p.get("key") == src["key"] or p.get("label") == src["label"]
+                        or (src.get("slot") and p.get("slot") == src["slot"])), default="")
+            pool = [r for r in pool if str(r["date"]) > last]
         pool.sort(key=lambda r: (any(w in r["title"] for w in prefer), r["date"] if newest else r["reads"],
                                  r["reads"] if newest else r["date"]), reverse=True)
         for r in pool[:src.get("count", 1)]:
             seen.add(r["guid"])
-            picks.append({"label": src["label"], "slot": src.get("slot", ""), "summary": _summary(r["raw"]), "date": str(r["date"]),
+            picks.append({"key": src["key"], "label": src["label"], "slot": src.get("slot", ""), "summary": _summary(r["raw"]), "date": str(r["date"]),
                           **{k: r[k] for k in ("guid", "title", "link", "by")}})
     state["reports_used"] = sorted(seen)[-500:]
     cache[str(day)] = picks
@@ -142,7 +149,8 @@ def _bullets(lines):
 
 
 def render(picks, slot=""):
-    """Cards for the picks in `slot` ("" = KOREA REPORTS, "overnight" = OVERNIGHT · US at the top of the global block)."""
+    """Cards for the picks in `slot`: "" = KOREA REPORTS with its heading, "overnight" = cards only
+    (indicators.render_overnight puts them under the US close)."""
     picks = [r for r in picks if r.get("slot", "") == slot]
     if not picks:
         return ""
@@ -159,4 +167,4 @@ def render(picks, slot=""):
         f"<div style='font-size:13px;margin-top:8px'><a style='{link}' href='{escape(r['link'])}'>리포트 보기 →</a></div></div>"
         for r in picks
     )
-    return f"<div style='{head}'>{'OVERNIGHT · 밤사이 미국' if slot == 'overnight' else 'KOREA REPORTS'}</div>{cards}"
+    return cards if slot == "overnight" else f"<div style='{head}'>KOREA REPORTS · 국내 리포트</div>{cards}"

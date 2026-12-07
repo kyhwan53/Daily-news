@@ -49,7 +49,30 @@ def _get(url, timeout=30, tries=3):
         time.sleep(3 * (i + 1))
 
 
+def _naver_bond(code):
+    return json.loads(_get(f"https://m.stock.naver.com/front-api/marketIndex/productDetail?category=bond&reutersCode={code}"))["result"]
+
+
+def _us_yields_naver():
+    cur, prev, asof = {}, {}, None
+    for tenor in ("2Y", "10Y", "30Y"):
+        r = _naver_bond(f"US{tenor}T=RR")
+        cur[tenor] = float(r["closePrice"])
+        prev[tenor] = cur[tenor] - float(r["fluctuations"])  # change in percentage points vs the previous close
+        asof = asof or r["localTradedAt"][:10]
+    out = [(f"US {t}", f"{cur[t]:.2f}%", (cur[t] - prev[t]) * 100, "bp") for t in cur]
+    spread, pspread = cur["10Y"] - cur["2Y"], prev["10Y"] - prev["2Y"]
+    out.append(("10Y-2Y spread", f"{spread * 100:+.0f}bp", (spread - pspread) * 100, "bp"))
+    return asof, out
+
+
 def treasury_yields(day):
+    """US 2Y/10Y/30Y. Naver's quotes first: Treasury publishes the official curve after the 06:00 KST run (some
+    days not until the next US evening), so the CSV left the email two to four days behind. The CSV is the fallback."""
+    try:
+        return _us_yields_naver()
+    except Exception as e:  # noqa: BLE001
+        print(f"  (US yields from Naver failed, using the Treasury CSV: {e})")
     rows = []
     for year in (day.year, day.year - 1):  # fall back to last year right after New Year
         url = ("https://home.treasury.gov/resource-center/data-chart-center/interest-rates/"
@@ -87,10 +110,12 @@ def fx(day):
 def korea(day):
     out, asof = [], None
     for code, name in (("KOSPI", "KOSPI"), ("KOSDAQ", "KOSDAQ")):
-        it = json.loads(_get(f"https://m.stock.naver.com/api/index/{code}/basic"))
+        # The last daily close, not the live quote: before the open (06:00 KST) the live quote shows yesterday's
+        # close stamped with today's date and a change of 0.00%, so the email showed "–" every morning.
+        it = json.loads(_get(f"https://m.stock.naver.com/api/index/{code}/price?pageSize=1&page=1"))[0]
         asof = asof or it["localTradedAt"][:10]
         out.append((name, it["closePrice"], float(it["fluctuationsRatio"]), "%"))
-    bond = json.loads(_get("https://m.stock.naver.com/front-api/marketIndex/productDetail?category=bond&reutersCode=KR3YT=RR"))["result"]
+    bond = _naver_bond("KR3YT=RR")
     out.append(("KR 3Y", f"{float(bond['closePrice']):.2f}%", float(bond["fluctuations"]) * 100, "bp"))
     return asof, out
 
@@ -297,12 +322,30 @@ def _md(d):
     return f"{int(d[5:7])}/{int(d[8:10])}"
 
 
-def render_global(data, overnight_html=""):
-    """Overnight US recap, next central-bank decision dates, economy headlines (world indices and commodities are
-    still fetched for the Sunday weekly chart but not shown daily)."""
-    card = "background:#fff;border:1px solid #e3e6ea;border-radius:10px;padding:12px 16px;margin:0 0 10px"
-    head = "font-size:12px;font-weight:700;letter-spacing:.06em;color:#6b7280;margin:16px 0 6px"
-    parts = [overnight_html]
+CARD = "background:#fff;border:1px solid #e3e6ea;border-radius:10px;padding:12px 16px;margin:0 0 10px"
+HEAD = "font-size:12px;font-weight:700;letter-spacing:.06em;color:#6b7280;margin:16px 0 6px"
+
+
+def render_overnight(data, report_cards=""):
+    """The US close (S&P 500, Nasdaq, Dow, VIX), then the latest broker market report. The reports come out after
+    the 06:00 KST send, so on their own they always described the session before last."""
+    rows = [r for r in (data.get("world") or (None, []))[1] if r[0] in ("S&P 500", "나스닥", "다우")]
+    rows += [r for r in (data.get("commodities") or (None, []))[1] if r[0].startswith("VIX")]
+    close = ""
+    if rows:
+        asof = data["world"][0] if data.get("world") else ""
+        cells = "".join(f"<td style='padding:2px 10px 2px 0;vertical-align:top'><div style='font-size:12px;color:#6b7280'>"
+                        f"{escape(n.replace(' (공포 지수)', ''))}</div><div style='font-size:15px;font-weight:700'>{escape(v)}</div>"
+                        f"<div style='font-size:12px'>{_arrow(d, u)}</div></td>" for n, v, d, u in rows)
+        close = (f"<div style='{CARD}'><div style='font-size:12px;color:#6b7280;margin-bottom:4px'>미국 마감"
+                 f"{' · ' + _md(asof) + ' (미국 날짜)' if asof else ''}</div><table style='width:100%'><tr>{cells}</tr></table></div>")
+    if not (close or report_cards):
+        return ""
+    return f"<div style='{HEAD}'>OVERNIGHT · 밤사이 미국</div>{close}{report_cards}"
+
+
+def render_banks(data):
+    """Next rate decisions of the Fed and the BOK, with the current rates."""
     banks = data.get("banks") or {}
     cells = []
     if "fed" in banks:
@@ -313,23 +356,25 @@ def render_global(data, overnight_html=""):
         b = banks["bok"]
         cells.append(("한국은행 금통위", f"다음 결정 {_md(b['next'])}" if b.get("next") else "일정 미발표",
                       f"현재 {escape(b['rate'])} (최근 {escape(b['decision'])})" + ("" if b.get("next") else "<br>한국은행이 다음 일정을 아직 공표하지 않음")))
-    if cells:
-        tds = "".join(f"<td style='vertical-align:top;padding:4px 10px 4px 0;width:50%'><div style='font-size:12px;color:#6b7280'>{escape(t)}</div>"
-                      f"<div style='font-size:17px;font-weight:700'>{escape(v)}</div><div style='font-size:12px;color:#6b7280'>{sub}</div></td>"
-                      for t, v, sub in cells)
-        parts.append(f"<div style='{head}'>NEXT RATE DECISIONS · 다음 금리 결정</div><div style='{card}'><table style='width:100%'><tr>{tds}</tr></table></div>")
-    if data.get("headlines"):
-        lis = "".join(f"<li style='margin:0 0 5px'><a style='color:#111;text-decoration:none' href='{escape(link)}'>{escape(t)}</a>"
-                      f" <span style='color:#6b7280;font-size:12px'>· {escape(label)}</span></li>" for label, t, link in data["headlines"])
-        parts.append(f"<div style='{head}'>GLOBAL ECONOMY HEADLINES</div><div style='{card}'>"
-                     f"<ul style='margin:0;padding-left:18px;font-size:13.5px;line-height:1.5'>{lis}</ul></div>")
-    return "".join(parts)
+    if not cells:
+        return ""
+    tds = "".join(f"<td style='vertical-align:top;padding:4px 10px 4px 0;width:50%'><div style='font-size:12px;color:#6b7280'>{escape(t)}</div>"
+                  f"<div style='font-size:17px;font-weight:700'>{escape(v)}</div><div style='font-size:12px;color:#6b7280'>{sub}</div></td>"
+                  for t, v, sub in cells)
+    return f"<div style='{HEAD}'>NEXT RATE DECISIONS · 다음 금리 결정</div><div style='{CARD}'><table style='width:100%'><tr>{tds}</tr></table></div>"
+
+
+def render_headlines(data):
+    if not data.get("headlines"):
+        return ""
+    lis = "".join(f"<li style='margin:0 0 5px'><a style='color:#111;text-decoration:none' href='{escape(link)}'>{escape(t)}</a>"
+                  f" <span style='color:#6b7280;font-size:12px'>· {escape(label)}</span></li>" for label, t, link in data["headlines"])
+    return (f"<div style='{HEAD}'>HEADLINES · 해외 경제 헤드라인</div><div style='{CARD}'>"
+            f"<ul style='margin:0;padding-left:18px;font-size:13.5px;line-height:1.5'>{lis}</ul></div>")
 
 
 def render(data):
-    card = "background:#fff;border:1px solid #e3e6ea;border-radius:10px;padding:12px 16px;margin:0 0 10px"
-    head = "font-size:12px;font-weight:700;letter-spacing:.06em;color:#6b7280;margin:16px 0 6px"
-    parts = []
+    """MARKETS table: Korea, US Treasuries, FX."""
     rows_html = ""
     for key in ("korea", "yields", "fx"):
         if data.get(key):
@@ -339,23 +384,27 @@ def render(data):
                 f"<td style='text-align:right;padding-left:12px;font-size:13px'>{_arrow(d, u)}</td></tr>"
                 for n, v, d, u in rows
             ) + f"<tr><td colspan=3 style='font-size:11px;color:#9ca3af;padding-bottom:6px'>as of {escape(asof)}</td></tr>"
-    if rows_html:
-        parts.append(f"<div style='{head}'>MARKETS</div><div style='{card}'><table style='width:100%;font-size:14px'>{rows_html}</table></div>")
+    if not rows_html:
+        return ""
+    return f"<div style='{HEAD}'>MARKETS · 지표</div><div style='{CARD}'><table style='width:100%;font-size:14px'>{rows_html}</table></div>"
+
+
+def render_calendar(data):
     cal = data.get("calendar")
-    if cal is not None:
-        if cal:
-            lines = "".join(
-                f"<tr><td style='padding:3px 8px 3px 0;white-space:nowrap;color:#6b7280'>{w:%m/%d %H:%M}</td>"
-                f"<td style='padding:3px 8px 3px 0'><b>{escape(it['country'])}</b></td>"
-                f"<td style='padding:3px 0'>{escape(it['title'])}"
-                f"{'<br><span style=font-size:12px;color:#6b7280>forecast ' + escape(it['forecast']) + ' · prev ' + escape(it['previous']) + '</span>' if it.get('forecast') or it.get('previous') else ''}</td></tr>"
-                for w, it in cal
-            )
-        else:
-            lines = "<tr><td style='color:#6b7280'>No high-impact releases in the next 3 days.</td></tr>"
-        parts.append(f"<div style='{head}'>CALENDAR · next 3 days, KST, high impact</div>"
-                     f"<div style='{card}'><table style='font-size:14px'>{lines}</table></div>")
-    return "".join(parts)
+    if cal is None:
+        return ""
+    if cal:
+        lines = "".join(
+            f"<tr><td style='padding:3px 8px 3px 0;white-space:nowrap;color:#6b7280'>{w:%m/%d %H:%M}</td>"
+            f"<td style='padding:3px 8px 3px 0'><b>{escape(it['country'])}</b></td>"
+            f"<td style='padding:3px 0'>{escape(it['title'])}"
+            f"{'<br><span style=font-size:12px;color:#6b7280>forecast ' + escape(it['forecast']) + ' · prev ' + escape(it['previous']) + '</span>' if it.get('forecast') or it.get('previous') else ''}</td></tr>"
+            for w, it in cal
+        )
+    else:
+        lines = "<tr><td style='color:#6b7280'>No high-impact releases in the next 3 days.</td></tr>"
+    return (f"<div style='{HEAD}'>CALENDAR · 경제 일정 (3일, KST, 고영향)</div>"
+            f"<div style='{CARD}'><table style='font-size:14px'>{lines}</table></div>")
 
 
 def render_earnings(data):
