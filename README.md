@@ -14,12 +14,12 @@
 | `config.toml` | **사용자가 고치는 유일한 설정**: 팟캐스트 소스, 외신 기사 소스, 요일별 편성, 수신/게시 주소 |
 | `sources.py` | config.toml 로드/검증 |
 | `build_daily.py` | 오늘의 큐 선정 → `docs/feed.xml` 생성 → 메일 HTML 생성/발송 |
-| `cards.py` | 업무 영어 표현·일본어 0단계 카드(하루 한 칸씩) + 일요일 주간 정리 |
-| `templates/study.html` | 일본어 학습 페이지 틀(글자·표현, 퀴즈). 매일 실행 때 데이터를 넣어 `docs/study.html`로 게시 |
+| `cards.py` | 업무 영어 표현·일본어 0단계 카드(하루 한 칸씩), 자격증 하루 한 문제(`config.toml`의 `[[cert]]` + `content/cert_cards.toml`: 화공기사·수질환경기사·건설기계설비기사 각각 그날 과목의 개념 2줄과 4지선다 1문제, 정답·해설은 메일 맨 아래) + 일요일 주간 정리 |
+| `templates/study.html` | 복습 페이지 틀(일본어 글자·표현, 일본어 퀴즈, 자격증 문제: 날짜별로 넘겨 보며 눌러서 채점, 푼 기록은 그 기기 브라우저에만). 매일 실행 때 데이터를 넣어 `docs/study.html`로 게시 |
 | `blogs.py` | 구독 블로그: `config.toml`의 `[[blog]]`(메르, 홍춘욱, 이것 또한 지나가리라, 천영록)에서 최근 36시간의 안 보낸 새 글 제목·링크만 블로그별 최대 2~3개 |
 | `plant.py` | 플랜트 엔지니어링 읽을거리: 네이버 블로그(palmarius)에서 하루 2개(새 글 1 + 카테고리별 이어 읽기 1). 제목·두 문장 도입부·링크만 사용 |
-| `news_english.py` | 기사 속 업무 영어: `content/news_english.toml`의 표현 중 그날 기사·헤드라인에 실제로 나온 것을 원문 문장과 함께 하루 최대 2개. 메일에서 보여 주고 끝(저장 없음) |
-| `content/*.toml` | 카드 내용: 업무 영어 표현(`business_english.toml`), 가나·여행 표현(`japanese.toml`). 직접 추가 가능 |
+| `news_english.py` | 기사 속 업무 영어: `content/news_english.toml`의 표현 중 그날 기사·헤드라인에 실제로 나온 것을 원문 문장과 함께 하루 최대 2개. 14일 안에 보낸 표현은 다시 고르지 않음(`state.json`의 `news_english`) |
+| `content/*.toml` | 카드 내용: 업무 영어 표현(`business_english.toml`), 가나·여행 표현(`japanese.toml`), 자격증 문제(`cert_cards.toml`, 과목당 3장). 직접 추가 가능 |
 | `reports.py` | 국내 리포트(네이버 증권 리서치의 증권사 리포트, 한국은행 RSS) 선정 → 메일 섹션 |
 | `manage.py` | 소스 추가/삭제/점검 CLI |
 | `portfolio.py` | 포트폴리오(비공개 저장소 portfolio_managing)의 알파 매수 후보 상위 10개 → **본인에게 가는 메일에만** 넣는 섹션. 로그·저장소에는 남기지 않음 |

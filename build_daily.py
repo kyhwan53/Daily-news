@@ -241,7 +241,7 @@ def build_articles(day, state):
 
 
 def render_email(queue, articles, day, ahead_html="", reports_html="", cards_html="", weekly_html="", now_html="",
-                 portfolio_html="", earnings_html="", plant_html="", blogs_html=""):
+                 portfolio_html="", earnings_html="", plant_html="", blogs_html="", cert_html="", answers_html=""):
     total = sum(e["minutes"] or 0 for e in queue)
     card = "background:#fff;border:1px solid #e3e6ea;border-radius:10px;padding:14px 16px;margin:0 0 10px"
     tag = "display:inline-block;font-size:11px;font-weight:600;color:#fff;background:#2f6fed;border-radius:4px;padding:2px 7px"
@@ -276,6 +276,7 @@ def render_email(queue, articles, day, ahead_html="", reports_html="", cards_htm
     tip = ("<div style='font-size:12px;color:#6b7280;margin:4px 0 0;line-height:1.5'>"
            "Tip: while reading, note 3 phrases you could reuse in a meeting or presentation.</div>")
     study = banner("STUDY · 영어·일본어 공부", "#2f6fed") + english_article + cards_html + tip if (english_article or cards_html) else ""
+    cert_block = (banner("CERT · 자격증 하루 한 문제", "#b45309") + cert_html) if cert_html else ""
     plant_block = (banner("PLANT · 플랜트 엔지니어링", "#0f766e") + plant_html) if plant_html else ""
     blog_block = (banner("BLOGS · 구독 블로그", "#92400e") + blogs_html) if blogs_html else ""
     economy_parts = now_html + reports_html + ahead_html + earnings_html + portfolio_html
@@ -291,9 +292,11 @@ def render_email(queue, articles, day, ahead_html="", reports_html="", cards_htm
         + banner("READ · 오늘의 주요 뉴스", "#0f9d58")
         + f"{read or '<div style=color:#6b7280>No new articles today.</div>'}"
         f"{study}"
+        f"{cert_block}"
         f"{plant_block}"
         f"{economy}"
         f"{blog_block}"
+        f"{answers_html}"
         "</div>"
     )
 
@@ -355,7 +358,7 @@ def main():
     for old in sorted(hist)[:-21]:
         del hist[old]
     cards.write_study_page(day)
-    news_en = news_english.pick(articles, markets.get("headlines") or [])
+    news_en = news_english.pick(articles, markets.get("headlines") or [], day, state)
     cards_html = (cards.render_english(cards.english(day)) + news_english.render(news_en)
                   + cards.render_japanese(cards.japanese(day), day))
     weekly_html = cards.render_weekly(state, day) if day.weekday() == 6 else ""
@@ -366,11 +369,12 @@ def main():
     earnings_html = indicators.render_earnings(markets)
     plant_html = cards.render_water(day) + (plant.render(plant.pick(day, state, PLANT)) if PLANT else "")
     blogs_html = blogs.render(blogs.pick(day, state, BLOGS)) if BLOGS else ""
-    html = render_email(*parts, earnings_html=earnings_html, plant_html=plant_html, blogs_html=blogs_html)
+    extra = {"earnings_html": earnings_html, "plant_html": plant_html, "blogs_html": blogs_html,
+             "cert_html": cards.render_cert(day), "answers_html": cards.render_cert_answers(day)}
+    html = render_email(*parts, **extra)
     # Portfolio buy candidates go only into the owner's copy (never to EXTRA_RECIPIENTS, never printed: public repo)
     mine_html = portfolio.render(portfolio.load(day))
-    html_me = (render_email(*parts, portfolio_html=mine_html, earnings_html=earnings_html, plant_html=plant_html,
-                          blogs_html=blogs_html) if mine_html else html)
+    html_me = render_email(*parts, portfolio_html=mine_html, **extra) if mine_html else html
     print(f"  portfolio section: {'included (owner only)' if mine_html else 'none'}")
     OUT.mkdir(exist_ok=True)
     (OUT / "email.html").write_text(html_me, encoding="utf-8")

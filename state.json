@@ -8104,6 +8104,24 @@
         "link": "https://www.theguardian.com/business/2026/nov/27/norse-atlantic-airways-files-for-bankruptcy-cancels-all-future-flights",
         "source": "Guardian Business"
       }
+    ],
+    "2026-12-08": [
+      {
+        "en": "merger",
+        "ko": "합병",
+        "sentence": "Elon Musk’s Tesla and SpaceX end merger talks.",
+        "match": "merger",
+        "link": "https://www.theguardian.com/technology/2026/dec/07/elon-musk-tesla-spacex-end-merger-talks",
+        "source": "Guardian Business"
+      },
+      {
+        "en": "labor market",
+        "ko": "노동 시장",
+        "sentence": "AI is changing the labor market — even if it’s not killing jobs",
+        "match": "labor market",
+        "link": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html",
+        "source": "CNBC"
+      }
     ]
   },
   "plant": {

@@ -2,11 +2,13 @@
 economy headlines, shown with the sentence they were used in (no paid APIs: plain matching, no generation).
 
 Today's READ articles come first, then the global headlines, then a few extra business feeds so most
-days have a match. Nothing is stored: the section is shown in the email and that is all.
+days have a match. The day's picks are kept in state.json so an expression is not shown again for
+REPEAT_DAYS: a headline stays in the feeds for days, and without this "labor market" came four days running.
 """
 import re
 import tomllib
 import xml.etree.ElementTree as ET
+from datetime import timedelta
 from html import escape, unescape
 from pathlib import Path
 from urllib.parse import quote
@@ -17,6 +19,7 @@ with open(Path(__file__).parent / "content" / "news_english.toml", "rb") as f:
     EXPRS = tomllib.load(f)["expr"]
 
 PER_DAY = 2
+REPEAT_DAYS = 14
 EXTRA_FEEDS = [("CNBC Economy", "https://www.cnbc.com/id/20910258/device/rss/rss.html"),
                ("BBC Business", "https://feeds.bbci.co.uk/news/business/rss.xml"),
                ("Guardian Business", "https://www.theguardian.com/uk/business/rss")]
@@ -65,8 +68,14 @@ def _extra_texts():
     return out
 
 
-def pick(articles, headlines):
-    """Up to PER_DAY expressions found in today's texts: [{en, ko, sentence, match, link, source}]."""
+def pick(articles, headlines, day=None, state=None):
+    """Up to PER_DAY expressions found in today's texts: [{en, ko, sentence, match, link, source}].
+    With `state`, cached per day and skipping expressions shown in the last REPEAT_DAYS days."""
+    cache = state.setdefault("news_english", {}) if state is not None else {}
+    if day is not None and str(day) in cache:
+        return cache[str(day)]
+    since = str(day - timedelta(days=REPEAT_DAYS)) if day is not None else ""
+    recent = {p["en"] for d, ps in cache.items() if since <= d < str(day) for p in ps} if day is not None else set()
     texts = [(_join(a["title"], a["summary"].rstrip("…")), a["link"], a["label"]) for a in articles]
     texts += [(t, link, label) for label, t, link in headlines]
     found = []  # (rank, expression, sentence, matched text, link, source)
@@ -79,13 +88,17 @@ def pick(articles, headlines):
     found.sort(key=lambda f: (f[0] >= len(articles), " " not in f[1]["en"], f[0]))
     picks, used_sent, used_en = [], set(), set()
     for _, e, sent, match, link, label in found:
-        if e["en"] in used_en or sent in used_sent:
+        if e["en"] in used_en or e["en"] in recent or sent in used_sent:
             continue
         picks.append({"en": e["en"], "ko": e["ko"], "sentence": sent[:300], "match": match, "link": link, "source": label})
         used_en.add(e["en"])
         used_sent.add(sent)
         if len(picks) == PER_DAY:
             break
+    if day is not None and state is not None:
+        cache[str(day)] = picks
+        for old in sorted(cache)[:-30]:
+            del cache[old]
     return picks
 
 

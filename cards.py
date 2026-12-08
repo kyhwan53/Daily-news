@@ -15,7 +15,7 @@ from pathlib import Path
 from urllib.parse import quote
 
 from indicators import COMMODITIES, WORLD
-from sources import BASE_URL, CARDS_START, PLANT
+from sources import BASE_URL, CARDS_START, CERT_START, CERTS, PLANT
 
 CONTENT = Path(__file__).parent / "content"
 KANA_PER_DAY = 3
@@ -24,6 +24,10 @@ with open(CONTENT / "business_english.toml", "rb") as f:
     PHRASES = tomllib.load(f)["phrase"]
 with open(CONTENT / "water_plant.toml", "rb") as f:
     WATER_CARDS = tomllib.load(f)["card"]
+CERT_CARDS = {}
+with open(CONTENT / "cert_cards.toml", "rb") as f:
+    for _c in tomllib.load(f)["card"]:
+        CERT_CARDS.setdefault((_c["cert"], _c["subject"]), []).append(_c)
 with open(CONTENT / "japanese.toml", "rb") as f:
     _jp = tomllib.load(f)
 KANA = [("히라가나", k, r) for k, r in _jp["hiragana"]] + [("가타카나", k, r) for k, r in _jp["katakana"]]
@@ -125,7 +129,7 @@ def jp_quiz(day):
     return qs
 
 
-CIRCLED = "①②③"
+CIRCLED = "①②③④⑤"
 
 
 def write_study_page(day=None):
@@ -133,6 +137,12 @@ def write_study_page(day=None):
     last = _n(day) + 3 if day else 0  # quiz for every day up to a few days ahead of the build
     data = {"start": CARDS_START, "kanaPerDay": KANA_PER_DAY, "kana": KANA, "jpPhrases": JP_PHRASES,
             "quiz": [jp_quiz(date.fromisoformat(CARDS_START) + timedelta(days=i)) for i in range(last + 1)]}
+    if CERTS and day:  # certificate questions of every day so far (and a few ahead), for the 자격증 문제 tab
+        first = date.fromisoformat(CERT_START)
+        data["cert"] = {"start": CERT_START, "days": [
+            [{"cert": c["name"], "subject": c["subjects"][i], **{k: card[k] for k in ("title", "concept", "q", "choices", "answer", "why")}}
+             for c, i, card in certs(first + timedelta(days=j)) if card]
+            for j in range(max((day - first).days + 4, 0))]}
     page = (ROOT / "templates" / "study.html").read_text(encoding="utf-8")
     (ROOT / "docs").mkdir(exist_ok=True)
     (ROOT / "docs" / "study.html").write_text(page.replace("/*DATA*/null", json.dumps(data, ensure_ascii=False)), encoding="utf-8")
@@ -178,6 +188,65 @@ def render_water(day):
     )
 
 
+def certs(day):
+    """Every certificate every day: [(cert, subject index, card)]. Each certificate moves one subject a day,
+    and a subject shows its next card every time its turn comes back. [] before the start date."""
+    n = (day - date.fromisoformat(CERT_START)).days
+    if n < 0:
+        return []
+    out = []
+    for c in CERTS:
+        i = n % len(c["subjects"])
+        pool = CERT_CARDS.get((c["name"], c["subjects"][i]), [])
+        out.append((c, i, pool[(n // len(c["subjects"])) % len(pool)] if pool else None))
+    return out
+
+
+
+def render_cert(day):
+    """CERT block: per certificate, today's subject with a two-line concept and one 4-choice question.
+    Answers are at the end of the email (render_cert_answers) so the question can be tried first."""
+    picked = certs(day)
+    if not picked:
+        return ""
+    tag = "display:inline-block;font-size:11px;font-weight:600;color:#fff;background:#b45309;border-radius:4px;padding:2px 7px"
+    blocks = []
+    for c, i, card in picked:
+        head = (f"<span style='{tag}'>{escape(c['name'])}</span>"
+                f"<span style='font-size:12px;color:#92400e;margin-left:6px'>{escape(c['subjects'][i])} · {i + 1}/{len(c['subjects'])}과목</span>")
+        if not card:
+            blocks.append(f"<div style='{CARD}'>{head}</div>")
+            continue
+        concept = "".join(f"<li style='margin:0 0 3px'>{escape(x)}</li>" for x in card["concept"])
+        choices = "<br>".join(f"{CIRCLED[k]} {escape(x)}" for k, x in enumerate(card["choices"]))
+        blocks.append(
+            f"<div style='{CARD};border-color:#f3d19c;background:#fffaf0'>{head}"
+            f"<div style='font-size:16px;font-weight:700;margin:8px 0 2px'>{escape(card['title'])}</div>"
+            f"<ul style='font-size:13.5px;color:#374151;line-height:1.55;margin:0 0 8px;padding-left:18px'>{concept}</ul>"
+            f"<div style='font-size:14px;border-top:1px dashed #f3d19c;padding-top:8px'><b>Q.</b> {escape(card['q'])}</div>"
+            f"<div style='font-size:14px;line-height:1.7;margin-top:4px'>{choices}</div></div>")
+    links = " · ".join(f"<a style='color:#92400e;text-decoration:none' href='{escape(c['url'])}'>{escape(c['name'])}</a>" for c, _, _ in picked)
+    page = f"{STUDY_URL}#cq-{day}"
+    return ("".join(blocks)
+            + f"<div style='margin:4px 0 6px'><a style='{LINK};color:#fff;background:#b45309;border-radius:6px;padding:8px 14px;display:inline-block' "
+              f"href='{escape(page)}'>눌러서 바로 채점하기 · 지난 문제 복습 →</a></div>"
+            + f"<div style='font-size:12px;color:#6b7280;margin:2px 0 0'>정답과 해설은 메일 맨 아래에도 있습니다. "
+              f"기출 회차를 더 풀려면: {links} (전자문제집 CBT)</div>")
+
+
+def render_cert_answers(day):
+    picked = [(c, card) for c, _, card in certs(day) if card]
+    if not picked:
+        return ""
+    rows = "".join(
+        f"<div style='margin:0 0 8px'><b>{escape(c['name'])}</b> · {escape(card['title'])} → "
+        f"<b style='color:#b45309'>{CIRCLED[card['answer'] - 1]} {escape(card['choices'][card['answer'] - 1])}</b>"
+        f"<div style='color:#4b5563'>{escape(card['why'])}</div></div>"
+        for c, card in picked)
+    return (f"<div style='{HEAD}'>ANSWERS · 오늘 자격증 문제 정답</div><div style='{CARD};font-size:13.5px;line-height:1.5'>{rows}"
+            "<div style='font-size:11px;color:#9ca3af'>직접 쓴 요약 문제입니다. 숫자와 기준은 교재·최신 기준서로 확인하세요.</div></div>")
+
+
 def render_english(p):
     return (
         f"<div style='{HEAD}'>BUSINESS ENGLISH · 오늘의 표현</div><div style='{CARD}'>"
@@ -201,15 +270,29 @@ def render_japanese(card, day):
     """Email: a taste of the quiz (2 of today's 5 questions), yesterday's answers, and a button to the quiz page,
     where tapping an answer shows right/wrong at once (Gmail blocks buttons and scripts inside the email)."""
     qs = jp_quiz(day)
-    sample = [qs[0], qs[-1]]  # one new letter, one travel phrase
+    # A review letter from earlier days (today's letters are printed right above), then the travel phrase
+    sample = [qs[-2] if len(qs) > 4 else qs[0], qs[-1]]
     yesterday = ""
     if _n(day) > 0:
         ans = " &nbsp;·&nbsp; ".join(f"Q{i} {CIRCLED[q['answer']]} {escape(q['choices'][q['answer']])}"
                                      for i, q in enumerate(jp_quiz(day - timedelta(days=1)), 1))
         yesterday = (f"<div style='border-top:1px solid #eef0f2;margin-top:10px;padding-top:8px;font-size:12px;color:#6b7280'>"
                      f"어제 5문제 정답 &nbsp;{ans}</div>")
+    # Study first (today's letters and travel phrase), then the quiz on them
+    kana_cells = "".join(f"<td style='text-align:center;padding:0 14px 0 0'><div style='font-size:34px;line-height:1.2'>{escape(g)}</div>"
+                         f"<div style='font-size:13px;color:#6b7280'>{escape(r)}</div></td>" for _, g, r in card["kana"])
+    p = card["phrase"]
+    study = (f"<div style='font-size:12px;font-weight:700;color:#c2410c;margin:0 0 4px'>① 공부 · 오늘의 글자</div>"
+             f"<table style='border-collapse:collapse'><tr>{kana_cells}</tr></table>"
+             f"<div style='font-size:12px;font-weight:700;color:#c2410c;margin:12px 0 2px'>여행 표현</div>"
+             f"<div style='font-size:19px'>{escape(p['jp'])}</div>"
+             f"<div style='font-size:14px;color:#374151'>{escape(p['ro'])} · {escape(p['ko'])}</div>"
+             f"<div style='margin-top:4px'><a style='{LINK};color:#c2410c' href='{escape(_translate(p['jp']))}'>▶ 발음 듣기 (Google 번역 스피커)</a></div>"
+             f"<div style='border-top:1px solid #eef0f2;margin:12px 0 10px'></div>"
+             f"<div style='font-size:12px;font-weight:700;color:#c2410c;margin:0 0 6px'>② 퀴즈</div>")
     return (
-        f"<div style='{HEAD}'>JAPANESE · {escape(card['kana'][0][0])} 0단계 퀴즈</div><div style='{CARD}'>"
+        f"<div style='{HEAD}'>JAPANESE · {escape(card['kana'][0][0])} 0단계 · 공부 → 퀴즈</div><div style='{CARD}'>"
+        + study
         + "".join(_quiz_block(i, q) for i, q in enumerate(sample, 1))
         + f"<div style='margin:6px 0 0'><a style='{LINK};color:#fff;background:#c2410c;border-radius:6px;padding:8px 14px;display:inline-block' "
           f"href='{escape(STUDY_URL)}#jq-{day}'>오늘의 일본어 퀴즈 풀기 ({len(qs)}문제 · 2분) →</a></div>"

@@ -39,6 +39,9 @@ def load():
         for k in schedule.get(d, []):
             if k not in keys:
                 raise ConfigError(f"config.toml: schedule.{d} uses unknown source key '{k}' (defined: {keys})")
+    for c in cfg.get("cert", []):
+        if not {"name", "url", "subjects"} <= c.keys() or not c["subjects"]:
+            raise ConfigError(f"config.toml: cert {c.get('name', '?')} needs name, url and subjects")
     estate = cfg.get("estate", [])
     for e in estate:
         missing = {"key", "label", "queries"} - e.keys()
@@ -70,6 +73,8 @@ def load():
         "meetings": cfg.get("central_banks", {}),
         "plant": cfg.get("plant", {}),
         "blogs": cfg.get("blog", []),
+        "certs": cfg.get("cert", []),
+        "cert_start": cfg.get("cert_settings", {}).get("start", "2026-12-09"),
     }
 
 
@@ -86,6 +91,8 @@ CARDS_START = _cfg["cards_start"]
 MEETINGS = _cfg["meetings"]
 PLANT = _cfg["plant"]
 BLOGS = _cfg["blogs"]
+CERTS = _cfg["certs"]
+CERT_START = _cfg["cert_start"]
 ESTATE = _cfg["estate"]
 ESTATE_SETTINGS = _cfg["estate_settings"]
 ESTATE_DEALS = _cfg["estate_deals"]
