@@ -1322,7 +1322,8 @@
     "2026-12-06": [],
     "2026-12-07": [],
     "2026-12-08": [],
-    "2026-12-09": []
+    "2026-12-09": [],
+    "2026-12-10": []
   },
   "articles": {
     "2026-10-11": [
@@ -2589,6 +2590,32 @@
         "link": "https://www.bbc.co.uk/news/articles/c6qxv55882z1o?at_medium=RSS&at_campaign=rss",
         "summary": "At least 21 huge data centres are planned in Scotland, causing significant concern for campaigners."
       }
+    ],
+    "2026-12-10": [
+      {
+        "label": "Guardian World",
+        "section": "top",
+        "guid": "https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china",
+        "title": "Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed",
+        "link": "https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china",
+        "summary": "DoJ charges three people of conspiring to illegally divert computer servers featuring Nvidia’s technology to China The US Department of Justice announced charges on Tuesday against three people it accused of conspiring to illegally divert c…"
+      },
+      {
+        "label": "BBC Business",
+        "section": "business",
+        "guid": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o#0",
+        "title": "Fed raises interest rates as Trump demands a cut - here's what it means",
+        "link": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
+        "summary": "The Federal Reserve's interest rate decisions affect everything from mortgages to car loans"
+      },
+      {
+        "label": "Guardian Environment",
+        "section": "environment",
+        "guid": "https://www.theguardian.com/environment/2026/dec/09/carbon-emissions-hit-record-high-2025-coal-gas",
+        "title": "Global carbon emissions from fossil fuel companies hit record high last year, data shows",
+        "link": "https://www.theguardian.com/environment/2026/dec/09/carbon-emissions-hit-record-high-2025-coal-gas",
+        "summary": "Emissions from burning and producing gas had risen by more than 10% since 2015 and coal use also grew, study finds Global carbon emissions from fossil fuel majors were the highest ever recorded last year, new data has shown, with emissions …"
+      }
     ]
   },
   "articles_used": [
@@ -2633,6 +2660,7 @@
     "https://www.bbc.co.uk/news/articles/cqp8gjz4k7g6o#3",
     "https://www.bbc.co.uk/news/articles/cqrkyyd2j8mvo#1",
     "https://www.bbc.co.uk/news/articles/cr0qk25p1yeno#3",
+    "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o#0",
     "https://www.bbc.co.uk/news/articles/cr6240q1w136o#0",
     "https://www.bbc.co.uk/news/articles/cr894gjz0j0yo#0",
     "https://www.bbc.co.uk/news/articles/cr93z1e87e0do#2",
@@ -2703,6 +2731,7 @@
     "https://www.theguardian.com/commentisfree/2026/nov/04/the-guardian-view-on-eu-made-in-europe-rules-a-fatal-blow-to-brexiter-delusions",
     "https://www.theguardian.com/environment/2026/dec/02/global-heating-makes-current-el-nino-six-times-more-likely-and-more-intense-study-finds",
     "https://www.theguardian.com/environment/2026/dec/05/farmers-england-nature-environment-conservation-funding",
+    "https://www.theguardian.com/environment/2026/dec/09/carbon-emissions-hit-record-high-2025-coal-gas",
     "https://www.theguardian.com/environment/2026/nov/06/uk-dairy-farmers-face-squeeze-as-milk-processor-cuts-prices",
     "https://www.theguardian.com/environment/2026/nov/10/leadbeaters-possum-victoria-endangered-species-australia-wildlife-conservation-haining-farm",
     "https://www.theguardian.com/environment/2026/nov/15/el-nino-cop31-turkey-climate",
@@ -2726,6 +2755,7 @@
     "https://www.theguardian.com/sport/live/2026/nov/07/sao-paulo-formula-one-grand-prix-qualifying-in-brazil-live",
     "https://www.theguardian.com/technology/2026/dec/03/jensen-huang-testimony-nvidia-china",
     "https://www.theguardian.com/technology/2026/dec/07/elon-musk-tesla-spacex-end-merger-talks",
+    "https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china",
     "https://www.theguardian.com/technology/2026/nov/14/jensen-huang-affair-nvidia-nightmare",
     "https://www.theguardian.com/technology/2026/nov/16/trump-backs-calls-for-reinstatement-of-jensen-huang-as-nvidia-ceo",
     "https://www.theguardian.com/technology/2026/nov/24/donald-trump-nvidia-stock-jensen-huang-stock-market",
@@ -3223,7 +3253,7 @@
         "country": "USD",
         "date": "2026-12-09T10:00:00-05:00",
         "impact": "Low",
-        "forecast": "3.65B",
+        "forecast": "3.65M",
         "previous": "3.75M"
       },
       {
@@ -3597,52 +3627,6 @@
     ]
   },
   "reports": {
-    "2026-11-26": [
-      {
-        "label": "밤사이 미국 시장",
-        "slot": "overnight",
-        "summary": [
-          "하루 만에 꺼진 젠슨 황 복귀 랠리와 마이크론 공급과잉 경고(-11%), IPO가를 깨고 내려앉은 앤트로픽이 겹치며 AI·성장주가 짓눌린 하루였지만, 헬스케어 방어주와 중소형주(러셀2000 …"
-        ],
-        "date": "2026-11-25",
-        "guid": "naver:market:38295",
-        "title": "유안타 AI 미국 주식시장 마감 시황 (26.11.25)",
-        "link": "https://stock.naver.com/research/market/38295",
-        "by": "유안타증권"
-      },
-      {
-        "label": "증권사 경제분석",
-        "slot": "",
-        "summary": [
-          "Review: 경기 방어 속 긴축 경계 강화",
-          "10월 FOMC 의사록은 금융여건 악화에도 추가 인상 기조 유효함을 재확인.",
-          "미국 10월 실물지표는 헤드라인 둔화에도 세부 항목에서 경기 방어력 확인.",
-          "중국은 산업생산 전년대비 4.8% 증가하고 수출 관련 업종 생산 지지했으나 소매판매 0.4% 느는 데 그쳤으며 고정자산투자 부진 지속.",
-          "미-중-러 정상회담에서는 석유제품 공급 확대와 안정적 에너지 흐름 중요성 강조."
-        ],
-        "date": "2026-11-23",
-        "guid": "naver:economy:14055",
-        "title": "신한 Econ Check-up",
-        "link": "https://stock.naver.com/research/economy/14055",
-        "by": "신한투자증권"
-      },
-      {
-        "label": "증권사 투자전략",
-        "slot": "",
-        "summary": [
-          "11.20일 미국 증시 급락.",
-          "미시적 요인에 기인.",
-          "추세 훼손 이유 미해당.",
-          "20일 미국 증시는 공통적으로 장대 음봉이라는 투매를 동반한 급락세를 보여줬다(S&P500 -3.70%, 나스닥 -5.28%, 다우 -1.93%).",
-          "일간 하락폭으로서 의미는 있을지언정, 추세를 훼손했다고 분석하기에는 한계가 있다."
-        ],
-        "date": "2026-11-25",
-        "guid": "naver:invest:40952",
-        "title": "현 미국 증시, 끝이 아니라 끝을 향해 나아가는 과정 - 막바지 진통 구간. 견뎌내야 한다",
-        "link": "https://stock.naver.com/research/invest/40952",
-        "by": "대신증권"
-      }
-    ],
     "2026-11-27": [
       {
         "label": "밤사이 미국 시장",
@@ -4333,6 +4317,56 @@
         "link": "https://stock.naver.com/research/invest/41081",
         "by": "대신증권"
       }
+    ],
+    "2026-12-10": [
+      {
+        "key": "nv_us_close",
+        "label": "미국 시황 리포트",
+        "slot": "overnight",
+        "summary": [
+          "금리 인상이 임박한 FOMC를 코앞에 두고도 기술주(나스닥 +0.84%)가 이틀간의 매도세를 딛고 반등을 시도한 하루였습니다.",
+          "다만 중소형주(러셀2000 -0.32%)와 방어주(유틸리티·소재)는 뒤처지며, 반등의 온기가 성장 핵심주에 쏠린 차별화 장세였습니다."
+        ],
+        "date": "2026-12-09",
+        "guid": "naver:market:38456",
+        "title": "유안타 AI 미국 주식시장 마감 시황 (26.12.09)",
+        "link": "https://stock.naver.com/research/market/38456",
+        "by": "유안타증권"
+      },
+      {
+        "key": "nv_economy",
+        "label": "증권사 경제분석",
+        "slot": "",
+        "summary": [
+          "개월 만에 감소한 미국 고용, 실업률은 추가 하락",
+          "월 미국 비농업 취업자는 전월비 -0.6 만 명 감소했다.",
+          "지난 7 월 이후 처음으로 감소다.",
+          "직전 2 개월 고용도 -7.8 만 명 하향 조정되었다.",
+          "11 월 기준 3 개월 평균 취업자는 +4.7 만 명 증가했다."
+        ],
+        "date": "2026-12-07",
+        "guid": "naver:economy:14109",
+        "title": "미국 고용: 달라진 것은 없다",
+        "link": "https://stock.naver.com/research/economy/14109",
+        "by": "대신증권"
+      },
+      {
+        "key": "nv_invest",
+        "label": "증권사 투자전략",
+        "slot": "",
+        "summary": [
+          "26년 연간 미국 원유 생산 및 수입 감소 지속, 경기 둔화 반영",
+          "2월 말 이란 전쟁 발발 이후 글로벌 원유 공급 충격에 따른 고유가 흐름이 지속되고 있으나 WTI의 경우 4분기 들어 $80대로 안정화.",
+          "26년 하반기 미국 원유 생산 속도와 수출량, 재고 감소가 지속 중.",
+          "Brent-WTI Spread는 EU-US간 상대 경기 강도를 나타내는 소매판매 증가율 Spread와 동행.",
+          "최근 Brent-WTI 스프레드 Peak-Out은 EU의 선제적 금리 인상 및 상대적 경기 부진(소매판매 부진)을 반영한 결과 [차트 4]."
+        ],
+        "date": "2026-12-08",
+        "guid": "naver:invest:41096",
+        "title": "Peak-Out의 두 단서, 미국 원유 시황과 관세 재부과",
+        "link": "https://stock.naver.com/research/invest/41096",
+        "by": "유안타증권"
+      }
     ]
   },
   "reports_used": [
@@ -4390,6 +4424,7 @@
     "naver:economy:14094",
     "naver:economy:14095",
     "naver:economy:14096",
+    "naver:economy:14109",
     "naver:economy:14112",
     "naver:economy:14116",
     "naver:invest:40559",
@@ -4438,6 +4473,7 @@
     "naver:invest:41053",
     "naver:invest:41065",
     "naver:invest:41081",
+    "naver:invest:41096",
     "naver:market:38041",
     "naver:market:38056",
     "naver:market:38069",
@@ -4472,10 +4508,10 @@
     "naver:market:38396",
     "naver:market:38406",
     "naver:market:38426",
-    "naver:market:38443"
+    "naver:market:38443",
+    "naver:market:38456"
   ],
   "sent": [
-    "2026-11-26",
     "2026-11-27",
     "2026-11-28",
     "2026-11-29",
@@ -4488,33 +4524,10 @@
     "2026-12-06",
     "2026-12-07",
     "2026-12-08",
-    "2026-12-09"
+    "2026-12-09",
+    "2026-12-10"
   ],
   "markets_history": {
-    "2026-11-19": {
-      "KOSPI": "5,067.44",
-      "KOSDAQ": "662.81",
-      "KR 3Y": "3.75%",
-      "US 2Y": "4.80%",
-      "US 10Y": "5.07%",
-      "US 30Y": "5.41%",
-      "10Y-2Y spread": "+27bp",
-      "USD/KRW": "1,332.3",
-      "USD/JPY": "159.42",
-      "USD/EUR": "0.9117",
-      "S&P 500": "7,323.52",
-      "나스닥": "24,429.89",
-      "다우": "50,197.78",
-      "유로스톡스 50": "6,154.39",
-      "니케이 225": "59,024.28",
-      "상해종합": "3,587.83",
-      "항셍": "23,294.75",
-      "WTI": "$82.95",
-      "브렌트유": "$91.65",
-      "금": "$3,732.30",
-      "구리 (경기 선행)": "$5.6665",
-      "VIX (공포 지수)": "24.59"
-    },
     "2026-11-20": {
       "KOSPI": "5,137.89",
       "KOSDAQ": "684.81",
@@ -4982,6 +4995,30 @@
       "금": "$3,789.60",
       "구리 (경기 선행)": "$5.5035",
       "VIX (공포 지수)": "21.57"
+    },
+    "2026-12-10": {
+      "KOSPI": "5,260.88",
+      "KOSDAQ": "724.63",
+      "KR 3Y": "3.60%",
+      "US 2Y": "4.80%",
+      "US 10Y": "4.96%",
+      "US 30Y": "5.33%",
+      "10Y-2Y spread": "+17bp",
+      "USD/KRW": "1,319.4",
+      "USD/JPY": "161.19",
+      "USD/EUR": "0.9191",
+      "S&P 500": "7,258.06",
+      "나스닥": "24,063.38",
+      "다우": "50,735.06",
+      "유로스톡스 50": "6,210.30",
+      "니케이 225": "59,354.99",
+      "상해종합": "3,635.07",
+      "항셍": "22,443.29",
+      "WTI": "$82.08",
+      "브렌트유": "$89.82",
+      "금": "$3,866.10",
+      "구리 (경기 선행)": "$5.5625",
+      "VIX (공포 지수)": "21.52"
     }
   },
   "estate": {
@@ -8187,6 +8224,24 @@
         "link": "https://www.theguardian.com/business/2026/dec/08/audi-unions-carmaker-job-cuts-china-rivals",
         "source": "Guardian Business"
       }
+    ],
+    "2026-12-10": [
+      {
+        "en": "fossil fuel",
+        "ko": "화석 연료",
+        "sentence": "Global carbon emissions from fossil fuel companies hit record high last year, data shows.",
+        "match": "fossil fuel",
+        "link": "https://www.theguardian.com/environment/2026/dec/09/carbon-emissions-hit-record-high-2025-coal-gas",
+        "source": "Guardian Environment"
+      },
+      {
+        "en": "fuel",
+        "ko": "(감정·현상을) 부추기다, 키우다",
+        "sentence": "Emissions from burning and producing gas had risen by more than 10% since 2015 and coal use also grew, study finds Global carbon emissions from fossil fuel majors were the highest ever recorded last year, new data has shown, with emissions",
+        "match": "fuel",
+        "link": "https://www.theguardian.com/environment/2026/dec/09/carbon-emissions-hit-record-high-2025-coal-gas",
+        "source": "Guardian Environment"
+      }
     ]
   },
   "plant": {
@@ -8364,6 +8419,22 @@
         "title": "유체의 물리적 성질 (1) :: 질량(mass), 밀도(density), 비중(specific gravity)",
         "link": "https://blog.naver.com/palmarius/223712962848",
         "summary": "유체역학 분야의 권위자 Frank M. White나 Bruce R."
+      }
+    ],
+    "2026-12-10": [
+      {
+        "kind": "이어 읽기",
+        "label": "유체역학 온앤오프",
+        "title": "유체의 물리적 성질 (2) :: 비중량(specific weight), 비중과 비중량의 관계, 비체적(specific volume)",
+        "link": "https://blog.naver.com/palmarius/223714861180",
+        "summary": "비중량(specific weight)은 단위 부피당 무게를 의미하고, 단위는 [N/m3]을 사용한다. 비중량은 아래와 같이 정의된다."
+      },
+      {
+        "kind": "이어 읽기",
+        "label": "한눈에 보이는 밸브의 역사",
+        "title": "한눈에 보이는 밸브의 역사 ② :: 콕(cock) 밸브와 플러그(plug) 밸브, 고대 로마 시대의 청동제 콕 밸브, 1910년대 콕 밸브의 특징, 현대의 플러그 밸브",
+        "link": "https://blog.naver.com/palmarius/223867806221",
+        "summary": "콕 밸브와 플러그 밸브(고대 로마부터 현대까지) <한눈에 보이는 밸브의 역사> 시리즈는 '그림으로 쉽게 배우는 배관 기술(繪とき 配管技術 基礎のきそ)'의 저자 니시노 유우지(西野 悠司)가 일본 배관기술연구협회에서 발표한 77페이지 분량의 '보는 밸브 역사(観る配管の歴史)'를 바탕으로, 일부 내용을 보완하고 사진과 주석을 추가해 재구성한 자료이다."
       }
     ]
   },
@@ -10037,7 +10108,9 @@
     "222656526206",
     "222705637126",
     "223712962848",
+    "223714861180",
     "223867117043",
+    "223867806221",
     "224259949147",
     "224477922616",
     "224478190075",
@@ -10427,6 +10500,37 @@
         "more": 0,
         "home": "https://blog.naver.com/ranto28"
       }
+    ],
+    "2026-12-10": [
+      {
+        "label": "메르의 블로그",
+        "posts": [
+          {
+            "title": "한국과 미국의 퇴직연금이 움직이기 시작하나?",
+            "link": "https://blog.naver.com/ranto28/224510082754",
+            "category": "피드메이커4기(경제)"
+          },
+          {
+            "title": "미국 국채가 돌아왔다. 하지만, 큰 돈이 움직인 곳은?",
+            "link": "https://blog.naver.com/ranto28/224509383397",
+            "category": "피드메이커4기(경제)"
+          }
+        ],
+        "more": 0,
+        "home": "https://blog.naver.com/ranto28"
+      },
+      {
+        "label": "시장을 보는 눈 (홍춘욱)",
+        "posts": [
+          {
+            "title": "\"젠슨 황 복귀에도 증시 급락… 네오클라우드 자금경색 때문\" - 주간동아(2026.11.25)",
+            "link": "https://blog.naver.com/hong8706/224509582639",
+            "category": "주식시장"
+          }
+        ],
+        "more": 0,
+        "home": "https://blog.naver.com/hong8706"
+      }
     ]
   },
   "blogs_seen": [
@@ -10439,6 +10543,7 @@
     "https://blog.naver.com/hong8706/224503073143",
     "https://blog.naver.com/hong8706/224504035021",
     "https://blog.naver.com/hong8706/224506273243",
+    "https://blog.naver.com/hong8706/224509582639",
     "https://blog.naver.com/juliuschun/224495014287",
     "https://blog.naver.com/juliuschun/224496732062",
     "https://blog.naver.com/juliuschun/224502309013",
@@ -10466,6 +10571,8 @@
     "https://blog.naver.com/ranto28/224507167574",
     "https://blog.naver.com/ranto28/224507926110",
     "https://blog.naver.com/ranto28/224508676091",
+    "https://blog.naver.com/ranto28/224509383397",
+    "https://blog.naver.com/ranto28/224510082754",
     "https://blog.naver.com/tosoha1/224496213240",
     "https://blog.naver.com/tosoha1/224504310783",
     "https://blog.naver.com/tosoha1/224505730160"
