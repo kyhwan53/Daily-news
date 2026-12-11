@@ -1324,7 +1324,8 @@
     "2026-12-08": [],
     "2026-12-09": [],
     "2026-12-10": [],
-    "2026-12-11": []
+    "2026-12-11": [],
+    "2026-12-12": []
   },
   "articles": {
     "2026-10-11": [
@@ -2643,10 +2644,37 @@
         "link": "https://www.bbc.co.uk/news/articles/cmp3v6yr055no?at_medium=RSS&at_campaign=rss",
         "summary": "El Niño stacked on top of human-induced climate change is forecast to raise global temperatures to new levels."
       }
+    ],
+    "2026-12-12": [
+      {
+        "label": "Guardian World",
+        "section": "top",
+        "guid": "https://www.theguardian.com/world/2026/dec/11/suspected-car-bomb-kyiv-russia-airstrikes-ukraine",
+        "title": "Russian strike on Ukraine bus kills 20 as senior general dies in Kyiv car bombing",
+        "link": "https://www.theguardian.com/world/2026/dec/11/suspected-car-bomb-kyiv-russia-airstrikes-ukraine",
+        "summary": "Volodymyr Zelenskyy describes Zaporizhzhia incident as ‘insane and savage’ and a deliberate attack by Moscow Russia has killed 20 people in a strike on a public bus in south-eastern Ukraine described by Volodymyr Zelenskyy as insane and sav…"
+      },
+      {
+        "label": "BBC Business",
+        "section": "business",
+        "guid": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo#0",
+        "title": "UK economy stalls in October but overall growth robust",
+        "link": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss",
+        "summary": "The economy failed to grow in October, which was weaker than analysts had expected."
+      },
+      {
+        "label": "BBC Science & Environment",
+        "section": "environment",
+        "guid": "https://www.bbc.co.uk/news/articles/cmp3v6yr055no#3",
+        "title": "Why Met office scientists 'truly shocked' by record 2027 heat forecast",
+        "link": "https://www.bbc.co.uk/news/articles/cmp3v6yr055no?at_medium=RSS&at_campaign=rss",
+        "summary": "El Niño stacked on top of human-induced climate change is forecast to raise global temperatures to new levels."
+      }
     ]
   },
   "articles_used": [
     "https://www.bbc.co.uk/news/articles/c2l9vvj097lo#3",
+    "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo#0",
     "https://www.bbc.co.uk/news/articles/c3dxw10rjn9no#1",
     "https://www.bbc.co.uk/news/articles/c50meerl8xp1o#1",
     "https://www.bbc.co.uk/news/articles/c6742m39xgzxo#1",
@@ -2677,6 +2705,7 @@
     "https://www.bbc.co.uk/news/articles/cmn06w5x9g25o#0",
     "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o#0",
     "https://www.bbc.co.uk/news/articles/cmp3v6yr055no#0",
+    "https://www.bbc.co.uk/news/articles/cmp3v6yr055no#3",
     "https://www.bbc.co.uk/news/articles/cmp8ggn9gpjjo#1",
     "https://www.bbc.co.uk/news/articles/cmq8n513x523o#1",
     "https://www.bbc.co.uk/news/articles/cmy498kdkx3xo#0",
@@ -2800,6 +2829,7 @@
     "https://www.theguardian.com/us-news/live/2026/oct/29/midterm-elections-politics-trump-obama-california-alaska-latest-news-updates",
     "https://www.theguardian.com/world/2026/dec/02/germany-rejects-call-nato-shoot-down-russian-missiles-over-ukraine",
     "https://www.theguardian.com/world/2026/dec/08/german-migrant-organisations-call-for-protection-as-far-right-premier-elected-saxony-anhalt",
+    "https://www.theguardian.com/world/2026/dec/11/suspected-car-bomb-kyiv-russia-airstrikes-ukraine",
     "https://www.theguardian.com/world/2026/nov/07/paraguay-ueno-bank-collapse-santiago-pena",
     "https://www.theguardian.com/world/2026/nov/10/french-police-raid-ritz-hotel-in-mohamed-al-fayed-sexual-abuse-investigation",
     "https://www.theguardian.com/world/2026/nov/17/how-ukraine-struck-kerch-bridge-symbol-vladimir-putin-rule",
@@ -3487,20 +3517,20 @@
         "previous": "-404.1B"
       },
       {
+        "title": "Mid-Year Economic and Fiscal Outlook",
+        "country": "AUD",
+        "date": "2026-12-10T16:30:00-05:00",
+        "impact": "Low",
+        "forecast": "",
+        "previous": ""
+      },
+      {
         "title": "BusinessNZ Manufacturing Index",
         "country": "NZD",
         "date": "2026-12-10T16:30:00-05:00",
         "impact": "Low",
         "forecast": "",
         "previous": "54.9"
-      },
-      {
-        "title": "Mid-Year Economic and Fiscal Outlook",
-        "country": "AUD",
-        "date": "2026-12-10T19:03:00-05:00",
-        "impact": "Low",
-        "forecast": "",
-        "previous": ""
       },
       {
         "title": "GDP m/m",
@@ -3565,22 +3595,6 @@
         "impact": "Low",
         "forecast": "-0.2%",
         "previous": "1.2%"
-      },
-      {
-        "title": "M2 Money Supply y/y",
-        "country": "CNY",
-        "date": "2026-12-11T04:03:00-05:00",
-        "impact": "Low",
-        "forecast": "7.1%",
-        "previous": "7.1%"
-      },
-      {
-        "title": "New Loans",
-        "country": "CNY",
-        "date": "2026-12-11T04:03:00-05:00",
-        "impact": "Low",
-        "forecast": "220B",
-        "previous": "-100B"
       },
       {
         "title": "Consumer Inflation Expectations",
@@ -3657,53 +3671,6 @@
     ]
   },
   "reports": {
-    "2026-11-28": [
-      {
-        "label": "밤사이 미국 시장",
-        "slot": "overnight",
-        "summary": [
-          "AI 대장주(엔비디아 -3.91%, 마이크론 -4.57%)에서 빠진 자금이 소재·산업재와 중소형주(러셀2000 +0.71%)로 옮겨간 하루였습니다.",
-          "추수감사절을 앞두고 전날 기술주 급락 충격을 딛고 전통 경기민감주가 지수를 떠받쳤습니다."
-        ],
-        "date": "2026-11-27",
-        "guid": "naver:market:38328",
-        "title": "유안타 AI 미국 주식시장 마감 시황 (26.11.27)",
-        "link": "https://stock.naver.com/research/market/38328",
-        "by": "유안타증권"
-      },
-      {
-        "label": "증권사 경제분석",
-        "slot": "",
-        "summary": [
-          "글로벌 금융위기 혹은 IT버블 국면과 유사한 현 주가 급락 추세",
-          "AI 사이클을 등에 얻고 강한 상승세를 보이던 나스닥지수는 물론 한국, 대만 증시가 높은 변동성을 동반한 급락 장세가 지속되고 있다.",
-          "관심은 현재 미국과 한국의 주가 급락 현상이 금융위기 혹은 경기침체를 의미하는지다.",
-          "그러나 결론적으로 주가 급락 현상에도 불구하고 한-미 경제가 경기침체에 진입하거나 또 다른 금융위기를 맞이할 가능성은 현재로서는 낮다는 판단이다.",
-          "미국 경제의 경우 AI 투자를 둘러싼 각종 불확실성 리스크가 증가하고 있지만 경기 침체의 징후는 아직 가시화되고 있지 않다."
-        ],
-        "date": "2026-11-25",
-        "guid": "naver:economy:14060",
-        "title": "현 주가 급락 장세, 위기 혹은 경기침체를 의미하나?",
-        "link": "https://stock.naver.com/research/economy/14060",
-        "by": "iM증권"
-      },
-      {
-        "label": "증권사 투자전략",
-        "slot": "",
-        "summary": [
-          "증시 Comment (전일 아시아 증시)",
-          "AI 산업의 성장성에 대한 의구심이 반도체를 넘어 증시 전반으로 확산되며 하락.",
-          "메모리 반도체 공급 과잉 경고와 AI 기업의 공모가 하회 등으로 투자심리가 얼어붙은 가운데, 젠슨 황 CEO의 복귀 기대에 따른 상승분을 반납하며 매도 사이드카까지 발동.",
-          "KOSDAQ은 개인 순매도와 반도체 소부장 중심의 약세에 전 거래일 대비 2.29% 하락한 650.64P로 마감",
-          "미중 무역갈등 재점화 우려와 AI 기술주 투자심리 악화에 하락."
-        ],
-        "date": "2026-11-26",
-        "guid": "naver:invest:40960",
-        "title": "[IBKS Daily] Start with IBKS(2026.11.26) 미국 10월 PCE 물가 3.8% 상승",
-        "link": "https://stock.naver.com/research/invest/40960",
-        "by": "IBK투자증권"
-      }
-    ],
     "2026-11-29": [
       {
         "label": "밤사이 미국 시장",
@@ -4398,6 +4365,56 @@
         "link": "https://www.bok.or.kr/portal/bbs/P0002353/view.do?nttId=11067656&menuNo=200433",
         "by": ""
       }
+    ],
+    "2026-12-12": [
+      {
+        "key": "nv_us_close",
+        "label": "미국 시황 리포트",
+        "slot": "overnight",
+        "summary": [
+          "끈적한 물가 속 연준의 추가 긴축 신호에 더해 엔비디아가 투자한 Nscale의 데이터센터 공사 중단이 AI 자금조달 불안을 키우며 4대 지수가 일제히 3% 안팎 급락했습니다.",
+          "안전자산인 금(-2.54%)마저 밀리고 비트코인은 -6%대로 무너져 피할 곳 없는 리스크오프 하루였습니다."
+        ],
+        "date": "2026-12-11",
+        "guid": "naver:market:38488",
+        "title": "유안타 AI 미국 주식시장 마감 시황 (26.12.11)",
+        "link": "https://stock.naver.com/research/market/38488",
+        "by": "유안타증권"
+      },
+      {
+        "key": "nv_economy",
+        "label": "증권사 경제분석",
+        "slot": "",
+        "summary": [
+          "11월 미국 소비자물가는 전년동월대비 3.7%(전월대비 -0.1%), 근원 물가는 전년동월대비 2.9%(전월대비 +0.2%) 오르며 예상치 부합.",
+          "에너지와 주거 제외 서비스 물가(Supercore CPI)는 전월대비 0.45% 상승",
+          "상품: YoY +3.8%, MoM -0.8%.",
+          "차량 연료(-8.1%) 물가가 급락했고 중고차(-1.6%) 물가 또한 재차 하락.",
+          "서비스: YoY +3.6%, MoM +0.3%."
+        ],
+        "date": "2026-12-11",
+        "guid": "naver:economy:14130",
+        "title": "11월 미국 CPI: 유가 빼면 여전한 압력",
+        "link": "https://stock.naver.com/research/economy/14130",
+        "by": "한화투자증권"
+      },
+      {
+        "key": "nv_invest",
+        "label": "증권사 투자전략",
+        "slot": "",
+        "summary": [
+          "\" 2026/12월 연준은 기준금리를 예상대로 인상했음(4.0~4.25%, 12명 만장일치).",
+          "\" 1) 성명서에서는 지난 10월 ‘더 많은 정보를 축적해야’하는 언급이 제외된 것을 제외하면 거의 변화는 없었음.",
+          "\" 2) 점도표 상으로 내년 기준금리가 지난 9월 4.1%에서 4.6%로 50bp 상향됨.",
+          "\" 3) 그러나 워시 의장의 기자회견은 상대적으로 비둘기적이었음.",
+          "\" 결론적으로, 미국 연준의 금리인상 기조는 2027년 1Q까지 이어질 가능성이 높음."
+        ],
+        "date": "2026-12-10",
+        "guid": "naver:invest:41117",
+        "title": "Equity Strategy - 12월 FOMC회의: 예정된 수순",
+        "link": "https://stock.naver.com/research/invest/41117",
+        "by": "유진투자증권"
+      }
     ]
   },
   "reports_used": [
@@ -4460,6 +4477,7 @@
     "naver:economy:14112",
     "naver:economy:14114",
     "naver:economy:14116",
+    "naver:economy:14130",
     "naver:invest:40559",
     "naver:invest:40569",
     "naver:invest:40571",
@@ -4507,6 +4525,7 @@
     "naver:invest:41065",
     "naver:invest:41081",
     "naver:invest:41096",
+    "naver:invest:41117",
     "naver:invest:41120",
     "naver:market:38041",
     "naver:market:38056",
@@ -4544,10 +4563,10 @@
     "naver:market:38426",
     "naver:market:38443",
     "naver:market:38456",
-    "naver:market:38470"
+    "naver:market:38470",
+    "naver:market:38488"
   ],
   "sent": [
-    "2026-11-28",
     "2026-11-29",
     "2026-11-30",
     "2026-12-01",
@@ -4560,33 +4579,10 @@
     "2026-12-08",
     "2026-12-09",
     "2026-12-10",
-    "2026-12-11"
+    "2026-12-11",
+    "2026-12-12"
   ],
   "markets_history": {
-    "2026-11-21": {
-      "KOSPI": "4,869.96",
-      "KOSDAQ": "645.68",
-      "KR 3Y": "3.64%",
-      "US 2Y": "4.63%",
-      "US 10Y": "4.92%",
-      "US 30Y": "5.31%",
-      "10Y-2Y spread": "+29bp",
-      "USD/KRW": "1,339.4",
-      "USD/JPY": "158.64",
-      "USD/EUR": "0.9099",
-      "S&P 500": "6,910.77",
-      "나스닥": "22,617.73",
-      "다우": "48,147.42",
-      "유로스톡스 50": "5,941.95",
-      "니케이 225": "56,436.65",
-      "상해종합": "3,533.79",
-      "항셍": "22,410.80",
-      "WTI": "$84.09",
-      "브렌트유": "$92.97",
-      "금": "$3,524.30",
-      "구리 (경기 선행)": "$5.4580",
-      "VIX (공포 지수)": "37.74"
-    },
     "2026-11-22": {
       "KOSPI": "4,869.96",
       "KOSDAQ": "645.68",
@@ -5054,6 +5050,30 @@
       "금": "$3,719.80",
       "구리 (경기 선행)": "$5.4525",
       "VIX (공포 지수)": "25.68"
+    },
+    "2026-12-12": {
+      "KOSPI": "5,064.32",
+      "KOSDAQ": "707.88",
+      "KR 3Y": "3.56%",
+      "US 2Y": "4.76%",
+      "US 10Y": "4.89%",
+      "US 30Y": "5.28%",
+      "10Y-2Y spread": "+13bp",
+      "USD/KRW": "1,325.5",
+      "USD/JPY": "161.20",
+      "USD/EUR": "0.9242",
+      "S&P 500": "7,066.15",
+      "나스닥": "23,587.96",
+      "다우": "48,993.88",
+      "유로스톡스 50": "6,075.43",
+      "니케이 225": "57,564.61",
+      "상해종합": "3,629.10",
+      "항셍": "22,227.41",
+      "WTI": "$77.11",
+      "브렌트유": "$84.66",
+      "금": "$3,742.60",
+      "구리 (경기 선행)": "$5.5520",
+      "VIX (공포 지수)": "23.48"
     }
   },
   "estate": {
@@ -8709,6 +8729,24 @@
         "link": "https://www.theguardian.com/business/2026/dec/10/uk-housing-market-2027-house-prices-energy-mortgage-costs-nationwide",
         "source": "Guardian Business"
       }
+    ],
+    "2026-12-12": [
+      {
+        "en": "stall",
+        "ko": "멈추다, 정체되다",
+        "sentence": "UK economy stalls in October but overall growth robust.",
+        "match": "stalls",
+        "link": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business"
+      },
+      {
+        "en": "stave off",
+        "ko": "(위기 등을) 막다, 피하다",
+        "sentence": "Exclusive: Labour MP criticises huge sums spent on legal and other fees, which campaigner Feargal Sharkey says are an ‘abomination’ Thames Water has spent almost half a billion pounds on legal and other professional fees as it attempts to stave off special administration, it has emerged.",
+        "match": "stave off",
+        "link": "https://www.theguardian.com/business/2026/dec/11/thames-water-fighting-temporary-nationalisation-legal-fees",
+        "source": "Guardian Business"
+      }
     ]
   },
   "plant": {
@@ -8918,6 +8956,22 @@
         "title": "플랜트 기계설계 : 공동현상 (2) (펌프, 수두와 양정의 개념, 전양정, 실양정, 손실수두, 흡입양정, 토출양정)",
         "link": "https://blog.naver.com/palmarius/222631915142",
         "summary": "앞선 포스트를 통해서 공동현상의 발생 원인과 형태에 대해서 알아보았다. 이제 중요한 것은 발생 원리를 기반으로 공동현상이 발생하지 않도록 펌프와 같은 유체기계의 설계에 반영하는 것이다."
+      }
+    ],
+    "2026-12-12": [
+      {
+        "kind": "이어 읽기",
+        "label": "기계설계",
+        "title": "플랜트 기계설계 : 공동현상 (3) (유효흡입수두, NPSH, 요구 유효흡입수두, 필요 유효흡입수두, 성능곡선, 체적유량, 최고 효율점(BEP), 수두곡선, 제동마력, 펌프 효율)",
+        "link": "https://blog.naver.com/palmarius/222636095725",
+        "summary": "유효흡입수두(NPSH, Net Positive Suction Head) 펌프의 공동현상을 막기 위한 설계를 위해 가장 기본이 되는 개념이다. 이 용어도 도무지 와닿지가 않는다."
+      },
+      {
+        "kind": "이어 읽기",
+        "label": "공정설계",
+        "title": "공정 흐름도(PFD)의 작성과 공정 시뮬레이션 모델 설정",
+        "link": "https://blog.naver.com/palmarius/224260891930",
+        "summary": "공정 흐름도의 작성과 공정 시뮬레이션 모델 선정 1️⃣ 공정 흐름도가 공정설계의 기준 문서가 되는 이유"
       }
     ]
   },
@@ -10588,6 +10642,7 @@
     "222631179554",
     "222631915142",
     "222635475131",
+    "222636095725",
     "222655485637",
     "222656526206",
     "222705637126",
@@ -10597,6 +10652,7 @@
     "223867806221",
     "223868310883",
     "224259949147",
+    "224260891930",
     "224477922616",
     "224478190075",
     "224478202374",
@@ -11047,6 +11103,25 @@
         "more": 0,
         "home": "https://blog.naver.com/tosoha1"
       }
+    ],
+    "2026-12-12": [
+      {
+        "label": "메르의 블로그",
+        "posts": [
+          {
+            "title": "겨울 굴과 노로바이러스, 그리고 남포동 포장마차",
+            "link": "https://blog.naver.com/ranto28/224512395482",
+            "category": "건강/의학/맛집/일상/역사등"
+          },
+          {
+            "title": "데이터센터 공사가 멈췄다. (feat 엔비디아, 앤트로픽, 엔스케일)",
+            "link": "https://blog.naver.com/ranto28/224511886788",
+            "category": "경제/주식/국제정세/사회"
+          }
+        ],
+        "more": 0,
+        "home": "https://blog.naver.com/ranto28"
+      }
     ]
   },
   "blogs_seen": [
@@ -11091,6 +11166,8 @@
     "https://blog.naver.com/ranto28/224510082754",
     "https://blog.naver.com/ranto28/224510675510",
     "https://blog.naver.com/ranto28/224511321393",
+    "https://blog.naver.com/ranto28/224511886788",
+    "https://blog.naver.com/ranto28/224512395482",
     "https://blog.naver.com/tosoha1/224496213240",
     "https://blog.naver.com/tosoha1/224504310783",
     "https://blog.naver.com/tosoha1/224505730160",
