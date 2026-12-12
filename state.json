@@ -1325,7 +1325,8 @@
     "2026-12-09": [],
     "2026-12-10": [],
     "2026-12-11": [],
-    "2026-12-12": []
+    "2026-12-12": [],
+    "2026-12-13": []
   },
   "articles": {
     "2026-10-11": [
@@ -2670,12 +2671,39 @@
         "link": "https://www.bbc.co.uk/news/articles/cmp3v6yr055no?at_medium=RSS&at_campaign=rss",
         "summary": "El Niño stacked on top of human-induced climate change is forecast to raise global temperatures to new levels."
       }
+    ],
+    "2026-12-13": [
+      {
+        "label": "Guardian World",
+        "section": "top",
+        "guid": "https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area",
+        "title": "Huge blast at Serbian explosives factory kills at least 11 people",
+        "link": "https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area",
+        "summary": "More than 1,600 injured after explosion rips through homes in industrial area near Belgrade A powerful blast at a Serbian explosives factory has killed at least 11 people and injured more than 1,600, ripping through homes in an industrial a…"
+      },
+      {
+        "label": "BBC Business",
+        "section": "business",
+        "guid": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo#0",
+        "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
+        "link": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
+        "summary": "The Nvidia boss's testimony to US lawmakers has raised more questions over his approach to national security issues."
+      },
+      {
+        "label": "Guardian Environment",
+        "section": "environment",
+        "guid": "https://www.theguardian.com/environment/2026/dec/12/bee-killing-pesticides-uk-being-approved-wildlife-trusts",
+        "title": "Use of bee-killing pesticides in UK being approved ‘in secret’, campaigners say",
+        "link": "https://www.theguardian.com/environment/2026/dec/12/bee-killing-pesticides-uk-being-approved-wildlife-trusts",
+        "summary": "Wildlife Trusts call for transparency and raise alarm over gaps in Labour’s plans for ‘complete ban’ on neonicotinoids The use of bee-killing pesticides in the UK is being approved “in secret” say campaigners, as the number of requests to u…"
+      }
     ]
   },
   "articles_used": [
     "https://www.bbc.co.uk/news/articles/c2l9vvj097lo#3",
     "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo#0",
     "https://www.bbc.co.uk/news/articles/c3dxw10rjn9no#1",
+    "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo#0",
     "https://www.bbc.co.uk/news/articles/c50meerl8xp1o#1",
     "https://www.bbc.co.uk/news/articles/c6742m39xgzxo#1",
     "https://www.bbc.co.uk/news/articles/c6808ym10vzgo#0",
@@ -2791,6 +2819,7 @@
     "https://www.theguardian.com/environment/2026/dec/02/global-heating-makes-current-el-nino-six-times-more-likely-and-more-intense-study-finds",
     "https://www.theguardian.com/environment/2026/dec/05/farmers-england-nature-environment-conservation-funding",
     "https://www.theguardian.com/environment/2026/dec/09/carbon-emissions-hit-record-high-2025-coal-gas",
+    "https://www.theguardian.com/environment/2026/dec/12/bee-killing-pesticides-uk-being-approved-wildlife-trusts",
     "https://www.theguardian.com/environment/2026/nov/06/uk-dairy-farmers-face-squeeze-as-milk-processor-cuts-prices",
     "https://www.theguardian.com/environment/2026/nov/10/leadbeaters-possum-victoria-endangered-species-australia-wildlife-conservation-haining-farm",
     "https://www.theguardian.com/environment/2026/nov/15/el-nino-cop31-turkey-climate",
@@ -2830,6 +2859,7 @@
     "https://www.theguardian.com/world/2026/dec/02/germany-rejects-call-nato-shoot-down-russian-missiles-over-ukraine",
     "https://www.theguardian.com/world/2026/dec/08/german-migrant-organisations-call-for-protection-as-far-right-premier-elected-saxony-anhalt",
     "https://www.theguardian.com/world/2026/dec/11/suspected-car-bomb-kyiv-russia-airstrikes-ukraine",
+    "https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area",
     "https://www.theguardian.com/world/2026/nov/07/paraguay-ueno-bank-collapse-santiago-pena",
     "https://www.theguardian.com/world/2026/nov/10/french-police-raid-ritz-hotel-in-mohamed-al-fayed-sexual-abuse-investigation",
     "https://www.theguardian.com/world/2026/nov/17/how-ukraine-struck-kerch-bridge-symbol-vladimir-putin-rule",
@@ -3671,52 +3701,6 @@
     ]
   },
   "reports": {
-    "2026-11-29": [
-      {
-        "label": "밤사이 미국 시장",
-        "slot": "overnight",
-        "summary": [
-          "엔비디아를 비롯한 AI 대장주에 매물이 쏟아지며 나스닥이 장중 4.5%까지 밀렸다가 저가 매수로 낙폭을 줄였고, 대형 블루칩(다우)과 중소형주(러셀2000)는 오히려 상승 마감하며 사이즈·테마별 …"
-        ],
-        "date": "2026-11-27",
-        "guid": "naver:market:38325",
-        "title": "유안타 AI 미국 주식시장 마감 시황 (26.11.26)",
-        "link": "https://stock.naver.com/research/market/38325",
-        "by": "유안타증권"
-      },
-      {
-        "label": "증권사 경제분석",
-        "slot": "",
-        "summary": [
-          "11월 20일 미국 증권거래위원회의 엔비디아 회계 관행 조사 보도에 AI·반도체주가 약세보이며 주가 낙폭이 확대됐다.",
-          "이날 공포지수인 VIX는 장중 40.03까지 상승했다.",
-          "11월 24일 기준 VIX는 26.36으로 20일 장중 고점 대비 34.1% 하락했으나, 여전히 시장 불확실성이 높은 구간에 위치하고 있다.",
-          "VIX는 S&P 500 옵션 가격에 반영된 향후 30일간 기대 변동성을 연율화한 지표다.",
-          "VIX가 26.36이면 향후 1개월 동안 수익률 변동 범위가 약 ±7.61%(26.36% ÷ √12) 범위 내에서 움직일 것으로 예상한다는 의미이다."
-        ],
-        "date": "2026-11-26",
-        "guid": "naver:economy:14065",
-        "title": "[Global Markets Monitor] VIX로 살펴본 매수 타이밍",
-        "link": "https://stock.naver.com/research/economy/14065",
-        "by": "IBK투자증권"
-      },
-      {
-        "label": "증권사 투자전략",
-        "slot": "",
-        "summary": [
-          "FX: 파운드화, 위험회피 심리 등에 하락",
-          "달러화는 미국 경제성장률과 근원 PCE 물가의 예상치 상회에도 미국채금리 하락 등에 상승세 제한되며 약보합권 마감.",
-          "미국 3분기 경제성장률 잠정치는 전분기 연율 4.3%로 속보치(3.4%)를 크게 상회하며 양호한 성장세를 이어감.",
-          "10월 PCE 물가 상승률은 전년동월 대비 3.8%를 기록했으며, 근원 PCE 물가 상승률도 3.3%로 전월(3.1%)과 시장 예상치(3.2%)를 모두 상회.",
-          "이에 연준의 12월 추가 금리 인상 전망이 유지되는 가운데 내년 초 추가 긴축 가능성도 제기."
-        ],
-        "date": "2026-11-26",
-        "guid": "naver:invest:40958",
-        "title": "11/26 달러, 물가 우려에도 약보합",
-        "link": "https://stock.naver.com/research/invest/40958",
-        "by": "키움증권"
-      }
-    ],
     "2026-11-30": [
       {
         "label": "밤사이 미국 시장",
@@ -4415,6 +4399,59 @@
         "link": "https://stock.naver.com/research/invest/41117",
         "by": "유진투자증권"
       }
+    ],
+    "2026-12-13": [
+      {
+        "key": "nv_economy",
+        "label": "증권사 경제분석",
+        "slot": "",
+        "summary": [
+          "12월 FOMC는 정책금리를 25bp 인상해 4.00~4.25%로 조정했다.",
+          "표결은 12대 0 만장일치였으며, 10월 회의에서 인상을 주장하며 동결에 반대했던 쿡 이사와 해맥 클리블랜드 연은 총재도 찬성했다.",
+          "경제전망(SEP)은 성장과 물가 전망을 함께 상향하여 점도표 상향의 거시경제적 근거를 제공했다.",
+          "당사는 2027년 3월 25bp의 추가 인상을 전망하며, 이후 물가 안정이 지연되거나 상방 위험에 노출되면 6월에 25bp의 마지막 인상이 단행될 수 있을 것으로 전망한다.",
+          "국채 2년물은 3월 회의까지 4.7~5.0%, 10년물은 2027년 1분기까지 4.9~5.3% 범위에서 등락할 것으로 전망한다."
+        ],
+        "date": "2026-12-10",
+        "guid": "naver:economy:14123",
+        "title": "[높아진 점도표, 달라지지 않은 대응 강도] 12월 FOMC 리뷰: 점도표 상향의 내용과 거시경제적 시사점",
+        "link": "https://stock.naver.com/research/economy/14123",
+        "by": "유안타증권"
+      },
+      {
+        "key": "nv_invest",
+        "label": "증권사 투자전략",
+        "slot": "",
+        "summary": [
+          "[Key Point] AI 관련 불확실성 잔존, 사이버 보안 수요 기대감 확대",
+          "엔비디아의 대중국 수출규제 관련 불확실성이 재차 확대되며 국내 반도체 업종의 투자심리 회복을 제한.",
+          "미국 법무부는 엔비디아 칩이 탑재된 약 25억달러 규모의 서버를 중국으로 우회 반출한 혐의로 샤오를 추가 기소.",
+          "여기에 AI 투자 확대에 따른 자금조달 부담도 부각.",
+          "한편, AI 관련 보안 위협은 지속적으로 부각."
+        ],
+        "date": "2026-12-10",
+        "guid": "naver:invest:41123",
+        "title": "AI 악재에 외국인 순매도 지속, 12 월 FOMC 앞둔 경계 국면",
+        "link": "https://stock.naver.com/research/invest/41123",
+        "by": "대신증권"
+      },
+      {
+        "key": "bok_issue",
+        "label": "한국은행 이슈노트",
+        "slot": "",
+        "summary": [
+          "국내 AI 공급망의 구조와 특징을 기업 단위에서 분석하기 위해, 기업 공시정보와 대규모 언어모델(LLM)을 활용하여 국내 상장기업 중 AI 공급망에 참여하는 기업들을 식별하였다.",
+          "첫째, AI 기업(376개)은 전체 상장기업의 14.2%, 시가총액의 37.3%를 차지하며, 공급망 내에서는 Compute 층에 크게 집중되어 있다.",
+          "둘째, 2020~2025년 중 AI 기업 수는 84.3% 증가하였으며, 특히 Apps 층을 중심으로 참여 기업의 저변이 확대되었다.",
+          "셋째, AI 기업 간 거래연계는 Compute 층 내부의 반도체 생산과 소재·부품·장비 기업 사이에 집중되어 있다.",
+          "넷째, AI 기업 간 지분투자는 동일 층 기업에 집중되었으며, 지분투자 관계의 15%에서는 거래관계가 함께 나타나는 순환관계가 확인되었 다."
+        ],
+        "date": "2026-12-11",
+        "guid": "https://www.bok.or.kr/portal/bbs/P0002353/view.do?nttId=11067666&menuNo=200433",
+        "title": "[제2026-35호] 국내 AI 공급망: 반도체 집중과 응용 부문의 확대",
+        "link": "https://www.bok.or.kr/portal/bbs/P0002353/view.do?nttId=11067666&menuNo=200433",
+        "by": ""
+      }
     ]
   },
   "reports_used": [
@@ -4429,6 +4466,7 @@
     "https://www.bok.or.kr/portal/bbs/P0002353/view.do?nttId=11067249&menuNo=200433",
     "https://www.bok.or.kr/portal/bbs/P0002353/view.do?nttId=11067301&menuNo=200433",
     "https://www.bok.or.kr/portal/bbs/P0002353/view.do?nttId=11067656&menuNo=200433",
+    "https://www.bok.or.kr/portal/bbs/P0002353/view.do?nttId=11067666&menuNo=200433",
     "naver:economy:13935",
     "naver:economy:13939",
     "naver:economy:13941",
@@ -4477,6 +4515,7 @@
     "naver:economy:14112",
     "naver:economy:14114",
     "naver:economy:14116",
+    "naver:economy:14123",
     "naver:economy:14130",
     "naver:invest:40559",
     "naver:invest:40569",
@@ -4527,6 +4566,7 @@
     "naver:invest:41096",
     "naver:invest:41117",
     "naver:invest:41120",
+    "naver:invest:41123",
     "naver:market:38041",
     "naver:market:38056",
     "naver:market:38069",
@@ -4567,7 +4607,6 @@
     "naver:market:38488"
   ],
   "sent": [
-    "2026-11-29",
     "2026-11-30",
     "2026-12-01",
     "2026-12-02",
@@ -4580,33 +4619,10 @@
     "2026-12-09",
     "2026-12-10",
     "2026-12-11",
-    "2026-12-12"
+    "2026-12-12",
+    "2026-12-13"
   ],
   "markets_history": {
-    "2026-11-22": {
-      "KOSPI": "4,869.96",
-      "KOSDAQ": "645.68",
-      "KR 3Y": "3.64%",
-      "US 2Y": "4.63%",
-      "US 10Y": "4.92%",
-      "US 30Y": "5.31%",
-      "10Y-2Y spread": "+29bp",
-      "USD/KRW": "1,339.4",
-      "USD/JPY": "158.64",
-      "USD/EUR": "0.9099",
-      "S&P 500": "6,910.39",
-      "나스닥": "22,617.73",
-      "다우": "48,147.33",
-      "유로스톡스 50": "5,941.95",
-      "니케이 225": "56,436.65",
-      "상해종합": "3,533.79",
-      "항셍": "22,410.80",
-      "WTI": "$83.98",
-      "브렌트유": "$92.57",
-      "금": "$3,515.40",
-      "구리 (경기 선행)": "$5.4850",
-      "VIX (공포 지수)": "35.89"
-    },
     "2026-11-23": {
       "KOSPI": "4,869.96",
       "KOSDAQ": "645.68",
@@ -5074,6 +5090,30 @@
       "금": "$3,742.60",
       "구리 (경기 선행)": "$5.5520",
       "VIX (공포 지수)": "23.48"
+    },
+    "2026-12-13": {
+      "KOSPI": "5,064.32",
+      "KOSDAQ": "707.88",
+      "KR 3Y": "3.56%",
+      "US 2Y": "4.76%",
+      "US 10Y": "4.89%",
+      "US 30Y": "5.28%",
+      "10Y-2Y spread": "+13bp",
+      "USD/KRW": "1,325.5",
+      "USD/JPY": "161.20",
+      "USD/EUR": "0.9242",
+      "S&P 500": "7,066.17",
+      "나스닥": "23,587.96",
+      "다우": "48,993.88",
+      "유로스톡스 50": "6,075.43",
+      "니케이 225": "57,564.61",
+      "상해종합": "3,629.10",
+      "항셍": "22,227.41",
+      "WTI": "$77.20",
+      "브렌트유": "$84.77",
+      "금": "$3,743.70",
+      "구리 (경기 선행)": "$5.4640",
+      "VIX (공포 지수)": "23.25"
     }
   },
   "estate": {
@@ -8747,6 +8787,24 @@
         "link": "https://www.theguardian.com/business/2026/dec/11/thames-water-fighting-temporary-nationalisation-legal-fees",
         "source": "Guardian Business"
       }
+    ],
+    "2026-12-13": [
+      {
+        "en": "take over",
+        "ko": "인수하다, 장악하다",
+        "sentence": "Lego owner set to take over UK theme park giant.",
+        "match": "take over",
+        "link": "https://www.bbc.co.uk/news/articles/cmn50nrwykewo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business"
+      },
+      {
+        "en": "bet on",
+        "ko": "~에 걸다, ~을 예상하고 투자하다",
+        "sentence": "Across parts of the economy – from fixed energy tariffs to home loans – industries have been built around consumers’ desire to bet on a deal coming good.",
+        "match": "bet on",
+        "link": "https://www.theguardian.com/business/2026/dec/12/britons-mortgage-interest-rates-government-bank-of-england",
+        "source": "Guardian Business"
+      }
     ]
   },
   "plant": {
@@ -8972,6 +9030,22 @@
         "title": "공정 흐름도(PFD)의 작성과 공정 시뮬레이션 모델 설정",
         "link": "https://blog.naver.com/palmarius/224260891930",
         "summary": "공정 흐름도의 작성과 공정 시뮬레이션 모델 선정 1️⃣ 공정 흐름도가 공정설계의 기준 문서가 되는 이유"
+      }
+    ],
+    "2026-12-13": [
+      {
+        "kind": "새 글",
+        "label": "배관기술",
+        "title": "글로브 밸브(Globe Valve) :: 구조와 유로, T형과 Y형과 앵글형, 게이트 밸브와의 비교, 설치 방향, 관련 규격 | 배관기술",
+        "link": "https://blog.naver.com/palmarius/224513826379",
+        "summary": "글로브 밸브의 구조와 유로, T형/Y형/앵글형, 글로브 밸브의 유로와 디스크 구조를 단면으로 설명하고, 몸체 형식에 따른 압력 손실과 시트 하중을 계산하여 설치와 선정의 기준을 정리한다."
+      },
+      {
+        "kind": "이어 읽기",
+        "label": "공정설계",
+        "title": "P&ID 심볼 레전드 총정리 :: 배관·밸브·장비·계장 심볼 407개의 정의·용도·특징 정리",
+        "link": "https://blog.naver.com/palmarius/224325868962",
+        "summary": "배관 밸브 장비 계장 심볼 407개의 정의/용도/특징 정리 1️⃣ PIPING SYMBOLS (배관 부속품 심볼)"
       }
     ]
   },
@@ -10631,6 +10705,14 @@
     "224488125554": [
       "플랜트공학",
       "가스터빈과 브레이턴 사이클(Brayton Cycle)"
+    ],
+    "224513826379": [
+      "배관기술",
+      "글로브 밸브(Globe Valve) :: 구조와 유로, T형과 Y형과 앵글형, 게이트 밸브와의 비교, 설치 방향, 관련 규격 | 배관기술"
+    ],
+    "224501737768": [
+      "플랜트공학",
+      "증기터빈과 랭킨 사이클(Rankine Cycle)"
     ]
   },
   "plant_seen": [
@@ -10653,6 +10735,7 @@
     "223868310883",
     "224259949147",
     "224260891930",
+    "224325868962",
     "224477922616",
     "224478190075",
     "224478202374",
@@ -10661,57 +10744,10 @@
     "224479878437",
     "224488125554",
     "224503333785",
-    "224504602476"
+    "224504602476",
+    "224513826379"
   ],
   "blogs": {
-    "2026-11-29": [
-      {
-        "label": "메르의 블로그",
-        "posts": [
-          {
-            "title": "증안펀드 20조 증액설, 증안펀드가 커지면 피해를 보는 곳은?",
-            "link": "https://blog.naver.com/ranto28/224495421625",
-            "category": "경제/주식/국제정세/사회"
-          },
-          {
-            "title": "한국은행 금리인상, 두 번 더 올릴까, 여기서 멈출까?",
-            "link": "https://blog.naver.com/ranto28/224495442492",
-            "category": "피드메이커4기(경제)"
-          },
-          {
-            "title": "위성 100만기 승인, 2040년까지 하늘에 데이터센터를 띄운다",
-            "link": "https://blog.naver.com/ranto28/224494575952",
-            "category": "피드메이커4기(경제)"
-          }
-        ],
-        "more": 0,
-        "home": "https://blog.naver.com/ranto28"
-      },
-      {
-        "label": "시장을 보는 눈 (홍춘욱)",
-        "posts": [
-          {
-            "title": "\"AI발 증시 변동성을 막기 위해 연준이 개입할까?\" - WSJ(2026.11.25)",
-            "link": "https://blog.naver.com/hong8706/224495498384",
-            "category": "물가/채권"
-          }
-        ],
-        "more": 0,
-        "home": "https://blog.naver.com/hong8706"
-      },
-      {
-        "label": "AI와 성장하는 법 (천영록)",
-        "posts": [
-          {
-            "title": "AI 시대에 청소년 교육에 대한 지나가던 생각",
-            "link": "https://blog.naver.com/juliuschun/224495014287",
-            "category": "AI 시대의 무형자산"
-          }
-        ],
-        "more": 0,
-        "home": "https://blog.naver.com/juliuschun"
-      }
-    ],
     "2026-11-30": [
       {
         "label": "메르의 블로그",
@@ -11122,6 +11158,25 @@
         "more": 0,
         "home": "https://blog.naver.com/ranto28"
       }
+    ],
+    "2026-12-13": [
+      {
+        "label": "메르의 블로그",
+        "posts": [
+          {
+            "title": "2027년, 전월세시장은 괜찮을까?",
+            "link": "https://blog.naver.com/ranto28/224513594931",
+            "category": "피드메이커4기(경제)"
+          },
+          {
+            "title": "네타냐후의 역전과 아이젠코트 재역전, 흥미로운 이스라엘 총리선출",
+            "link": "https://blog.naver.com/ranto28/224513205608",
+            "category": "경제/주식/국제정세/사회"
+          }
+        ],
+        "more": 0,
+        "home": "https://blog.naver.com/ranto28"
+      }
     ]
   },
   "blogs_seen": [
@@ -11168,6 +11223,8 @@
     "https://blog.naver.com/ranto28/224511321393",
     "https://blog.naver.com/ranto28/224511886788",
     "https://blog.naver.com/ranto28/224512395482",
+    "https://blog.naver.com/ranto28/224513205608",
+    "https://blog.naver.com/ranto28/224513594931",
     "https://blog.naver.com/tosoha1/224496213240",
     "https://blog.naver.com/tosoha1/224504310783",
     "https://blog.naver.com/tosoha1/224505730160",
