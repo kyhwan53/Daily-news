@@ -267,15 +267,16 @@ def render_email(queue, articles, day, ahead_html="", reports_html="", cards_htm
         )
     read = article_cards([a for a in articles if a.get("section") != "business"])
     english_article = article_cards([a for a in articles if a.get("section") == "business"])
-    # Every block sits under a banner. STUDY: the English business article is reading practice, next to the phrase
-    # cards drawn from articles. ECONOMY: last night (US close, markets) -> reading (headlines, reports) -> what is
+    # Every block sits under a banner. STUDY: today's news articles and the English business article are reading
+    # practice, next to the phrase cards drawn from them. ECONOMY: last night (US close, markets) -> reading (headlines, reports) -> what is
     # ahead (rate decisions, calendar, earnings) -> the owner's portfolio picks.
     def banner(text, color):
         return (f"<div style='font-size:15px;font-weight:700;color:#fff;background:{color};border-radius:8px;"
                 f"padding:8px 14px;margin:26px 0 4px'>{text}</div>")
     tip = ("<div style='font-size:12px;color:#6b7280;margin:4px 0 0;line-height:1.5'>"
            "Tip: while reading, note 3 phrases you could reuse in a meeting or presentation.</div>")
-    study = banner("STUDY · 영어·일본어 공부", "#2f6fed") + english_article + cards_html + tip if (english_article or cards_html) else ""
+    study_parts = read + english_article + cards_html
+    study = (banner("STUDY · 뉴스 읽기 · 영어·일본어 공부", "#2f6fed") + study_parts + tip) if study_parts else ""
     cert_block = (banner("CERT · 자격증 하루 한 문제", "#b45309") + cert_html) if cert_html else ""
     plant_block = (banner("PLANT · 플랜트 엔지니어링", "#0f766e") + plant_html) if plant_html else ""
     blog_block = (banner("BLOGS · 구독 블로그", "#92400e") + blogs_html) if blogs_html else ""
@@ -289,9 +290,7 @@ def render_email(queue, articles, day, ahead_html="", reports_html="", cards_htm
         f"{weekly_html}"
         + (("<div style='font-size:12px;font-weight:700;letter-spacing:.06em;color:#6b7280;margin:16px 0 6px'>LISTEN"
             f" · about {total} min</div>{listen}") if queue else "")
-        + banner("READ · 오늘의 주요 뉴스", "#0f9d58")
-        + f"{read or '<div style=color:#6b7280>No new articles today.</div>'}"
-        f"{study}"
+        + f"{study}"
         f"{cert_block}"
         f"{plant_block}"
         f"{economy}"
