@@ -1327,7 +1327,8 @@
     "2026-12-11": [],
     "2026-12-12": [],
     "2026-12-13": [],
-    "2026-12-14": []
+    "2026-12-14": [],
+    "2026-12-15": []
   },
   "articles": {
     "2026-10-11": [
@@ -2724,6 +2725,32 @@
         "link": "https://www.bbc.co.uk/weather/articles/c6ge3pj23qe1o?at_medium=RSS&at_campaign=rss",
         "summary": "The Geminids are set to peak soon, so what are your chances of catching a glimpse?"
       }
+    ],
+    "2026-12-15": [
+      {
+        "label": "Guardian World",
+        "section": "top",
+        "guid": "https://www.theguardian.com/world/2026/dec/14/israel-new-government-approves-inquiry-into-7-october-2023-attacks",
+        "title": "Israel’s new government approves inquiry into 7 October 2023 attacks",
+        "link": "https://www.theguardian.com/world/2026/dec/14/israel-new-government-approves-inquiry-into-7-october-2023-attacks",
+        "summary": "Decision means leadership of former PM Benjamin Netanyahu will come under intense scrutiny Israel’s new government has approved a state commission of inquiry into the Hamas-led attacks of 7 October 2023, meeting a longstanding demand of sur…"
+      },
+      {
+        "label": "BBC Business",
+        "section": "business",
+        "guid": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o#0",
+        "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
+        "link": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
+        "summary": "A Meta spokesperson says it resolved the issues \"as quickly as possible\" and apologised to users."
+      },
+      {
+        "label": "BBC Science & Environment",
+        "section": "environment",
+        "guid": "https://www.bbc.co.uk/news/articles/c6grev7d0qn0o#0",
+        "title": "New environment minister appointed to tackle climate change",
+        "link": "https://www.bbc.co.uk/news/articles/c6grev7d0qn0o?at_medium=RSS&at_campaign=rss",
+        "summary": "Sera Evans, MS for Afan Ogwr Rhondda, will lead the work in adapting to climate change."
+      }
     ]
   },
   "articles_used": [
@@ -2734,6 +2761,7 @@
     "https://www.bbc.co.uk/news/articles/c50meerl8xp1o#1",
     "https://www.bbc.co.uk/news/articles/c6742m39xgzxo#1",
     "https://www.bbc.co.uk/news/articles/c6808ym10vzgo#0",
+    "https://www.bbc.co.uk/news/articles/c6grev7d0qn0o#0",
     "https://www.bbc.co.uk/news/articles/c6ly5w40eg07o#0",
     "https://www.bbc.co.uk/news/articles/c6n49w1r2zxjo#3",
     "https://www.bbc.co.uk/news/articles/c6qj5dl29zqro#0",
@@ -2745,6 +2773,7 @@
     "https://www.bbc.co.uk/news/articles/ck20v651473qo#3",
     "https://www.bbc.co.uk/news/articles/ck79py02p1jlo#0",
     "https://www.bbc.co.uk/news/articles/ckd71ypy9e8eo#0",
+    "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o#0",
     "https://www.bbc.co.uk/news/articles/ckpdw4d0z2dwo#1",
     "https://www.bbc.co.uk/news/articles/ckr5g8edl94eo#0",
     "https://www.bbc.co.uk/news/articles/ckregdgnl0xpo#0",
@@ -2890,6 +2919,7 @@
     "https://www.theguardian.com/world/2026/dec/11/suspected-car-bomb-kyiv-russia-airstrikes-ukraine",
     "https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area",
     "https://www.theguardian.com/world/2026/dec/13/violence-chants-of-death-to-arabs-israeli-anti-government-protest",
+    "https://www.theguardian.com/world/2026/dec/14/israel-new-government-approves-inquiry-into-7-october-2023-attacks",
     "https://www.theguardian.com/world/2026/nov/07/paraguay-ueno-bank-collapse-santiago-pena",
     "https://www.theguardian.com/world/2026/nov/10/french-police-raid-ritz-hotel-in-mohamed-al-fayed-sexual-abuse-investigation",
     "https://www.theguardian.com/world/2026/nov/17/how-ukraine-struck-kerch-bridge-symbol-vladimir-putin-rule",
@@ -2955,7 +2985,7 @@
       {
         "title": "M2 Money Supply y/y",
         "country": "CNY",
-        "date": "2026-12-14T04:03:00-05:00",
+        "date": "2026-12-14T04:02:00-05:00",
         "impact": "Low",
         "forecast": "7.1%",
         "previous": "7.1%"
@@ -2963,7 +2993,7 @@
       {
         "title": "New Loans",
         "country": "CNY",
-        "date": "2026-12-14T04:03:00-05:00",
+        "date": "2026-12-14T04:02:00-05:00",
         "impact": "Low",
         "forecast": "220B",
         "previous": "-100B"
@@ -2991,14 +3021,6 @@
         "impact": "High",
         "forecast": "1.9%",
         "previous": "1.8%"
-      },
-      {
-        "title": "Common CPI y/y",
-        "country": "CAD",
-        "date": "2026-12-14T08:30:00-05:00",
-        "impact": "Medium",
-        "forecast": "2.6%",
-        "previous": "2.5%"
       },
       {
         "title": "Core CPI m/m",
@@ -3963,54 +3985,6 @@
     ]
   },
   "reports": {
-    "2026-12-01": [
-      {
-        "label": "밤사이 미국 시장",
-        "slot": "overnight",
-        "summary": [
-          "지난 주는 젠슨 황의 엔비디아 복귀 뉴스가 촉매가 되어 금요일 대형 반등이 터지면서, 대형·소형·기술주가 일제히 5% 이상 급등한 전면적 위험자산 랠리의 한 주였습니다.",
-          "다만 지수 급등에도 투자심리는 여전히 '극도의 공포'에 머물러, 이번 반등의 성격을 둘러싼 논쟁이 이어졌습니다.",
-          "[이번 주 키워드: 엔비디아 전환점 · 공포 속 랠리 · 고용지표 시험대]"
-        ],
-        "date": "2026-11-30",
-        "guid": "naver:market:38347",
-        "title": "유안타 AI 미국 주식시장 주간 시황 (26.11.30)",
-        "link": "https://stock.naver.com/research/market/38347",
-        "by": "유안타증권"
-      },
-      {
-        "label": "증권사 경제분석",
-        "slot": "",
-        "summary": [
-          "여전히 공급 주도인 인플레이션, 연준도 과잉 대응은 삼가는 중",
-          "월 Core PCE 물가가 +3.3%YoY 로 3 년 만의 최고치를 경신하면서 12 월 FOMC 에서 금리 인상은 사실상 확정되었다.",
-          "시장의 관심은 내년 금리 인상 경로에 집중된 상태다.",
-          "연준은 지난해 고용 악화에 대응하기 위해 금리를 75bp 인하했고, 올해 초에도 연내 1 회 정도의 추가 인하를 예상했다.",
-          "그렇다고 명색이 중앙은행인데 3%가 넘는 인플레이션에 대응을 안 할 수는 없다."
-        ],
-        "date": "2026-11-30",
-        "guid": "naver:economy:14077",
-        "title": "정점을 향해가는 강한 경제의 역설",
-        "link": "https://stock.naver.com/research/economy/14077",
-        "by": "대신증권"
-      },
-      {
-        "label": "증권사 투자전략",
-        "slot": "",
-        "summary": [
-          "AI 투자심리 위축과 추가 긴축 부담, 글로벌 위험자산 동반 약세",
-          "11월 글로벌 증시는 미국 중간선거 이후 AI 데이터센터 규제 우려와 엔비디아 경영 불확실성, 연준의 추가 긴축 경계감이 맞물리며 전반적인 약세.",
-          "미국 증시는 AI 투자 규제 우려로 하락한 가운데, 젠슨 황의 CEO 사임과 대중국 반도체 수출규제 불확실성까지 가세하며 낙폭 확대.",
-          "원자재 시장에서는 국제 유가와 산업 금속 약세가 뚜렷.",
-          "통화 시장에서는 달러화가 연준의 추가 긴축 기대와 안전자산 선호심리 강화에 힘입어 강세 전개."
-        ],
-        "date": "2026-11-30",
-        "guid": "naver:invest:41002",
-        "title": "조정의 끝자락! 젠슨 황, FOMC, 마이크론을 넘어 정상화로... 27년 KOSPI Band 4,300 ~ 7,500p로 하향, 상고하저 유지",
-        "link": "https://stock.naver.com/research/invest/41002",
-        "by": "대신증권"
-      }
-    ],
     "2026-12-02": [
       {
         "label": "밤사이 미국 시장",
@@ -4684,6 +4658,56 @@
         "link": "https://stock.naver.com/research/invest/41128",
         "by": "키움증권"
       }
+    ],
+    "2026-12-15": [
+      {
+        "key": "nv_us_close",
+        "label": "미국 시황 리포트",
+        "slot": "overnight",
+        "summary": [
+          "지난 주는 Kevin Warsh의 Fed가 'Fed put'을 거두고 금리 인상까지 거론하면서, AI·반도체가 실적에 따라 극단적으로 갈라진 위험 재평가의 한 주였습니다.",
+          "[이번 주 키워드: Fed put 소멸 · AI 양극화 · 극도의 공포]"
+        ],
+        "date": "2026-12-14",
+        "guid": "naver:market:38505",
+        "title": "유안타 AI 미국 주식시장 주간 시황 (26.12.14)",
+        "link": "https://stock.naver.com/research/market/38505",
+        "by": "유안타증권"
+      },
+      {
+        "key": "nv_economy",
+        "label": "증권사 경제분석",
+        "slot": "",
+        "summary": [
+          "주간 동향: 미 연준발 달러 강세 압력 확대",
+          "예상보다 매파적이었던 12월 FOMC 회의 결과와 11월 미국 소비자물가 지표가 미 연준의 추가 금리 인상 가능성을 높이면서 달러 강세 압력으로 작용함.",
+          "유로화는 달러화 강세 여파로 1.07달러대로 다시 하락함.",
+          "엔화 역시 매파적이었던 12월 FOMC 회의 결과 등으로 약세 폭이 확대 되었으나 일본 외환당국의 구두 개입으로 약세 폭이 일부 축소됨.",
+          "역외 위안화 가치도 소폭 하락함."
+        ],
+        "date": "2026-12-14",
+        "guid": "naver:economy:14134",
+        "title": "유가 급락, 달러 강세를 제어할 변수",
+        "link": "https://stock.naver.com/research/economy/14134",
+        "by": "iM증권"
+      },
+      {
+        "key": "nv_invest",
+        "label": "증권사 투자전략",
+        "slot": "",
+        "summary": [
+          "BEI는 기대인플레보다 TIPS 수급을 보여주는 중",
+          "기대인플레를 볼 때 5y5y나 10년 BEI를 척도로 삼는 경우가 많다.",
+          "BEI는 명목 국채금리에서 TIPS 실질금리를 뺀 값이다.",
+          "가장 큰 매수 주체가 빠지고 있다.",
+          "유가와의 괴리도 이를 보여준다."
+        ],
+        "date": "2026-12-14",
+        "guid": "naver:invest:41147",
+        "title": "[마켓 준클리] 흔들리는 AI 내러티브와 연준의 긴축",
+        "link": "https://stock.naver.com/research/invest/41147",
+        "by": "iM증권"
+      }
     ]
   },
   "reports_used": [
@@ -4750,6 +4774,7 @@
     "naver:economy:14123",
     "naver:economy:14129",
     "naver:economy:14130",
+    "naver:economy:14134",
     "naver:invest:40559",
     "naver:invest:40569",
     "naver:invest:40571",
@@ -4801,6 +4826,7 @@
     "naver:invest:41120",
     "naver:invest:41123",
     "naver:invest:41128",
+    "naver:invest:41147",
     "naver:market:38041",
     "naver:market:38056",
     "naver:market:38069",
@@ -4838,10 +4864,10 @@
     "naver:market:38443",
     "naver:market:38456",
     "naver:market:38470",
-    "naver:market:38488"
+    "naver:market:38488",
+    "naver:market:38505"
   ],
   "sent": [
-    "2026-12-01",
     "2026-12-02",
     "2026-12-03",
     "2026-12-04",
@@ -4854,33 +4880,10 @@
     "2026-12-11",
     "2026-12-12",
     "2026-12-13",
-    "2026-12-14"
+    "2026-12-14",
+    "2026-12-15"
   ],
   "markets_history": {
-    "2026-11-24": {
-      "KOSPI": "4,708.54",
-      "KOSDAQ": "635.45",
-      "KR 3Y": "3.63%",
-      "US 2Y": "4.63%",
-      "US 10Y": "4.92%",
-      "US 30Y": "5.29%",
-      "10Y-2Y spread": "+29bp",
-      "USD/KRW": "1,348.8",
-      "USD/JPY": "159.07",
-      "USD/EUR": "0.9142",
-      "S&P 500": "7,237.83",
-      "나스닥": "24,089.56",
-      "다우": "49,598.97",
-      "유로스톡스 50": "6,074.47",
-      "니케이 225": "56,436.65",
-      "상해종합": "3,538.95",
-      "항셍": "22,383.74",
-      "WTI": "$80.06",
-      "브렌트유": "$89.18",
-      "금": "$3,632.90",
-      "구리 (경기 선행)": "$5.6145",
-      "VIX (공포 지수)": "26.72"
-    },
     "2026-11-25": {
       "KOSPI": "5,006.03",
       "KOSDAQ": "665.88",
@@ -5348,6 +5351,30 @@
       "금": "$3,743.70",
       "구리 (경기 선행)": "$5.4640",
       "VIX (공포 지수)": "23.25"
+    },
+    "2026-12-15": {
+      "KOSPI": "5,131.24",
+      "KOSDAQ": "734.17",
+      "KR 3Y": "3.56%",
+      "US 2Y": "4.72%",
+      "US 10Y": "4.85%",
+      "US 30Y": "5.23%",
+      "10Y-2Y spread": "+13bp",
+      "USD/KRW": "1,325.4",
+      "USD/JPY": "161.87",
+      "USD/EUR": "0.9299",
+      "S&P 500": "6,984.48",
+      "나스닥": "23,308.75",
+      "다우": "48,499.49",
+      "유로스톡스 50": "6,075.15",
+      "니케이 225": "58,683.56",
+      "상해종합": "3,632.59",
+      "항셍": "22,332.37",
+      "WTI": "$77.55",
+      "브렌트유": "$84.83",
+      "금": "$3,688.40",
+      "구리 (경기 선행)": "$5.3090",
+      "VIX (공포 지수)": "24.22"
     }
   },
   "estate": {
@@ -9057,6 +9084,24 @@
         "link": "https://www.theguardian.com/global/2026/dec/13/the-four-key-items-in-andy-burnhams-bulging-in-tray",
         "source": "Guardian Business"
       }
+    ],
+    "2026-12-15": [
+      {
+        "en": "scrutiny",
+        "ko": "(엄격한) 감시, 검토",
+        "sentence": "Decision means leadership of former PM Benjamin Netanyahu will come under intense scrutiny Israel’s new government has approved a state commission of inquiry into the Hamas-led attacks of 7 October 2023, meeting a longstanding demand of sur",
+        "match": "scrutiny",
+        "link": "https://www.theguardian.com/world/2026/dec/14/israel-new-government-approves-inquiry-into-7-october-2023-attacks",
+        "source": "Guardian World"
+      },
+      {
+        "en": "price in",
+        "ko": "(시장 가격에) 미리 반영하다",
+        "sentence": "Study shows under-pressure chains reducing prices and turning to novel offers such as ‘Breakfast with Santa’ Almost half of the UK’s biggest restaurants and pub businesses have slashed or frozen Christmas menu prices in an effort to win back customers after festive footfall was forecast to drop to i",
+        "match": "prices in",
+        "link": "https://www.theguardian.com/business/2026/dec/14/half-of-uk-restaurants-and-pubs-cut-or-freeze-christmas-menu-prices-to-tempt-customers",
+        "source": "Guardian Business"
+      }
     ]
   },
   "plant": {
@@ -9314,6 +9359,22 @@
         "title": "플랜트 배관재료 : 금속재료의 기계적 성질 (3) (인성, 충격에너지, 충격치, 샤르피 V-노치 충격시험)",
         "link": "https://blog.naver.com/palmarius/222615056766",
         "summary": "금속재료의 기계적 성질 중, 플랜트 배관재료에서 가장 중요한 특성인 '인성(toughness)'에 대해 조금 더 알아보자. '인성'은 재료가 외부에서 힘을 받았을 때, 파괴되기까지 받는 총 에너지로 정의된다."
+      }
+    ],
+    "2026-12-15": [
+      {
+        "kind": "이어 읽기",
+        "label": "재료역학 톺아보기",
+        "title": "기계요소설계 (1) 기계요소의 정의, 기계요소의 5가지 분류, 강도설계, 강성 설계, 사용응력, 허용응력, 탄성한도, 설계 과정",
+        "link": "https://blog.naver.com/palmarius/222769276493",
+        "summary": "기계요소(mechanical elements, machine elements) 기계요소(machine elements)는 보편적으로 기계를 구성하는 기본 부품을 의미한다. 기계요소는 보통 체결(결합)용 기계요소, 동력 전달(전동)용 기계요소, 축(shaft)용 기계요소, 제어용 기계요소, 관(pipe)용 기계요소 등 5가지로 분류된다."
+      },
+      {
+        "kind": "이어 읽기",
+        "label": "플랜트공학",
+        "title": "3. 방사선작업 안전관리",
+        "link": "https://blog.naver.com/palmarius/222656991943",
+        "summary": "* 외부의 방사선량률, 공기 중의 방사성물질의 농도 또는 방사성물질에 따라 오염된 물질의 표면의 오염도가 원자력안전위원회규칙으로 정하는 값을 초과할 우려가 있는 곳 원자력안전법 제2조(정의) - 방사선관리구역에 대한 정의"
       }
     ]
   },
@@ -10996,7 +11057,9 @@
     "222636095725",
     "222655485637",
     "222656526206",
+    "222656991943",
     "222705637126",
+    "222769276493",
     "223712962848",
     "223714861180",
     "223867117043",
@@ -11018,25 +11081,6 @@
     "224513826379"
   ],
   "blogs": {
-    "2026-12-01": [
-      {
-        "label": "메르의 블로그",
-        "posts": [
-          {
-            "title": "일본을 보면, 재건축이 다르게 보일지도 (feat 아파트 이야기 5)",
-            "link": "https://blog.naver.com/ranto28/224498423856",
-            "category": "경제/주식/국제정세/사회"
-          },
-          {
-            "title": "올해는 산타랠리가 올까?",
-            "link": "https://blog.naver.com/ranto28/224497652697",
-            "category": "피드메이커4기(경제)"
-          }
-        ],
-        "more": 0,
-        "home": "https://blog.naver.com/ranto28"
-      }
-    ],
     "2026-12-02": [
       {
         "label": "메르의 블로그",
@@ -11435,6 +11479,30 @@
         "more": 0,
         "home": "https://blog.naver.com/tosoha1"
       }
+    ],
+    "2026-12-15": [
+      {
+        "label": "메르의 블로그",
+        "posts": [
+          {
+            "title": "연준이 다시 돈을 푸는 이유가 뭘까? (feat 유동성, RMP)",
+            "link": "https://blog.naver.com/ranto28/224515834052",
+            "category": "경제/주식/국제정세/사회"
+          },
+          {
+            "title": "[2026 마이 블로그 리포트] 데이터로 엮어보는 내 블로그 책",
+            "link": "https://blog.naver.com/ranto28/224515896745",
+            "category": "경제/주식/국제정세/사회"
+          },
+          {
+            "title": "피클 이야기",
+            "link": "https://blog.naver.com/ranto28/224515194749",
+            "category": "건강/의학/맛집/일상/역사등"
+          }
+        ],
+        "more": 0,
+        "home": "https://blog.naver.com/ranto28"
+      }
     ]
   },
   "blogs_seen": [
@@ -11485,6 +11553,9 @@
     "https://blog.naver.com/ranto28/224513594931",
     "https://blog.naver.com/ranto28/224514164257",
     "https://blog.naver.com/ranto28/224514578748",
+    "https://blog.naver.com/ranto28/224515194749",
+    "https://blog.naver.com/ranto28/224515834052",
+    "https://blog.naver.com/ranto28/224515896745",
     "https://blog.naver.com/tosoha1/224496213240",
     "https://blog.naver.com/tosoha1/224504310783",
     "https://blog.naver.com/tosoha1/224505730160",
