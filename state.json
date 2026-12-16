@@ -1329,7 +1329,8 @@
     "2026-12-13": [],
     "2026-12-14": [],
     "2026-12-15": [],
-    "2026-12-16": []
+    "2026-12-16": [],
+    "2026-12-17": []
   },
   "articles": {
     "2026-10-11": [
@@ -2778,6 +2779,32 @@
         "link": "https://www.bbc.co.uk/news/articles/c6grev7d0qn0o?at_medium=RSS&at_campaign=rss",
         "summary": "Sera Evans, Member of the Senedd for Afan Ogwr Rhondda, will lead the work in adapting to climate change."
       }
+    ],
+    "2026-12-17": [
+      {
+        "label": "NPR World",
+        "section": "top",
+        "guid": "https://www.npr.org/2026/12/16/g-s1-159548/up-first-newsletter-jesus-ochoa-alex-pretti-g20-russia-ukraine-howard-lutnick",
+        "title": "Officer charged with murder in death of Alex Pretti. And, takeaways from G20",
+        "link": "https://www.npr.org/2026/12/16/g-s1-159548/up-first-newsletter-jesus-ochoa-alex-pretti-g20-russia-ukraine-howard-lutnick",
+        "summary": "This is the first time a federal agent has faced criminal charges for the killing of Alex Pretti. And, after the G20 summit ended, one leader stayed behind: China's president."
+      },
+      {
+        "label": "Guardian Business",
+        "section": "business",
+        "guid": "https://www.theguardian.com/business/2026/dec/16/uk-inflation-steady-fuel-and-energy-prices-cpi-interest-rates",
+        "title": "UK inflation holds at 3.6% despite pressure from fuel and energy prices",
+        "link": "https://www.theguardian.com/business/2026/dec/16/uk-inflation-steady-fuel-and-energy-prices-cpi-interest-rates",
+        "summary": "Latest CPI figure comes before Bank of England officials meet to decide whether to raise interest rates Inflation remained steady at 3.6% in November despite pressure from rising fuel and energy prices over the last year. The annual rate of…"
+      },
+      {
+        "label": "Guardian Environment",
+        "section": "environment",
+        "guid": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/15/epa-shutting-down-web-archive",
+        "title": "US environment agency shutting down key tool to fight climate crisis and pollution",
+        "link": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/15/epa-shutting-down-web-archive",
+        "summary": "Researchers, historians and activists are calling on EPA to reverse its decision to ‘retire’ huge public archive of records The US Environmental Protection Agency (EPA) is planning to shut down a huge public archive of records that chronicl…"
+      }
     ]
   },
   "articles_used": [
@@ -2885,6 +2912,7 @@
     "https://www.npr.org/2026/12/06/nx-s1-6058225/snow-season-is-off-to-a-good-start-in-the-sierra-nevada-mountain-range",
     "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza",
     "https://www.npr.org/2026/12/10/g-s1-158613/russia-putin-end-of-year-news-conference",
+    "https://www.npr.org/2026/12/16/g-s1-159548/up-first-newsletter-jesus-ochoa-alex-pretti-g20-russia-ukraine-howard-lutnick",
     "https://www.npr.org/sections/planet-money/2026/10/09/nx-s1-5995606/why-american-investors-love-european-defense-startups",
     "https://www.npr.org/sections/planet-money/2026/10/16/nx-s1-6001828/what-this-bankruptcy-says-about-ai-startups",
     "https://www.npr.org/sections/planet-money/2026/11/02/g-s1-151009/two-economists-studied-californias-billionaire-tax-they-reached-wildly-different-conclusions",
@@ -2894,6 +2922,7 @@
     "https://www.theguardian.com/business/2026/dec/02/warren-buffett-biggest-investment-wins-and-flops-apple-tesco-heinz",
     "https://www.theguardian.com/business/2026/dec/03/thames-water-pollution-heatwaves-profits",
     "https://www.theguardian.com/business/2026/dec/09/fed-interest-rates-inflation",
+    "https://www.theguardian.com/business/2026/dec/16/uk-inflation-steady-fuel-and-energy-prices-cpi-interest-rates",
     "https://www.theguardian.com/business/2026/nov/01/investors-take-out-36bn-from-binance-after-record-hack-that-stole-billions",
     "https://www.theguardian.com/business/2026/nov/20/global-stock-markets-slump-anthropic-ipo-ai-sell-off",
     "https://www.theguardian.com/business/2026/nov/27/norse-atlantic-airways-files-for-bankruptcy-cancels-all-future-flights",
@@ -2944,6 +2973,7 @@
     "https://www.theguardian.com/us-news/2026/oct/23/father-killed-oregon-shooter-speaks-out",
     "https://www.theguardian.com/us-news/live/2026/oct/26/donald-trump-abdul-el-sayed-midterms-michigan-rally-space-latest-us-politics-news-updates",
     "https://www.theguardian.com/us-news/live/2026/oct/29/midterm-elections-politics-trump-obama-california-alaska-latest-news-updates",
+    "https://www.theguardian.com/us-news/ng-interactive/2026/dec/15/epa-shutting-down-web-archive",
     "https://www.theguardian.com/world/2026/dec/02/germany-rejects-call-nato-shoot-down-russian-missiles-over-ukraine",
     "https://www.theguardian.com/world/2026/dec/08/german-migrant-organisations-call-for-protection-as-far-right-premier-elected-saxony-anhalt",
     "https://www.theguardian.com/world/2026/dec/11/suspected-car-bomb-kyiv-russia-airstrikes-ukraine",
@@ -3373,14 +3403,6 @@
         "previous": "46.2"
       },
       {
-        "title": "MI Leading Index m/m",
-        "country": "AUD",
-        "date": "2026-12-15T18:30:00-05:00",
-        "impact": "Low",
-        "forecast": "",
-        "previous": "0.0%"
-      },
-      {
         "title": "Core Machinery Orders m/m",
         "country": "JPY",
         "date": "2026-12-15T18:50:00-05:00",
@@ -3395,6 +3417,14 @@
         "impact": "Low",
         "forecast": "-0.78T",
         "previous": "-0.77T"
+      },
+      {
+        "title": "MI Leading Index m/m",
+        "country": "AUD",
+        "date": "2026-12-15T19:02:00-05:00",
+        "impact": "Low",
+        "forecast": "",
+        "previous": "0.0%"
       },
       {
         "title": "Flash Manufacturing PMI",
@@ -3601,7 +3631,7 @@
         "country": "USD",
         "date": "2026-12-16T09:45:00-05:00",
         "impact": "Low",
-        "forecast": "54.4",
+        "forecast": "54.5",
         "previous": "54.7"
       },
       {
@@ -3617,7 +3647,7 @@
         "country": "USD",
         "date": "2026-12-16T10:00:00-05:00",
         "impact": "Low",
-        "forecast": "26",
+        "forecast": "25",
         "previous": "25"
       },
       {
@@ -3649,7 +3679,7 @@
         "country": "AUD",
         "date": "2026-12-16T19:30:00-05:00",
         "impact": "High",
-        "forecast": "23.0K",
+        "forecast": "21.5K",
         "previous": "-43.5K"
       },
       {
@@ -3673,7 +3703,7 @@
         "country": "EUR",
         "date": "2026-12-17T04:00:00-05:00",
         "impact": "Low",
-        "forecast": "90.7",
+        "forecast": "90.9",
         "previous": "90.6"
       },
       {
@@ -3725,6 +3755,14 @@
         "previous": "4.00%"
       },
       {
+        "title": "BOE Inflation Letter",
+        "country": "GBP",
+        "date": "2026-12-17T07:00:00-05:00",
+        "impact": "Low",
+        "forecast": "",
+        "previous": ""
+      },
+      {
         "title": "Main Refinancing Rate",
         "country": "EUR",
         "date": "2026-12-17T08:15:00-05:00",
@@ -3761,7 +3799,7 @@
         "country": "CAD",
         "date": "2026-12-17T08:30:00-05:00",
         "impact": "Low",
-        "forecast": "",
+        "forecast": "-0.1%",
         "previous": "-0.2%"
       },
       {
@@ -3825,7 +3863,7 @@
         "country": "USD",
         "date": "2026-12-17T10:00:00-05:00",
         "impact": "Low",
-        "forecast": "-0.1%",
+        "forecast": "0.2%",
         "previous": "-4.7%"
       },
       {
@@ -3833,7 +3871,7 @@
         "country": "USD",
         "date": "2026-12-17T10:30:00-05:00",
         "impact": "Low",
-        "forecast": "",
+        "forecast": "-43B",
         "previous": "-23B"
       },
       {
@@ -3977,7 +4015,7 @@
         "country": "USD",
         "date": "2026-12-18T08:30:00-05:00",
         "impact": "Low",
-        "forecast": "-327B",
+        "forecast": "-328B",
         "previous": "-246B"
       },
       {
@@ -4015,69 +4053,6 @@
     ]
   },
   "reports": {
-    "2026-12-03": [
-      {
-        "label": "밤사이 미국 시장",
-        "slot": "overnight",
-        "summary": [
-          "10년물 금리가 다시 5%를 넘고 유가가 4.8% 급등했음에도, 트럼프 행정부의 엔비디아 지분 검토 보도에 불붙은 AI·반도체 매수세가 나스닥을 끌어올린 하루였습니다.",
-          "안전자산인 금이 밀린 가운데 위험선호가 금리 부담을 압도했습니다."
-        ],
-        "date": "2026-12-02",
-        "guid": "naver:market:38375",
-        "title": "유안타 AI 미국 주식시장 마감 시황 (26.12.02)",
-        "link": "https://stock.naver.com/research/market/38375",
-        "by": "유안타증권"
-      },
-      {
-        "label": "증권사 경제분석",
-        "slot": "",
-        "summary": [
-          "외화예금 증가, 잠재적 달러 공급에 주목",
-          "한국은행이 발표한 10 월 거주자외화예금은 1,570.3 억 달러로 달러화 및 기업 예금을 중심으로 전월 말 대비 23.2 억 달러 증가했다.",
-          "올해 7 월 이후 원/달러 환율이 하락했음을 고려할 때 기업의 외화예금 증가는 반도체 수출 호조에 따른 외화자금 유입이 지속되는 가운데 달러 보유 유인도 여전히 높음을 시사한다.",
-          "한국은행의 환율 변동과 수출입 기업의 현물환 거래 행태에 관한 연구 결과에 따르면 환율 변동성이 확대될 경우 수출기업의 현물환 매도가 감소하고 외화예금은 증가하는 것으로 나타났다.",
-          "다만, 기업의 외화예금 증가는 향후 외환시장 내 달러 공급 여력이 확대되고 있다는 측면에서도 살펴볼 필요가 있다."
-        ],
-        "date": "2026-12-01",
-        "guid": "naver:economy:14082",
-        "title": "(Macro Snapshot) 외화예금 증가, 잠재적 달러 공급에 주목",
-        "link": "https://stock.naver.com/research/economy/14082",
-        "by": "키움증권"
-      },
-      {
-        "label": "증권사 투자전략",
-        "slot": "",
-        "summary": [
-          "너무 지나쳤던 투매, 기술적 반등 나와도 이상하지 않을 구간",
-          "12월 미국 주식시장은 전술적 관점에서는 기술적 반등과 되돌림이 유효한 구간으로 인식한다.",
-          "가격은 기술주들의 이익 침체와 전면적인 AI 사이클의 부정을 반영하고 있으며, 지금보다 주가가 더 악화된다는 것은 기술적으로 닷컴 버블 붕괴나 금융위기 같은 완전한 붕괴 내지 경기 침체를 상정해야 …",
-          "현재 주식시장의 펀더멘탈 모멘텀이 이전보다 체감하는 것은 사실이지만 시스템 붕괴에 가까운 상황이라는 데에는 동의하기 어렵다.",
-          "기술적 반등 기대감이 유효하다."
-        ],
-        "date": "2026-12-01",
-        "guid": "naver:invest:41014",
-        "title": "12월 미국 주식시장 전략:드래곤볼",
-        "link": "https://stock.naver.com/research/invest/41014",
-        "by": "신한투자증권"
-      },
-      {
-        "label": "한국은행 이슈노트",
-        "slot": "",
-        "summary": [
-          "최근 우리 경제가 글로벌 AI 산업 호황에 따른 반도체 수출 호조와 관련 설비투자 확대 등에 힘입어 높은 성장세를 보임에 따라, 그간 하락세를 이어온 우리나라의 잠재성장률 재평가에 대한 관심이 …",
-          "지난 2024년 잠재성장률 추정 이후 미국 통상정책 변화, 국내 정치 불확실성 증대, 글로벌 AI 산업 호황 등 대내외 여건 변화로 인해 우리 경제의 성장 흐름에 상당한 변화가 있었으며 앞으로도 …",
-          "이러한 성장 흐름의 변화를 반영한 우리 경제의 잠재성장률은 2021~25년 2.3% 수준에서 2026~28년 2.4% 수준으로 소폭 반등할 것으로 추정된다.",
-          "다만, 2026~28년 잠재성장률 추정치는 향후 실제 성장 흐름에 따라 달라질 수 있는 만큼 적지 않은 불확실성이 내포되어 있다.",
-          "이러한 불확실성에도 불구하고 최근의 AI 확산 흐름은 우리 경제의 성장잠재력 제고를 위한 기회요인으로 작용할 수 있다."
-        ],
-        "date": "2026-12-02",
-        "guid": "https://www.bok.or.kr/portal/bbs/P0002353/view.do?nttId=11067301&menuNo=200433",
-        "title": "[제2026-33호] 우리 경제의 잠재성장률 재추정",
-        "link": "https://www.bok.or.kr/portal/bbs/P0002353/view.do?nttId=11067301&menuNo=200433",
-        "by": ""
-      }
-    ],
     "2026-12-04": [
       {
         "label": "밤사이 미국 시장",
@@ -4754,6 +4729,72 @@
         "link": "https://www.bok.or.kr/portal/bbs/P0002353/view.do?nttId=11067826&menuNo=200433",
         "by": ""
       }
+    ],
+    "2026-12-17": [
+      {
+        "key": "nv_us_close",
+        "label": "미국 시황 리포트",
+        "slot": "overnight",
+        "summary": [
+          "오라클(+9.86%)과 클라우드플레어의 대형 AI 계약 호재에도 엔비디아가 사상 최고가 대비 50% 급락하며 시장 전반을 짓눌렀고, 윌리엄스 뉴욕 연은 총재의 추가 긴축 발언까지 겹치며 다우가 …"
+        ],
+        "date": "2026-12-16",
+        "guid": "naver:market:38533",
+        "title": "유안타 AI 미국 주식시장 마감 시황 (26.12.16)",
+        "link": "https://stock.naver.com/research/market/38533",
+        "by": "유안타증권"
+      },
+      {
+        "key": "nv_economy",
+        "label": "증권사 경제분석",
+        "slot": "",
+        "summary": [
+          "에너지 가격 하락에도 더딘 생산비 안정",
+          "월 미국 생산자물가는 전월 대비 0.1% 하락하며 시장 예상치(-0.2%)를 웃돌았다.",
+          "식품과 에너지, 유통 서비스를 제외한 근원물가도 예상치인 0.2%를 상회하는 0.4% 상승을 기록했다.",
+          "상품 가격의 하락에도 기업의 생산비 절감 효과는 제한적일 것으로 보인다.",
+          "생산 과정에서도 원재료 가격 하락의 효과는 아직 충분히 확산되지 못한 모습이다."
+        ],
+        "date": "2026-12-16",
+        "guid": "naver:economy:14145",
+        "title": "미국 11월 PPI: 생산비 부담, 전가와 감내 사이",
+        "link": "https://stock.naver.com/research/economy/14145",
+        "by": "SK증권"
+      },
+      {
+        "key": "nv_invest",
+        "label": "증권사 투자전략",
+        "slot": "",
+        "summary": [
+          "최근 급락 장세, 실적 우려/금융경색/긴축 조합됐던 2018년 4분기와 유사",
+          "10월 이후 주식시장 급락 장세는 2018년 4분기 급락 장세와 여러모로 유사성이 있다.",
+          "1) 이전까지 견고했던 기술주 실적 전망이 순차적으로 흔들렸다.",
+          "금융여건 긴축과 신용경색에도 불구하고 연준의 매파 기조가 강경했다는 점이다.",
+          "현재 금융시장 모습도 2018년 4분기와 흡사하다."
+        ],
+        "date": "2026-12-15",
+        "guid": "naver:invest:41158",
+        "title": "2018년말을 닮은 시장, 공은 연준에게로",
+        "link": "https://stock.naver.com/research/invest/41158",
+        "by": "신한투자증권"
+      },
+      {
+        "key": "bok_issue",
+        "label": "한국은행 이슈노트",
+        "slot": "",
+        "summary": [
+          "최근 중동지역 불확실성 확대로 고유가 상황이 장기화되면서 그간 누적된 기업의 원가 부담이 소비자 판매가격으로 전가될 가능성에 대한 우려가 커지고 있다.",
+          "올해 들어 기업이 부담하는 원가와 관련이 높은 원재료와 중간재 가격은 유가 상승 등의 영향으로 크게 올 랐으나 금년 1~10월 중 각각 24.1%, 8.0% 국내 출하 기준 최종재 가격은 상승폭 …",
+          "올해 들어 기업은 예년보다 더 적극적으로 생필품 가격 인상에 나서는 모습을 보이는 가운데, 가격을 한 번에 크게 인상하기보다 더 자주 인상하는 방식으로 가격을 조정하고 있다.",
+          "유가 충격에 따른 기업의 가격 인상 움직임은 아직 마무리되지 않았으며, 향후 유가 경로를 감안하면 기업의 가격 인상 압력은 상당 기간 더 지속될 가능성이 있다.",
+          "지금까지의 논의 내용을 종합해보면, 중동전쟁 이후 기업은 유가 상승에 따른 비용 부담이 누적되면서 본격적으로 가격 인상에 나서 는 모습을 보이고 있다."
+        ],
+        "date": "2026-12-15",
+        "guid": "https://www.bok.or.kr/portal/bbs/P0002353/view.do?nttId=11067824&menuNo=200433",
+        "title": "[제2026-36호] 미시자료를 이용한 기업의 가격조정행태 변화 분석",
+        "link": "https://www.bok.or.kr/portal/bbs/P0002353/view.do?nttId=11067824&menuNo=200433",
+        "by": ""
+      }
     ]
   },
   "reports_used": [
@@ -4770,6 +4811,7 @@
     "https://www.bok.or.kr/portal/bbs/P0002353/view.do?nttId=11067301&menuNo=200433",
     "https://www.bok.or.kr/portal/bbs/P0002353/view.do?nttId=11067656&menuNo=200433",
     "https://www.bok.or.kr/portal/bbs/P0002353/view.do?nttId=11067666&menuNo=200433",
+    "https://www.bok.or.kr/portal/bbs/P0002353/view.do?nttId=11067824&menuNo=200433",
     "https://www.bok.or.kr/portal/bbs/P0002353/view.do?nttId=11067826&menuNo=200433",
     "naver:economy:13935",
     "naver:economy:13939",
@@ -4824,6 +4866,7 @@
     "naver:economy:14130",
     "naver:economy:14134",
     "naver:economy:14135",
+    "naver:economy:14145",
     "naver:invest:40559",
     "naver:invest:40569",
     "naver:invest:40571",
@@ -4877,6 +4920,7 @@
     "naver:invest:41128",
     "naver:invest:41147",
     "naver:invest:41148",
+    "naver:invest:41158",
     "naver:market:38041",
     "naver:market:38056",
     "naver:market:38069",
@@ -4916,10 +4960,10 @@
     "naver:market:38470",
     "naver:market:38488",
     "naver:market:38505",
-    "naver:market:38519"
+    "naver:market:38519",
+    "naver:market:38533"
   ],
   "sent": [
-    "2026-12-03",
     "2026-12-04",
     "2026-12-05",
     "2026-12-06",
@@ -4932,33 +4976,10 @@
     "2026-12-13",
     "2026-12-14",
     "2026-12-15",
-    "2026-12-16"
+    "2026-12-16",
+    "2026-12-17"
   ],
   "markets_history": {
-    "2026-11-26": {
-      "KOSPI": "4,697.51",
-      "KOSDAQ": "650.64",
-      "KR 3Y": "3.58%",
-      "US 2Y": "4.63%",
-      "US 10Y": "4.91%",
-      "US 30Y": "5.30%",
-      "10Y-2Y spread": "+28bp",
-      "USD/KRW": "1,345.4",
-      "USD/JPY": "159.32",
-      "USD/EUR": "0.9145",
-      "S&P 500": "7,182.87",
-      "나스닥": "23,585.80",
-      "다우": "50,184.02",
-      "유로스톡스 50": "5,894.46",
-      "니케이 225": "57,011.62",
-      "상해종합": "3,476.47",
-      "항셍": "21,966.01",
-      "WTI": "$84.08",
-      "브렌트유": "$94.46",
-      "금": "$3,575.00",
-      "구리 (경기 선행)": "$5.4010",
-      "VIX (공포 지수)": "28.25"
-    },
     "2026-11-27": {
       "KOSPI": "4,711.21",
       "KOSDAQ": "655.71",
@@ -5426,6 +5447,30 @@
       "금": "$3,728.20",
       "구리 (경기 선행)": "$5.3140",
       "VIX (공포 지수)": "24.60"
+    },
+    "2026-12-17": {
+      "KOSPI": "5,039.69",
+      "KOSDAQ": "732.52",
+      "KR 3Y": "3.48%",
+      "US 2Y": "4.71%",
+      "US 10Y": "4.89%",
+      "US 30Y": "5.29%",
+      "10Y-2Y spread": "+18bp",
+      "USD/KRW": "1,351.5",
+      "USD/JPY": "162.01",
+      "USD/EUR": "0.9342",
+      "S&P 500": "6,973.40",
+      "나스닥": "23,448.50",
+      "다우": "47,914.16",
+      "유로스톡스 50": "5,948.72",
+      "니케이 225": "58,033.11",
+      "상해종합": "3,622.14",
+      "항셍": "21,956.81",
+      "WTI": "$78.86",
+      "브렌트유": "$86.60",
+      "금": "$3,675.00",
+      "구리 (경기 선행)": "$5.3380",
+      "VIX (공포 지수)": "23.51"
     }
   },
   "estate": {
@@ -9171,6 +9216,24 @@
         "link": "https://www.theguardian.com/business/2026/dec/15/bp-refocus-fossil-fuel-production-predicts-demand-will-rise",
         "source": "Guardian Business"
       }
+    ],
+    "2026-12-17": [
+      {
+        "en": "inflation",
+        "ko": "물가 상승, 인플레이션",
+        "sentence": "UK inflation holds at 3.6% despite pressure from fuel and energy prices.",
+        "match": "inflation",
+        "link": "https://www.theguardian.com/business/2026/dec/16/uk-inflation-steady-fuel-and-energy-prices-cpi-interest-rates",
+        "source": "Guardian Business"
+      },
+      {
+        "en": "miss estimates",
+        "ko": "예상치에 못 미치다",
+        "sentence": "Japan exports growth in November sharply misses estimates, imports overshoot expectations",
+        "match": "misses estimates",
+        "link": "https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html",
+        "source": "CNBC"
+      }
     ]
   },
   "plant": {
@@ -9460,6 +9523,22 @@
         "title": "열과 에너지 (2) 열기관, 내연기관, 팽창하는 기체가 하는 일",
         "link": "https://blog.naver.com/palmarius/222706083121",
         "summary": "이전 포스트를 통해서 화력발전소와 증기 기관차의 작동원리를 정리하였다. (하단 링크) https://blog.naver.com/palmarius/222705637126"
+      }
+    ],
+    "2026-12-17": [
+      {
+        "kind": "새 글",
+        "label": "플랜트공학",
+        "title": "계장 및 전기 심볼 AutoCAD 자료 8종 공유 (DWG, DXF)| 자동제어, 단선결선도, 건축전기설비",
+        "link": "https://blog.naver.com/palmarius/224518582467",
+        "summary": "Instrument and Electrical Symbols AutoCAD files 이번 이 포스팅에서는 실습이나 설계 실무에 사용할 수 있는 계장 및 전기 심볼 CAD 자료를 선별하여 정리하였다."
+      },
+      {
+        "kind": "이어 읽기",
+        "label": "열역학 튜토리얼",
+        "title": "열기관과 내부에너지 (1) 내부 에너지, 현열 에너지, 잠열 에너지",
+        "link": "https://blog.naver.com/palmarius/222706686590",
+        "summary": "어떤 계(system)와 그 계를 둘러싸고 있는 주변 사이에서는 끊임없이 열전달과 일을 통해 에너지를 주고받는다. 아래 그림은 가열하는 냄비에서 끓는 물의 모습이다."
       }
     ]
   },
@@ -11127,6 +11206,14 @@
     "224501737768": [
       "플랜트공학",
       "증기터빈과 랭킨 사이클(Rankine Cycle)"
+    ],
+    "224504608393": [
+      "배관기술",
+      "배관 프로젝트 약어(IFC, ITP, NDE, PWHT, MC)와 공정 순서 | 배관기술"
+    ],
+    "224518582467": [
+      "플랜트공학",
+      "계장 및 전기 심볼 AutoCAD 자료 8종 공유 (DWG, DXF)| 자동제어, 단선결선도, 건축전기설비"
     ]
   },
   "plant_seen": [
@@ -11146,6 +11233,7 @@
     "222657390835",
     "222705637126",
     "222706083121",
+    "222706686590",
     "222769276493",
     "223712962848",
     "223714861180",
@@ -11165,50 +11253,10 @@
     "224501737768",
     "224503333785",
     "224504602476",
-    "224513826379"
+    "224513826379",
+    "224518582467"
   ],
   "blogs": {
-    "2026-12-03": [
-      {
-        "label": "메르의 블로그",
-        "posts": [
-          {
-            "title": "아파트 관리비는 얼마까지 올라갈까? (feat 아파트 이야기 6)",
-            "link": "https://blog.naver.com/ranto28/224501339118",
-            "category": "경제/주식/국제정세/사회"
-          },
-          {
-            "title": "워렌 버핏 선생님의 명복을 빕니다.",
-            "link": "https://blog.naver.com/ranto28/224500740013",
-            "category": "주절주절"
-          },
-          {
-            "title": "앤트로픽 주가가 바닥을 찍고 올라오는 이유는?",
-            "link": "https://blog.naver.com/ranto28/224500694625",
-            "category": "피드메이커4기(경제)"
-          }
-        ],
-        "more": 0,
-        "home": "https://blog.naver.com/ranto28"
-      },
-      {
-        "label": "시장을 보는 눈 (홍춘욱)",
-        "posts": [
-          {
-            "title": "\"메가스피드 내부 문건, 알리바바 자회사 및 중국군의 핵심 거래회사와 130억 달러 규모 엔비디아 칩을 거래한 내역 보여주다” - 로이터 특종(2026.12.2)",
-            "link": "https://blog.naver.com/hong8706/224501088123",
-            "category": "산업/기업분석"
-          },
-          {
-            "title": "\"일본은행의 100조 엔 횡재, 어떻게 활용해야 할까?” - Bloomberg(2026.12.2)",
-            "link": "https://blog.naver.com/hong8706/224500736748",
-            "category": "일본경제/증시"
-          }
-        ],
-        "more": 0,
-        "home": "https://blog.naver.com/hong8706"
-      }
-    ],
     "2026-12-04": [
       {
         "label": "메르의 블로그",
@@ -11568,6 +11616,37 @@
         "more": 0,
         "home": "https://blog.naver.com/ranto28"
       }
+    ],
+    "2026-12-17": [
+      {
+        "label": "메르의 블로그",
+        "posts": [
+          {
+            "title": "한국에 장단기 금리역전이 일어났다. 이유가 뭐고 영향은 어떨까?",
+            "link": "https://blog.naver.com/ranto28/224518970200",
+            "category": "피드메이커4기(경제)"
+          },
+          {
+            "title": "일본이 미국 핵무기 반입을 허용하려는 비밀",
+            "link": "https://blog.naver.com/ranto28/224518402497",
+            "category": "경제/주식/국제정세/사회"
+          }
+        ],
+        "more": 0,
+        "home": "https://blog.naver.com/ranto28"
+      },
+      {
+        "label": "이것 또한 지나가리라",
+        "posts": [
+          {
+            "title": "몇 개의 그래프들 - 외국인 의료관광 결제액, 견조한 약국 매출, 한국 화장품",
+            "link": "https://blog.naver.com/tosoha1/224519127196",
+            "category": "Investment"
+          }
+        ],
+        "more": 0,
+        "home": "https://blog.naver.com/tosoha1"
+      }
     ]
   },
   "blogs_seen": [
@@ -11623,10 +11702,13 @@
     "https://blog.naver.com/ranto28/224515896745",
     "https://blog.naver.com/ranto28/224516417282",
     "https://blog.naver.com/ranto28/224517161047",
+    "https://blog.naver.com/ranto28/224518402497",
+    "https://blog.naver.com/ranto28/224518970200",
     "https://blog.naver.com/tosoha1/224496213240",
     "https://blog.naver.com/tosoha1/224504310783",
     "https://blog.naver.com/tosoha1/224505730160",
     "https://blog.naver.com/tosoha1/224511268341",
-    "https://blog.naver.com/tosoha1/224513704105"
+    "https://blog.naver.com/tosoha1/224513704105",
+    "https://blog.naver.com/tosoha1/224519127196"
   ]
 }
