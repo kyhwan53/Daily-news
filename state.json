@@ -1330,7 +1330,8 @@
     "2026-12-14": [],
     "2026-12-15": [],
     "2026-12-16": [],
-    "2026-12-17": []
+    "2026-12-17": [],
+    "2026-12-18": []
   },
   "articles": {
     "2026-10-11": [
@@ -2805,6 +2806,32 @@
         "link": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/15/epa-shutting-down-web-archive",
         "summary": "Researchers, historians and activists are calling on EPA to reverse its decision to ‘retire’ huge public archive of records The US Environmental Protection Agency (EPA) is planning to shut down a huge public archive of records that chronicl…"
       }
+    ],
+    "2026-12-18": [
+      {
+        "label": "Guardian World",
+        "section": "top",
+        "guid": "https://www.theguardian.com/us-news/2026/dec/17/trump-veto-epstein-files-bills",
+        "title": "US House and Senate override Trump’s veto of Epstein bill to make it law without his approval",
+        "link": "https://www.theguardian.com/us-news/2026/dec/17/trump-veto-epstein-files-bills",
+        "summary": "Trump had vowed to try to repeatedly block Epstein Files Transparency Act II, but there’s no mechanism by which he can do this US politics live – latest updates Donald Trump’s extraordinary last-ditch bid to veto a bill compelling the relea…"
+      },
+      {
+        "label": "BBC Business",
+        "section": "business",
+        "guid": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o#0",
+        "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+        "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+        "summary": "Lutnick said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\""
+      },
+      {
+        "label": "BBC Science & Environment",
+        "section": "environment",
+        "guid": "https://www.bbc.co.uk/news/articles/cmvg269xzpppo#0",
+        "title": "2026 expected to be UK's warmest year on record, Met Office says",
+        "link": "https://www.bbc.co.uk/news/articles/cmvg269xzpppo?at_medium=RSS&at_campaign=rss",
+        "summary": "This year is expected to beat the record average annual temperature for the second year in a row."
+      }
     ]
   },
   "articles_used": [
@@ -2813,6 +2840,7 @@
     "https://www.bbc.co.uk/news/articles/c3dxw10rjn9no#1",
     "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo#0",
     "https://www.bbc.co.uk/news/articles/c50meerl8xp1o#1",
+    "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o#0",
     "https://www.bbc.co.uk/news/articles/c6742m39xgzxo#1",
     "https://www.bbc.co.uk/news/articles/c6808ym10vzgo#0",
     "https://www.bbc.co.uk/news/articles/c6grev7d0qn0o#0",
@@ -2849,6 +2877,7 @@
     "https://www.bbc.co.uk/news/articles/cmp3v6yr055no#3",
     "https://www.bbc.co.uk/news/articles/cmp8ggn9gpjjo#1",
     "https://www.bbc.co.uk/news/articles/cmq8n513x523o#1",
+    "https://www.bbc.co.uk/news/articles/cmvg269xzpppo#0",
     "https://www.bbc.co.uk/news/articles/cmy498kdkx3xo#0",
     "https://www.bbc.co.uk/news/articles/cmzxjvpqrjxro#0",
     "https://www.bbc.co.uk/news/articles/cq1kd1nee80eo#0",
@@ -2969,6 +2998,7 @@
     "https://www.theguardian.com/technology/2026/oct/26/iphone-duo-owners-cracks-apple-first-foldable-handset",
     "https://www.theguardian.com/technology/live/2026/nov/13/microsoft-outage-down-today-live-update-outlook-teams-365-when-fixed-latest-status-cause-news",
     "https://www.theguardian.com/uk-news/2026/dec/05/seized-russia-tanker-oil-spill-threat-uk-coast-dorset",
+    "https://www.theguardian.com/us-news/2026/dec/17/trump-veto-epstein-files-bills",
     "https://www.theguardian.com/us-news/2026/nov/25/trump-new-china-tariffs-europe",
     "https://www.theguardian.com/us-news/2026/oct/23/father-killed-oregon-shooter-speaks-out",
     "https://www.theguardian.com/us-news/live/2026/oct/26/donald-trump-abdul-el-sayed-midterms-michigan-rally-space-latest-us-politics-news-updates",
@@ -3795,14 +3825,6 @@
         "previous": "0.3%"
       },
       {
-        "title": "NHPI m/m",
-        "country": "CAD",
-        "date": "2026-12-17T08:30:00-05:00",
-        "impact": "Low",
-        "forecast": "-0.1%",
-        "previous": "-0.2%"
-      },
-      {
         "title": "RMPI m/m",
         "country": "CAD",
         "date": "2026-12-17T08:30:00-05:00",
@@ -4053,53 +4075,6 @@
     ]
   },
   "reports": {
-    "2026-12-04": [
-      {
-        "label": "밤사이 미국 시장",
-        "slot": "overnight",
-        "summary": [
-          "엔비디아를 비롯한 AI 성장주가 숨 고르기에 들어간 가운데, 방어주(헬스케어·유틸리티)가 지수를 떠받치며 전통 블루칩 다우가 최장 연승을 이어간 하루였습니다.",
-          "세일즈포스의 AI 성장 둔화 경고가 성장주 피로를 자극했습니다."
-        ],
-        "date": "2026-12-03",
-        "guid": "naver:market:38385",
-        "title": "유안타 AI 미국 주식시장 마감 시황 (26.12.03)",
-        "link": "https://stock.naver.com/research/market/38385",
-        "by": "유안타증권"
-      },
-      {
-        "label": "증권사 경제분석",
-        "slot": "",
-        "summary": [
-          "11월 한국 수출은 1,216.4억 달러로 전년동월대비 100.2% 증가, 수입은 730.3억 달러로 42.4% 증가.",
-          "일평균 수출은 전년동월대비 95.9% 증가한 52.9억 달러로 올해 두 번째로 높은 수준 기록.",
-          "20대 품목 중 생활유아용품, 바이오헬스, 자동차 등을 제외한 16개 품목 일평균 수출이 전년동월대비 증가.",
-          "직전 3개월 대비 흐름이 양호한 품목은 2차전지, 반도체, 자동차.",
-          "수출단가는 전년동월대비 95.6% 상승, 수출물량은 2.4% 증가."
-        ],
-        "date": "2026-12-02",
-        "guid": "naver:economy:14089",
-        "title": "11월 한국 수출: 1조 달러 조기달성",
-        "link": "https://stock.naver.com/research/economy/14089",
-        "by": "한화투자증권"
-      },
-      {
-        "label": "증권사 투자전략",
-        "slot": "",
-        "summary": [
-          "AI 투자심리 위축과 추가 긴축 부담, 글로벌 위험자산 동반 약세",
-          "11월 글로벌 증시는 미국 중간선거 이후 AI 데이터센터 규제 우려와 엔비디아 경영 불확실성, 연준의 추가 긴축 경계감이 맞물리며 전반적인 약세.",
-          "미국 증시는 AI 투자 규제 우려로 하락한 가운데, 젠슨 황의 CEO 사임과 대중국 반도체 수출규제 불확실성까지 가세하며 낙폭 확대.",
-          "원자재 시장에서는 국제 유가와 산업 금속 약세가 뚜렷.",
-          "통화 시장에서는 달러화가 연준의 추가 긴축 기대와 안전자산 선호심리 강화에 힘입어 강세 전개."
-        ],
-        "date": "2026-12-03",
-        "guid": "naver:invest:41049",
-        "title": "조정의 끝자락! 젠슨 황, FOMC, 마이크론을 넘어 정상화로... 27년 KOSPI Band 4,300 ~ 7,500p로 하향, 상고하저 유지",
-        "link": "https://stock.naver.com/research/invest/41049",
-        "by": "대신증권"
-      }
-    ],
     "2026-12-05": [
       {
         "label": "밤사이 미국 시장",
@@ -4795,6 +4770,73 @@
         "link": "https://www.bok.or.kr/portal/bbs/P0002353/view.do?nttId=11067824&menuNo=200433",
         "by": ""
       }
+    ],
+    "2026-12-18": [
+      {
+        "key": "nv_us_close",
+        "label": "미국 시황 리포트",
+        "slot": "overnight",
+        "summary": [
+          "이번 주 초 낙폭을 되돌린 기술주 반등이 AI 우려를 잠재우며 나스닥을 +1.48% 끌어올렸지만, 매파적 연준 전망에 달러인덱스가 2년래 최고로 치솟아 원/달러가 1,355원까지 밀린 하루였습니다.",
+          "위험선호가 돌아온 와중에도 달러 강세가 안전자산(금 -1.58%)을 눌렀습니다."
+        ],
+        "date": "2026-12-17",
+        "guid": "naver:market:38546",
+        "title": "유안타 AI 미국 주식시장 마감 시황 (26.12.17)",
+        "link": "https://stock.naver.com/research/market/38546",
+        "by": "유안타증권"
+      },
+      {
+        "key": "nv_economy",
+        "label": "증권사 경제분석",
+        "slot": "",
+        "summary": [
+          "12월 들어 달러화 강세 폭이 확대되고 있다.",
+          "첫째, 금리 정책 차별화 확대다.",
+          "둘째, 신용 리스크 확대에 따른 안전자산 선호 심리 강화다.",
+          "셋째, 경기 둔화 리스크다.",
+          "밖에도 달러-엔 환율이 162엔을 상회하고 있음에도 일본 정부의 외환시장 개입이 나타나지 않고 있는 점과 11월 중국 경제지표가 또다시 시장 기대치를 하회하면서 중국 경기에 대한 우려가 증폭된 …"
+        ],
+        "date": "2026-12-17",
+        "guid": "naver:economy:14147",
+        "title": "점점 더 강해지는 달러, 원인은?",
+        "link": "https://stock.naver.com/research/economy/14147",
+        "by": "iM증권"
+      },
+      {
+        "key": "nv_invest",
+        "label": "증권사 투자전략",
+        "slot": "",
+        "summary": [
+          "\" 금주 오라클과 마이크론의 실적 발표가 예정.",
+          "\" 오라클의 12M Fwd PER은 주요 고객사인 오픈AI의 성장 둔화와 자금 조달 경색으로 11배 수준까지 하락.",
+          "\" 실적보다 주목할 지표는 토큰 지출 인덱스 추이.",
+          "\" 다만 12월 들어 토큰 지출 인덱스는 0.89달러로 11월 말 저점 대비 52% 반등.",
+          "\" 하드웨어 진보와 추론 효율 개선으로 토큰 가격은 구조적으로 하락할 수밖에 없는 만큼, 이번 반등을 추세 전환으로 해석하기에는 한계가 있음."
+        ],
+        "date": "2026-12-15",
+        "guid": "naver:invest:41157",
+        "title": "글로벌 테크 - 토큰 지출 인덱스 반등",
+        "link": "https://stock.naver.com/research/invest/41157",
+        "by": "유진투자증권"
+      },
+      {
+        "key": "bok_issue",
+        "label": "한국은행 이슈노트",
+        "slot": "",
+        "summary": [
+          "기후변화로 폭염이 잦아지면서 근로자의 고용·소득에 미치는 영향에 대한 우려가 커지고 있다.",
+          "그동안 폭염 대응은 건 강·안전에 중점을 두어 왔으나, 일당에 의존하는 임시일용직은 작업시간이 단축·중단되면 소득까지 줄어들어 고용형태 에 따라 피해가 다를 수 있다.",
+          "분석 결과, 폭염에 따른 소득 감소는 임시일용직에 집중되었다.",
+          "지역별 고용지표로 살펴본 결과, 이와 같은 폭염은 실제로 고용을 둔화시키는 것으로 나타났다.",
+          "폭염이 잦아질수록 이러한 영향은 확대될 수 있다."
+        ],
+        "date": "2026-12-17",
+        "guid": "https://www.bok.or.kr/portal/bbs/P0002353/view.do?nttId=11067905&menuNo=200433",
+        "title": "[제2026-38호] 폭염의 비용을 누가 치르는가: 고용형태별 노동시장 영향 분석",
+        "link": "https://www.bok.or.kr/portal/bbs/P0002353/view.do?nttId=11067905&menuNo=200433",
+        "by": ""
+      }
     ]
   },
   "reports_used": [
@@ -4813,6 +4855,7 @@
     "https://www.bok.or.kr/portal/bbs/P0002353/view.do?nttId=11067666&menuNo=200433",
     "https://www.bok.or.kr/portal/bbs/P0002353/view.do?nttId=11067824&menuNo=200433",
     "https://www.bok.or.kr/portal/bbs/P0002353/view.do?nttId=11067826&menuNo=200433",
+    "https://www.bok.or.kr/portal/bbs/P0002353/view.do?nttId=11067905&menuNo=200433",
     "naver:economy:13935",
     "naver:economy:13939",
     "naver:economy:13941",
@@ -4867,6 +4910,7 @@
     "naver:economy:14134",
     "naver:economy:14135",
     "naver:economy:14145",
+    "naver:economy:14147",
     "naver:invest:40559",
     "naver:invest:40569",
     "naver:invest:40571",
@@ -4920,6 +4964,7 @@
     "naver:invest:41128",
     "naver:invest:41147",
     "naver:invest:41148",
+    "naver:invest:41157",
     "naver:invest:41158",
     "naver:market:38041",
     "naver:market:38056",
@@ -4961,10 +5006,10 @@
     "naver:market:38488",
     "naver:market:38505",
     "naver:market:38519",
-    "naver:market:38533"
+    "naver:market:38533",
+    "naver:market:38546"
   ],
   "sent": [
-    "2026-12-04",
     "2026-12-05",
     "2026-12-06",
     "2026-12-07",
@@ -4977,33 +5022,10 @@
     "2026-12-14",
     "2026-12-15",
     "2026-12-16",
-    "2026-12-17"
+    "2026-12-17",
+    "2026-12-18"
   ],
   "markets_history": {
-    "2026-11-27": {
-      "KOSPI": "4,711.21",
-      "KOSDAQ": "655.71",
-      "KR 3Y": "3.63%",
-      "US 2Y": "4.61%",
-      "US 10Y": "4.85%",
-      "US 30Y": "5.24%",
-      "10Y-2Y spread": "+24bp",
-      "USD/KRW": "1,344.7",
-      "USD/JPY": "159.26",
-      "USD/EUR": "0.9112",
-      "S&P 500": "7,182.78",
-      "나스닥": "23,585.80",
-      "다우": "50,182.95",
-      "유로스톡스 50": "6,014.74",
-      "니케이 225": "57,499.16",
-      "상해종합": "3,476.88",
-      "항셍": "22,226.88",
-      "WTI": "$84.91",
-      "브렌트유": "$96.53",
-      "금": "$3,566.20",
-      "구리 (경기 선행)": "$5.3480",
-      "VIX (공포 지수)": "26.80"
-    },
     "2026-11-28": {
       "KOSPI": "4,915.68",
       "KOSDAQ": "708.99",
@@ -5471,6 +5493,27 @@
       "금": "$3,675.00",
       "구리 (경기 선행)": "$5.3380",
       "VIX (공포 지수)": "23.51"
+    },
+    "2026-12-18": {
+      "KOSPI": "5,153.66",
+      "KOSDAQ": "743.46",
+      "KR 3Y": "3.50%",
+      "US 2Y": "4.82%",
+      "US 10Y": "5.00%",
+      "US 30Y": "5.38%",
+      "10Y-2Y spread": "+18bp",
+      "USD/KRW": "1,344.6",
+      "USD/JPY": "161.19",
+      "USD/EUR": "0.9336",
+      "S&P 500": "7,196.83",
+      "나스닥": "24,420.18",
+      "다우": "48,974.59",
+      "유로스톡스 50": "6,051.28",
+      "니케이 225": "59,765.96",
+      "상해종합": "3,616.04",
+      "항셍": "21,872.67",
+      "브렌트유": "$89.35",
+      "VIX (공포 지수)": "20.31"
     }
   },
   "estate": {
@@ -6582,89 +6625,239 @@
           ]
         }
       ]
+    },
+    "2026-12-18": {
+      "ydp": [
+        {
+          "title": "대신자산신탁, 문래두산아파트 재건축 협약…627가구 조성",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE00U1YxU1JuSjVWMGNSQ0s1T080SmhVRUJvTVFpRXR6SG5FcUlwdUczazJ6YWs1WTNfeFpjbi14eTBORUxjZjdOQ1dHNndjTHFXSjBwcTFDMWU5ZFNzOE9BeXhRVk02OG5qRG5Cbk5MV2VGMm04cU5kedIBeEFVX3lxTE00U1YxU1JuSjVWMGNSQ0s1T080SmhVRUJvTVFpRXR6SG5FcUlwdUczazJ6YWs1WTNfeFpjbi14eTBORUxjZjdOQ1dHNndjTHFXSjBwcTFDMWU5ZFNzOE9BeXhRVk02OG5qRG5Cbk5MV2VGMm04cU5keQ?oc=5",
+          "outlet": "뉴시스",
+          "outlets": 5,
+          "date": "12/14",
+          "others": [
+            "Dosya Haber",
+            "디지털데일리",
+            "파이낸셜포스트",
+            "한국주택경제신문"
+          ]
+        },
+        {
+          "title": "[단독] \"내 건물 아니야\" 발뺌하던 영등포 성매매건물주들…칼 빼든 경찰 '106명 입건·205억 몰수'",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVHVuRjNkczdHbWZHUkVyYnZWWFh4NlRLdUxZSXR0YmVpV3FfWWtGaVY1VkRXQS1vSlpSTzBOQzJEQTFIVEUtU1F0bGV0WHNiZ0tXTG1pQ25nVjVET2cyQUp3YUd0dGRsd3RGWVctZUFXTFN4NFhXeVFnbVp6SHNTa2RQTnctd0k?oc=5",
+          "outlet": "JTBC",
+          "outlets": 1,
+          "date": "12/17",
+          "others": []
+        },
+        {
+          "title": "양평 제14 재개발조합 교통영향평가·경관·공원설계·좋은빛위원회심의 용역 선정",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9abFBsZE4waENpMHVDcmhfUTFLUnJfZTNSX3ZqNldGSGF6Rm82WWJkUXRJNDFTLV8wMW8wbV83N1ZrQTMzeTQ1T1ctWEtJREdRMHFZM3NYUkV0TjR5cjVONjdDYXpxa3NOTmVUUEZaWjJpQzg?oc=5",
+          "outlet": "하우징헤럴드",
+          "outlets": 1,
+          "date": "12/17",
+          "others": []
+        },
+        {
+          "title": "영등포 당산에 국내 첫 양육친화형 주거 공간 380가구 공급",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUlpUbmVleUlhcGx6elh0WWlqWmFXSkVrbkdiMnU5UXRuT3NGenJzbVpzT0xHY0drdUJFREdudVpBZmkzZ25UMHFUZ1VPcXBkd0lYc3ZiM1o3M3hxUHByclEwdl94V2g0Q3k1M2VjdTdZWDZlUVZ3WkQ2UWFfWmlKMA?oc=5",
+          "outlet": "이데일리",
+          "outlets": 2,
+          "date": "12/11",
+          "others": [
+            "아유경제"
+          ]
+        },
+        {
+          "title": "서울시, 1호 양육친화주택 '당산 아이사랑홈' 조성…380가구 규모",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1OeHh4b3ZWdUdqTzBBYXNDcVFkamR2dGZHeGF3cnBSSzdCSnhjeEt3Z2o4RngwWjZKTWFqSzY5RlBDRmRabVhkT0E4SHNUNXpNWWFNejlwR1NhR0U?oc=5",
+          "outlet": "뉴스1",
+          "outlets": 2,
+          "date": "12/11",
+          "others": [
+            "데일리하우징"
+          ]
+        },
+        {
+          "title": "이 대통령, 영등포 쪽방촌 방문 공공주택 정비사업 속도 당부",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1tSTNZN0ExR3BMaHRTa0Mwd1JkQlF5UUFPYktxS2x2Sjk0OHY4QnNsZVdnQ0gzeXBMNVBKbEZnMF8zdmd4d0o2amgtdlZvX0FvTF9HbXdQSVg2RmhaWks1Q3RFSllqa0lKemc?oc=5",
+          "outlet": "영등포투데이",
+          "outlets": 1,
+          "date": "12/16",
+          "others": []
+        }
+      ],
+      "areas": [
+        {
+          "title": "송파·강동 아파트 급매 속출…동탄 호가는 26억원 유지",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE81ODBGcE41VEF0OHJvUUl2cTBrZm9IcE1MOEM0Z3ZuLXJ1c2QtY19OR01XZDgtR3dmTmQ5TW9OYVNYdzFOYXk4c01QVQ?oc=5",
+          "outlet": "재경일보",
+          "outlets": 2,
+          "date": "12/17",
+          "others": [
+            "스페셜타임스"
+          ]
+        },
+        {
+          "title": "송파 아파트값 3주째 하락…동탄은 상승세 이어가",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1fSUt5SlVHcktMd2hfY21pQmtTOHhMcm1MZmNIWGVIUGt6cmFUbV84UERhU1JmbXFUbHRDUHBPR1hHVUZ3TkxreGpZVQ?oc=5",
+          "outlet": "재경일보",
+          "outlets": 1,
+          "date": "12/17",
+          "others": []
+        },
+        {
+          "title": "강남발 집값 하락, 서울 외곽·경기남부로…과천·분당·동탄도 주춤",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBNZUVWWG9Bd0FUNEV2RXFFRndteFNuN3BVR3JVMUhaenkyNmhuYXBhZkY5QnRrelhNYkdQQ3pTMGhjM3RvZkk5X3B0RWJtV3p3cEVPc2lxSdIBU0FVX3lxTFBwTDZ0anY1QlJpWkYtSG0tSXA5UGZ2WGZqQ3dzZW5ac25CSy1rTDIxZXZLMll1d0JERkFSLWF3dVdQXzdNbWRPUHJQOWpOX1V2d3pr?oc=5",
+          "outlet": "KPI뉴스",
+          "outlets": 1,
+          "date": "12/17",
+          "others": []
+        },
+        {
+          "title": "\"월세 끊기면 생계는\"…재개발 무산 사당21구역 가보니[르포]",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9rOFUtNk1vUHpENHlZeTV3Q1JLcXNtTkVoUmFNLVQ0aTBxekVQb2lVeXFQWWh4ZTN5cElpLWxadkhDVXNYMFk5eTg1RS1oYlZGX01aVnJqQnlhQUdlN05BS9IBeEFVX3lxTE9EazZlQUFRTE5EdXp6T2ptOTdaWHVPRGxFZ0pmWWRoNVVRYTM4LUFxR2FDQnEtQnZmZFUycWJXTDRnTmIwTk5JRnF0VnBzbXZ5U0lTOHlDNi1VNUhPY3FwRzJUeG9CdEtfdGhrdEdvX3VISmpLN1ptVA?oc=5",
+          "outlet": "뉴시스",
+          "outlets": 1,
+          "date": "12/16",
+          "others": []
+        }
+      ],
+      "metro": [
+        {
+          "title": "청담동 아파트서 배달기사 분신 시도…노조 \"'천룡인 아파트' 차별이 사태 초래\"(종합)",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBycG9nMGZWQzhnNkFQLUthRmhRMWZZM3VRY0d1VHk2Y3NkTEgxR2p4M0lxMUd4VGFDcTJOQXMzajdIY2pzQkVjdldqT3hlVXl4dnBQUi1iSzUtUDgtcTVxedIBeEFVX3lxTE82Nkktb2JKQ1BGdWVadEd2Um5VNHkxcUxvMVhpeEx2bWdFQ29jcHVlUExOZHR0Z1k5WnRNRi1mMk94ejJoU1dqOTdXMUhEZnRyb1c3WEtVZ25GMjJnUU5WNWEybWU4Znl3ZWtCTkZ4Zkcyc1RQUlNjMw?oc=5",
+          "outlet": "뉴시스",
+          "outlets": 11,
+          "date": "12/15",
+          "others": [
+            "강원도민일보",
+            "뉴스1",
+            "데일리안",
+            "매일신문"
+          ]
+        },
+        {
+          "title": "서울 아파트 토지거래허가 신청 최저…가격은 강남↓·강북↑",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE10b2hqVlBBeDdHa1ItQmNQRC1QOWY4ZGZFNy1wU1RTZDlSSjR6c2l0YUFWdFhDSTlRUGJGcWFOcnVwNlgtYlM1eUE3NmozbEpROUVuck93?oc=5",
+          "outlet": "중앙일보",
+          "outlets": 8,
+          "date": "12/15",
+          "others": [
+            "Queen 이코노미퀸",
+            "대한경제",
+            "서울아파트신문",
+            "재경일보"
+          ]
+        },
+        {
+          "title": "“이런 날이 오네요”…경기 아파트값 상승률, 서울의 3배",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB3bGpqb0pRdGlQbG9nbkJ4em10VURlX1BQMDUzaVdnVGFhdTlnOUZZRWo5aElaa3FMdEFHa0pYdWprMkFaazFXRUtLeEdMdXFjT2JlRDFDLWU?oc=5",
+          "outlet": "매일경제",
+          "outlets": 7,
+          "date": "12/16",
+          "others": [
+            "Queen 이코노미퀸",
+            "뉴스1",
+            "연합뉴스",
+            "이투데이"
+          ]
+        },
+        {
+          "title": "“2년전 9억이던 전세, 이젠 16억”…서울 전셋집 구하기 더 어려워졌다",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5LTjVIeWo4bWZKczR0LTRSUUxHTEl3QXY4X3E0bDRJWU1YdVA2OUJQVExxMmhfSHd1YVowenUwUGdzaUFPR1oyd0RkZ1ZxY1BCcm5OVFVFWFlxejZDWnJBdDdSckhRdnV0ZjFGY0pONDUzQQ?oc=5",
+          "outlet": "매일경제",
+          "outlets": 5,
+          "date": "12/16",
+          "others": [
+            "내외뉴스통신",
+            "뉴스1",
+            "뉴시스",
+            "충청메트로"
+          ]
+        },
+        {
+          "title": "서울 아파트값 0.1% ↓…3주 연속 내림세, 하락폭도 커져",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5oREZET3J3ZjVBdnU5RHItUEFfQ0RvUGhTQnpuSGJETVhtYWNrcjZFdGdXcDJCeENxQnhnQjVlMjdQT0FVQVI1czJWY3l4ekZqTklPUm4zdU4yVjZCOHFR0gFfQVVfeXFMTmhERkRPcndmNUF2dTlEci1QQV9DRG9QaFNCem5IYkRNWG1hY2tyNkV0Z1dwMkJ4Q3FCeGdCNWUyN1BPQVVBUjVzMlZjeXh6RmpOSU9SbjN1TjJWNkI4cVE?oc=5",
+          "outlet": "경향신문",
+          "outlets": 4,
+          "date": "12/17",
+          "others": [
+            "YTN",
+            "데일리한국",
+            "비즈트리뷴"
+          ]
+        }
+      ],
+      "invest": [
+        {
+          "title": "“금리 내릴 줄 알았습니다”…변동금리의 배신, 주담대 이자 어느새 6.6%",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1pTVhvdDV3d0hrMkI4ZFQ0QUpaWkZ2dl9QMWg5N2d1TlExN1J1MVdnemJUTnhEU1lucEZ6QzZSZEVoLUZjeEZ4VEd3ekVvS2l6bVp3TA?oc=5",
+          "outlet": "매일경제",
+          "outlets": 48,
+          "date": "12/15",
+          "others": [
+            "Chosunbiz",
+            "ER 이코노믹리뷰",
+            "FETV",
+            "MTN 머니투데이방송"
+          ]
+        },
+        {
+          "title": "[분양캘린더] 12월 셋째 주 1821가구 청약…92% 수도권 집중",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA5YjVGb0VUYjBZbFJzUkRqRjJQWEJzQ0swZzlkTjN2elI2RUpxTzBsT3RDRU5UV1Z3RzZUS2o4ZUZ1M1E0bnR0WVhYNDh1VmR3d2dhQVRGcUtKZjg?oc=5",
+          "outlet": "뉴스1",
+          "outlets": 17,
+          "date": "12/11",
+          "others": [
+            "Chosunbiz",
+            "Investing.com 한국어",
+            "뉴시스",
+            "딜사이트"
+          ]
+        },
+        {
+          "title": "\"토허구역 확대해도 올해 강남 빼고 다 올라\"…재지정 유력 검토",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5FdXpweGx3WTVMaHdsSEIxajF2a3lWVTFMV3c2VEw2ck9TMzdLc0dMb3VkVjBVbFRzaENwZUQwdjRaMVRjZGFzRzU5b0tkWGxGc05tWjZJWkFrajTSAWBBVV95cUxNamhMZGdad2JZNXNWZExmQThiVmgwVFlUMVlpLWtRRzRFUGN1UkpuZ0NlQnpEYjBxcXB1cGpLeS1HVjFId09pU3JYT1duUWRsaGx6cE9MVGJoWE1CSmV0dUU?oc=5",
+          "outlet": "연합뉴스",
+          "outlets": 18,
+          "date": "12/13",
+          "others": [
+            "경기신문",
+            "경기일보",
+            "글로벌경제신문",
+            "내외뉴스통신"
+          ]
+        },
+        {
+          "title": "'고위험 대출' 잡는다…높아지는 주담대 문턱",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TTFg0Si1aOGJjZVhxeWRYT1lFWEo4OFRkOWFaNFZKMEplaV9TLVl3SURPV2M3czNBcjJ5U0toV0xENDAxRXJ5N1hrbGxTLWl0Vlh3VEJzMG5WSmPSAWBBVV95cUxNbTJRMlZZWHZOU1JvbXI2RldFXzlGSG9nUUxxNHFITDM0cDV1RGc5Rjl4MEpOWjJNU2pQS0p3ZlhVNW1Jc2NBdjI2Rnh3aVM0Z0t5YkRFTHJuWTk2X1NtN1Y?oc=5",
+          "outlet": "연합뉴스",
+          "outlets": 15,
+          "date": "12/13",
+          "others": [
+            "AMEET MEDIA",
+            "thedailyeconomy.kr",
+            "뉴스로드",
+            "뉴스핌"
+          ]
+        },
+        {
+          "title": "‘닥공’ 외쳐도…부동산 공급 법안 3건 중 2건 발 묶여",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1aLTE3MTVSWEQ4d0d2OFVNZFJoZ05NVkdLdTBna3hMRlFzNFVGQ080ajZvUVppTWZxUkdGN1ZNTmFndVp4ekNnNThiOHdMV21WRDBwbkp3?oc=5",
+          "outlet": "매일경제",
+          "outlets": 11,
+          "date": "12/16",
+          "others": [
+            "KB Think",
+            "글로벌이코노믹",
+            "뉴스핌",
+            "뉴시스"
+          ]
+        }
+      ]
     }
   },
   "estate_seen": [
-    [
-      "2026-12-04",
-      "서울시 영등포구, 2030년까지 공원 100개 조성‧재정비…`모두의 공원 100` 사업 추진"
-    ],
-    [
-      "2026-12-04",
-      "\"서울 집값이 내릴까요\"…관악·영등포·양천 정비사업 주목해야"
-    ],
-    [
-      "2026-12-04",
-      "동작구 대림삼거리역 역세권, 2종 7층에서 준주거 종상향…481세대 재개발 정비구역 지정"
-    ],
-    [
-      "2026-12-04",
-      "\"내년 보유세가 더 문제\"..마포·성동·영등포도 종부세 폭탄"
-    ],
-    [
-      "2026-12-04",
-      "용적률 400% 꽉 채웠다…영등포 준공업지 재건축 속도전"
-    ],
-    [
-      "2026-12-04",
-      "[11.30] 개포 디에이치아너힐즈 전용 23평 전세 16억원…영등포 · 성북서도 최고가 전세 속출"
-    ],
-    [
-      "2026-12-04",
-      "‘동탄역 헤리움 센트럴’ 준공 후 잔여 세대 공급, 청약통장 없이 계약하고 즉시 입주"
-    ],
-    [
-      "2026-12-04",
-      "[그래픽] 수도권 아파트값 평균 9억 첫 돌파…동탄 4.32% 올라 상승률 1위"
-    ],
-    [
-      "2026-12-04",
-      "사당21구역 신통기획 좌초…전체 가구 61% 차지한 소규모 지분에 발목"
-    ],
-    [
-      "2026-12-04",
-      "“10년 기다렸는데 마지막 기회도 몰랐다”…동탄 중흥S클래스 분양전환 갈등"
-    ],
-    [
-      "2026-12-04",
-      "서울 아파트값, 95주만에 꺾였다"
-    ],
-    [
-      "2026-12-04",
-      "허위 계약으로 시세 조작?…국토부, 미등기 아파트 전수조사"
-    ],
-    [
-      "2026-12-04",
-      "전셋값 2년 새 8500만원↑…서울 아파트 전세 10건 중 3건 갱신청구권"
-    ],
-    [
-      "2026-12-04",
-      "부동산원 주간 통계 수술대 오르나…“주기 조정·폐지 등 따져봐야”"
-    ],
-    [
-      "2026-12-04",
-      "주요 아파트 50곳 집값 3년 10개월 만에 최대 하락…거래 53%↓"
-    ],
-    [
-      "2026-12-04",
-      "실거주 1주택 종부세 공제 14억…가상자산 과세 2029년으로"
-    ],
-    [
-      "2026-12-04",
-      "오세훈 “李대통령. 전월세 대책 없어…서민 고통 상당할 것”"
-    ],
-    [
-      "2026-12-04",
-      "3기 신도시 분양 성적 극과 극…철도교통망에 희비 갈려"
-    ],
-    [
-      "2026-12-04",
-      "주담대 금리 고공행진"
-    ],
-    [
-      "2026-12-04",
-      "\"대출 규제, 중저가 주택으로 수요 쏠리게 하는 부작용\""
-    ],
     [
       "2026-12-11",
       "쪽방촌, 용적률 800% 고밀개발…영등포 등 4400가구 공급"
@@ -6744,105 +6937,185 @@
     [
       "2026-12-11",
       "서초 '디에이치 반포124' 5007가구…분상제 청약 경쟁률에 촉각"
+    ],
+    [
+      "2026-12-18",
+      "대신자산신탁, 문래두산아파트 재건축 협약…627가구 조성"
+    ],
+    [
+      "2026-12-18",
+      "[단독] \"내 건물 아니야\" 발뺌하던 영등포 성매매건물주들…칼 빼든 경찰 '106명 입건·205억 몰수'"
+    ],
+    [
+      "2026-12-18",
+      "양평 제14 재개발조합 교통영향평가·경관·공원설계·좋은빛위원회심의 용역 선정"
+    ],
+    [
+      "2026-12-18",
+      "영등포 당산에 국내 첫 양육친화형 주거 공간 380가구 공급"
+    ],
+    [
+      "2026-12-18",
+      "서울시, 1호 양육친화주택 '당산 아이사랑홈' 조성…380가구 규모"
+    ],
+    [
+      "2026-12-18",
+      "이 대통령, 영등포 쪽방촌 방문 공공주택 정비사업 속도 당부"
+    ],
+    [
+      "2026-12-18",
+      "송파·강동 아파트 급매 속출…동탄 호가는 26억원 유지"
+    ],
+    [
+      "2026-12-18",
+      "송파 아파트값 3주째 하락…동탄은 상승세 이어가"
+    ],
+    [
+      "2026-12-18",
+      "강남발 집값 하락, 서울 외곽·경기남부로…과천·분당·동탄도 주춤"
+    ],
+    [
+      "2026-12-18",
+      "\"월세 끊기면 생계는\"…재개발 무산 사당21구역 가보니[르포]"
+    ],
+    [
+      "2026-12-18",
+      "청담동 아파트서 배달기사 분신 시도…노조 \"'천룡인 아파트' 차별이 사태 초래\"(종합)"
+    ],
+    [
+      "2026-12-18",
+      "서울 아파트 토지거래허가 신청 최저…가격은 강남↓·강북↑"
+    ],
+    [
+      "2026-12-18",
+      "“이런 날이 오네요”…경기 아파트값 상승률, 서울의 3배"
+    ],
+    [
+      "2026-12-18",
+      "“2년전 9억이던 전세, 이젠 16억”…서울 전셋집 구하기 더 어려워졌다"
+    ],
+    [
+      "2026-12-18",
+      "서울 아파트값 0.1% ↓…3주 연속 내림세, 하락폭도 커져"
+    ],
+    [
+      "2026-12-18",
+      "“금리 내릴 줄 알았습니다”…변동금리의 배신, 주담대 이자 어느새 6.6%"
+    ],
+    [
+      "2026-12-18",
+      "[분양캘린더] 12월 셋째 주 1821가구 청약…92% 수도권 집중"
+    ],
+    [
+      "2026-12-18",
+      "\"토허구역 확대해도 올해 강남 빼고 다 올라\"…재지정 유력 검토"
+    ],
+    [
+      "2026-12-18",
+      "'고위험 대출' 잡는다…높아지는 주담대 문턱"
+    ],
+    [
+      "2026-12-18",
+      "‘닥공’ 외쳐도…부동산 공급 법안 3건 중 2건 발 묶여"
     ]
   ],
   "estate_deals": {
-    "2026-12-11": {
+    "2026-12-18": {
       "areas": [
         {
           "label": "영등포역 일대",
-          "total": 161,
+          "total": 173,
           "new": [
             {
               "code": "11560",
-              "apt": "양평한신",
-              "dong": "양평동5가",
-              "area": 84.9,
-              "floor": "20",
-              "price": 159000,
-              "date": "2026-12-09",
+              "apt": "한강아파트",
+              "dong": "당산동4가",
+              "area": 85.0,
+              "floor": "9",
+              "price": 130000,
+              "date": "2026-12-12",
               "cancel": false,
-              "id": "11560|양평한신|84.9|20|2026-12-09|159000"
+              "id": "11560|한강아파트|85.0|9|2026-12-12|130000"
             },
             {
               "code": "11560",
-              "apt": "문래모아미래도",
-              "dong": "문래동5가",
-              "area": 84.8,
-              "floor": "4",
-              "price": 149000,
-              "date": "2026-12-08",
-              "cancel": false,
-              "id": "11560|문래모아미래도|84.8|4|2026-12-08|149000"
-            },
-            {
-              "code": "11560",
-              "apt": "영등포아트자이",
-              "dong": "도림동",
-              "area": 84.7,
-              "floor": "3",
-              "price": 147000,
-              "date": "2026-12-08",
-              "cancel": false,
-              "id": "11560|영등포아트자이|84.7|3|2026-12-08|147000"
-            },
-            {
-              "code": "11560",
-              "apt": "경남아너스빌",
-              "dong": "영등포동7가",
-              "area": 84.9,
-              "floor": "10",
-              "price": 145000,
-              "date": "2026-12-04",
-              "cancel": false,
-              "id": "11560|경남아너스빌|84.9|10|2026-12-04|145000"
-            },
-            {
-              "code": "11560",
-              "apt": "신기목련아파트",
-              "dong": "신길동",
-              "area": 59.4,
-              "floor": "2",
-              "price": 68000,
-              "date": "2026-12-04",
-              "cancel": false,
-              "id": "11560|신기목련아파트|59.4|2|2026-12-04|68000"
-            },
-            {
-              "code": "11560",
-              "apt": "성재아이캐슬",
-              "dong": "당산동",
-              "area": 84.3,
-              "floor": "2",
-              "price": 70000,
-              "date": "2026-12-03",
-              "cancel": false,
-              "id": "11560|성재아이캐슬|84.3|2|2026-12-03|70000"
-            },
-            {
-              "code": "11560",
-              "apt": "양평현대6차",
+              "apt": "현대3차",
               "dong": "양평동3가",
-              "area": 60.0,
-              "floor": "10",
-              "price": 142000,
-              "date": "2026-12-02",
+              "area": 71.5,
+              "floor": "5",
+              "price": 100000,
+              "date": "2026-12-12",
               "cancel": false,
-              "id": "11560|양평현대6차|60.0|10|2026-12-02|142000"
+              "id": "11560|현대3차|71.5|5|2026-12-12|100000"
             },
             {
               "code": "11560",
-              "apt": "삼환",
-              "dong": "양평동1가",
-              "area": 84.7,
-              "floor": "10",
-              "price": 90000,
-              "date": "2026-12-02",
+              "apt": "거성파스텔",
+              "dong": "양평동3가",
+              "area": 85.0,
+              "floor": "16",
+              "price": 154000,
+              "date": "2026-12-08",
               "cancel": false,
-              "id": "11560|삼환|84.7|10|2026-12-02|90000"
+              "id": "11560|거성파스텔|85.0|16|2026-12-08|154000"
+            },
+            {
+              "code": "11560",
+              "apt": "우성3",
+              "dong": "신길동",
+              "area": 64.4,
+              "floor": "6",
+              "price": 129000,
+              "date": "2026-12-07",
+              "cancel": false,
+              "id": "11560|우성3|64.4|6|2026-12-07|129000"
+            },
+            {
+              "code": "11560",
+              "apt": "힐스테이트클래시안",
+              "dong": "신길동",
+              "area": 59.9,
+              "floor": "7",
+              "price": 170000,
+              "date": "2026-12-04",
+              "cancel": false,
+              "id": "11560|힐스테이트클래시안|59.9|7|2026-12-04|170000"
+            },
+            {
+              "code": "11560",
+              "apt": "계명",
+              "dong": "당산동",
+              "area": 59.3,
+              "floor": "5",
+              "price": 52500,
+              "date": "2026-12-04",
+              "cancel": false,
+              "id": "11560|계명|59.3|5|2026-12-04|52500"
+            },
+            {
+              "code": "11560",
+              "apt": "한강아파트",
+              "dong": "당산동4가",
+              "area": 59.4,
+              "floor": "6",
+              "price": 136000,
+              "date": "2026-12-01",
+              "cancel": false,
+              "id": "11560|한강아파트|59.4|6|2026-12-01|136000"
+            },
+            {
+              "code": "11560",
+              "apt": "문래공원한신",
+              "dong": "문래동3가",
+              "area": 79.5,
+              "floor": "5",
+              "price": 160000,
+              "date": "2026-11-27",
+              "cancel": false,
+              "id": "11560|문래공원한신|79.5|5|2026-11-27|160000"
             }
           ],
-          "n_new": 22,
+          "n_new": 13,
           "first": false,
           "watch": [
             {
@@ -7016,7 +7289,7 @@
             },
             {
               "ym": "2026-09",
-              "v": 163251,
+              "v": 168000,
               "n": 65
             },
             {
@@ -7026,51 +7299,51 @@
             },
             {
               "ym": "2026-11",
-              "v": 160290,
-              "n": 65
+              "v": 160212,
+              "n": 70
             }
           ],
           "empty": false
         },
         {
           "label": "사당·이수역",
-          "total": 52,
+          "total": 54,
           "new": [
             {
               "code": "11590",
-              "apt": "이수푸르지오더프레티움",
-              "dong": "사당동",
-              "area": 85.0,
-              "floor": "9",
-              "price": 226000,
-              "date": "2026-12-01",
-              "cancel": false,
-              "id": "11590|이수푸르지오더프레티움|85.0|9|2026-12-01|226000"
-            },
-            {
-              "code": "11590",
-              "apt": "사당우성2",
+              "apt": "삼성",
               "dong": "사당동",
               "area": 59.9,
-              "floor": "15",
-              "price": 168000,
-              "date": "2026-11-27",
+              "floor": "6",
+              "price": 109000,
+              "date": "2026-12-12",
               "cancel": false,
-              "id": "11590|사당우성2|59.9|15|2026-11-27|168000"
+              "id": "11590|삼성|59.9|6|2026-12-12|109000"
             },
             {
               "code": "11590",
-              "apt": "사당롯데캐슬골든포레",
+              "apt": "대성유니드",
+              "dong": "사당동",
+              "area": 84.9,
+              "floor": "3",
+              "price": 146000,
+              "date": "2026-11-27",
+              "cancel": false,
+              "id": "11590|대성유니드|84.9|3|2026-11-27|146000"
+            },
+            {
+              "code": "11590",
+              "apt": "남해오네뜨",
               "dong": "사당동",
               "area": 85.0,
               "floor": "13",
-              "price": 172000,
-              "date": "2026-11-20",
+              "price": 117000,
+              "date": "2026-11-14",
               "cancel": false,
-              "id": "11590|사당롯데캐슬골든포레|85.0|13|2026-11-20|172000"
+              "id": "11590|남해오네뜨|85.0|13|2026-11-14|117000"
             }
           ],
-          "n_new": 5,
+          "n_new": 3,
           "first": false,
           "watch": [
             {
@@ -7208,56 +7481,56 @@
             },
             {
               "ym": "2026-10",
-              "v": 164047,
-              "n": 33
+              "v": 162984,
+              "n": 32
             },
             {
               "ym": "2026-11",
-              "v": 205119,
-              "n": 18
+              "v": 192355,
+              "n": 20
             }
           ],
           "empty": false
         },
         {
           "label": "동탄2신도시",
-          "total": 531,
+          "total": 571,
           "new": [
             {
               "code": "41597",
-              "apt": "금호어울림레이크",
-              "dong": "장지동",
-              "area": 59.9,
-              "floor": "12",
-              "price": 91000,
-              "date": "2026-12-08",
+              "apt": "동탄역시범예미지아파트",
+              "dong": "청계동",
+              "area": 84.8,
+              "floor": "3",
+              "price": 135800,
+              "date": "2026-12-16",
               "cancel": false,
-              "id": "41597|금호어울림레이크|59.9|12|2026-12-08|91000"
+              "id": "41597|동탄역시범예미지아파트|84.8|3|2026-12-16|135800"
             },
             {
               "code": "41597",
-              "apt": "호수공원역 센트럴시티",
-              "dong": "산척동",
-              "area": 84.5,
-              "floor": "5",
-              "price": 115500,
-              "date": "2026-12-07",
+              "apt": "엔에이치에프경남아너스빌",
+              "dong": "목동",
+              "area": 84.3,
+              "floor": "6",
+              "price": 48000,
+              "date": "2026-12-14",
               "cancel": false,
-              "id": "41597|호수공원역 센트럴시티|84.5|5|2026-12-07|115500"
+              "id": "41597|엔에이치에프경남아너스빌|84.3|6|2026-12-14|48000"
             },
             {
               "code": "41597",
-              "apt": "풍림아이원THELAKE",
-              "dong": "장지동",
-              "area": 85.0,
-              "floor": "18",
-              "price": 80000,
-              "date": "2026-12-07",
+              "apt": "동탄역 시범우남퍼스트빌아파트",
+              "dong": "청계동",
+              "area": 84.9,
+              "floor": "15",
+              "price": 179500,
+              "date": "2026-12-12",
               "cancel": false,
-              "id": "41597|풍림아이원THELAKE|85.0|18|2026-12-07|80000"
+              "id": "41597|동탄역 시범우남퍼스트빌아파트|84.9|15|2026-12-12|179500"
             }
           ],
-          "n_new": 41,
+          "n_new": 40,
           "first": false,
           "watch": [
             {
@@ -7343,8 +7616,8 @@
             },
             {
               "ym": "2026-11",
-              "v": 98420,
-              "n": 295
+              "v": 98500,
+              "n": 305
             }
           ],
           "empty": false
@@ -7358,12 +7631,13 @@
     "2026-11-20",
     "2026-11-27",
     "2026-12-04",
-    "2026-12-11"
+    "2026-12-11",
+    "2026-12-18"
   ],
   "estate_sig": {
-    "2026-11-27": "b0af962358",
     "2026-12-04": "b0af962358",
-    "2026-12-11": "b0af962358"
+    "2026-12-11": "b0af962358",
+    "2026-12-18": "b0af962358"
   },
   "estate_deals_seen2": [
     "000ba2854a03",
@@ -7372,11 +7646,15 @@
     "00d13e7df53f",
     "01083c2d8dab",
     "010d4bb60c62",
+    "013103b13d3e",
     "013cd044d2df",
     "01787beedf9b",
     "01c1d382de21",
+    "01d54500230c",
     "0217e7979d66",
+    "021dfb8d00f6",
     "027aa4071ca1",
+    "028b93b685f7",
     "02ab34365be4",
     "02b55a66aafd",
     "02efa33757be",
@@ -7405,6 +7683,7 @@
     "06a66751acd5",
     "06ac0a993c08",
     "0703e41045f7",
+    "070e84a474d9",
     "07c150425091",
     "07d26914f434",
     "07e1c66c573f",
@@ -7414,11 +7693,13 @@
     "0957ea5d0e5a",
     "0a1f6d5d1d88",
     "0a4690c003db",
+    "0a4ff9a835f5",
     "0a8e69aef83f",
     "0ac64d74a5eb",
     "0afc3e4a1af7",
     "0b058ac774ea",
     "0b139f35e78a",
+    "0b1ebf2fe18e",
     "0b2465fc7381",
     "0b465bf17fe8",
     "0b47c9b8c85b",
@@ -7432,6 +7713,7 @@
     "0c3c90a41d2e",
     "0c9ded0bdfb2",
     "0ceb43dc08a1",
+    "0d0e78f119d6",
     "0d69c7de077d",
     "0d80695dcf58",
     "0d85312f8f6e",
@@ -7464,6 +7746,7 @@
     "11d7ff06b142",
     "11dd421de154",
     "120d3dd4b771",
+    "124ff51e1eaa",
     "125b2bb3604d",
     "125c75c59305",
     "126049d2499a",
@@ -7492,6 +7775,7 @@
     "14ce307d9ae2",
     "1514852c0493",
     "151e995080d0",
+    "1535c8fa456e",
     "1554b4cfcbe9",
     "1585098a5148",
     "15a00c756278",
@@ -7499,6 +7783,7 @@
     "15f04ff51a89",
     "15fbd29342b0",
     "162ef804f333",
+    "163537cf189c",
     "1657ae1e9eea",
     "1674ac3785c4",
     "16f2a3622c60",
@@ -7509,6 +7794,7 @@
     "17544046da95",
     "179374155ad0",
     "17a8c6b01d2c",
+    "17d3a9e39b59",
     "17d6ad1de93b",
     "17fd16cb3a44",
     "184b17309bc8",
@@ -7532,6 +7818,7 @@
     "1be092bce810",
     "1bee1a1845f3",
     "1bfcca5c78fc",
+    "1c334ef8fca5",
     "1c518fed56f8",
     "1c971d995734",
     "1ce0d88f53a7",
@@ -7539,7 +7826,6 @@
     "1d109ca5006b",
     "1d309369cb73",
     "1d95764d3adf",
-    "1da85525d326",
     "1de97e26e586",
     "1df5a14ce5d8",
     "1e1ba4e4fe8c",
@@ -7552,8 +7838,11 @@
     "1f5e9d3e2f35",
     "1fe1c70f0d42",
     "1ffbc6f2d86b",
+    "20013e6da655",
     "200f310cf843",
+    "20fb3f8a2214",
     "210d4e4d4376",
+    "211c13ed0857",
     "212426b4bcc2",
     "212688cdd4d3",
     "21612f3cf4e7",
@@ -7561,6 +7850,7 @@
     "2203fddc7a6c",
     "220fbb035163",
     "229e3575e44a",
+    "22a14aaf7b07",
     "22a6f52a5626",
     "22b764e3f447",
     "22bbbce67a52",
@@ -7573,6 +7863,7 @@
     "2410cc6e87c3",
     "2429439d6109",
     "242fb6c651f8",
+    "243fd57a10a7",
     "245af2f9fc98",
     "24c7fa72d9ed",
     "24cf5b73906f",
@@ -7585,6 +7876,7 @@
     "26a2395cd3de",
     "26a6350ae361",
     "270227e69e84",
+    "273756da6a21",
     "273ccc081d82",
     "275c16677fe9",
     "2782a128e711",
@@ -7621,6 +7913,7 @@
     "2cd88b10c9c1",
     "2d4c2e237fac",
     "2d65f018809a",
+    "2d6c3d26b17c",
     "2d9130a18ea5",
     "2df3bd8364a0",
     "2df9286f1dd6",
@@ -7631,6 +7924,7 @@
     "2ebe0c1d6160",
     "2ece5c030ae8",
     "2ef55661f356",
+    "2f620deb573b",
     "2f9e08d2a4df",
     "2faa7d1d6d09",
     "2fca00acb55c",
@@ -7663,6 +7957,7 @@
     "35351120db48",
     "35359e6c4c5c",
     "35475c74c83e",
+    "35665fc975a8",
     "356f13ee4e7a",
     "358a0b0cd51c",
     "358b284b3404",
@@ -7678,6 +7973,7 @@
     "36a95df50da4",
     "36c5d6b424be",
     "36dd5e3c418b",
+    "36e830ebf038",
     "3747e638da65",
     "37a7f2768c71",
     "37f1d3918e39",
@@ -7701,6 +7997,8 @@
     "3a83ccd25a93",
     "3a91683e9299",
     "3ac33b2553bf",
+    "3ad42096edf4",
+    "3b049052a0c0",
     "3b194b8c3e23",
     "3b1c957e4dee",
     "3b3429cb7e66",
@@ -7716,6 +8014,7 @@
     "3ccb707fa690",
     "3d077aa50b19",
     "3d0ea155766d",
+    "3d495e5a4c22",
     "3dba8ca8f539",
     "3dcddfd9a68c",
     "3de6252f179a",
@@ -7726,12 +8025,16 @@
     "3ed53940ff2a",
     "3eef1b6ba39a",
     "3efa932f700d",
+    "3f0107b97bad",
     "3f0a06b05a93",
+    "3f2223fc5de7",
     "3f4d43ca0bf3",
     "3f60767e9ce3",
     "3f6b7e20c9b9",
     "3fbcb4bc48d1",
+    "3fc5cc4c8a7b",
     "3fd63f96f83a",
+    "40136f6e95da",
     "401a48137e55",
     "4056f0eb0a9e",
     "405a2b9008e2",
@@ -7747,9 +8050,11 @@
     "4140e7cb79b8",
     "4168a0d88c5d",
     "41780c6267a5",
+    "41d5981edf92",
     "4232ae82e761",
     "423388e8bbdb",
     "4261e4b8b504",
+    "426c4161b6e8",
     "42723026d2d8",
     "430379121fe6",
     "430f6779c561",
@@ -7764,6 +8069,7 @@
     "438178d8e604",
     "43d60a70543d",
     "43db423f4a2d",
+    "43ea75b9b0bb",
     "441d5bec3dfb",
     "4441dc654f7d",
     "444eeb7a8270",
@@ -7779,11 +8085,13 @@
     "45cf1a703791",
     "45ec7b6e1104",
     "45f373444e66",
+    "461191edd7be",
     "4641a6b898cf",
     "464e272cd93f",
     "466a81245631",
     "4675fb37b642",
     "4699f777d8ca",
+    "46a9b17726bd",
     "47180bf2d062",
     "473df54555d4",
     "476bf6127351",
@@ -7799,13 +8107,16 @@
     "48e9c921c078",
     "4908880f2f02",
     "490ba17ded64",
+    "492676753c22",
     "495c5f25b2fd",
     "495f3abd963c",
     "4971eecd6e60",
     "498ae90de55f",
     "49b39936063f",
     "49b85977f50e",
+    "49c6181d99d7",
     "49e5e3d08126",
+    "4a2a59d85e6b",
     "4a57ff7f88a7",
     "4b0e21d009e4",
     "4b419e9c2230",
@@ -7834,6 +8145,7 @@
     "4f66aa5a8079",
     "4f979ab9ef0b",
     "4fae42a5a64a",
+    "4fb0e34f3c55",
     "4fd3d2e887d8",
     "4fec65aac7f8",
     "50a04f5acd42",
@@ -7870,8 +8182,10 @@
     "5596aa39221c",
     "55b89a1ec485",
     "55dfbdd59d85",
+    "55fd8896ced2",
     "5605a7a3bed7",
     "5610c3b17db6",
+    "5619d7e7f030",
     "5628089de17a",
     "5647f602f045",
     "5662e4cb61ec",
@@ -7880,12 +8194,14 @@
     "5731c284021f",
     "5744e0125d2b",
     "577a139ce33a",
+    "5795f63e079f",
     "57abd756b558",
     "57ad2cbf5df6",
     "57beac1188ff",
     "57d9a691a0fb",
     "57e990da9423",
     "57ecfa835bd9",
+    "58168067201e",
     "58597970e933",
     "58cbf6808d82",
     "58f50ad359d0",
@@ -7903,6 +8219,7 @@
     "5afece3b46f4",
     "5b1a52f6b2ce",
     "5b1d5dcd4aaf",
+    "5b32c0bc239d",
     "5b8c63c32ba7",
     "5bdca664d385",
     "5c3e16f2469b",
@@ -7935,8 +8252,10 @@
     "61735d739ab8",
     "6174bbb04f3d",
     "619b216d66a9",
+    "61bab37626f7",
     "6209d6e8465b",
     "6264d8f375e7",
+    "626845b4dc6f",
     "626bcbc46bb3",
     "628dac1c70f4",
     "62ef09302973",
@@ -7989,6 +8308,7 @@
     "6a89fcdc85a5",
     "6ab46d22ebe2",
     "6b0fe3dc8535",
+    "6b51ff09f64a",
     "6b5a5c94894b",
     "6b6d5891b404",
     "6b9eb5d6cbd4",
@@ -7996,9 +8316,11 @@
     "6c5515f83a6e",
     "6c5d317aa3bd",
     "6c9b6e681a4b",
+    "6ceff6b9db9e",
     "6d1798fb4fe9",
     "6d4728a37304",
     "6d99d0d45d4f",
+    "6dc12f9a8dbe",
     "6dc91e9be094",
     "6dcea554bf89",
     "6e113e16f5cf",
@@ -8020,6 +8342,7 @@
     "710e172c0401",
     "712dfd606ac3",
     "715c14fc2a71",
+    "718ced81ad0b",
     "71b71ca4a235",
     "71bd01893931",
     "71d0d8bb2106",
@@ -8035,9 +8358,12 @@
     "7355477b57d2",
     "7396ec223645",
     "7397f99540de",
+    "7429f23a2610",
+    "7440e3148eff",
     "748813e38ec2",
     "749a06050601",
     "74b54f8b054a",
+    "74c34ad44730",
     "74d6daac14b7",
     "74d92c5c2b10",
     "74fd56f9b5bc",
@@ -8056,11 +8382,14 @@
     "76782c642982",
     "767a51bbdd00",
     "76aaaa013ddb",
+    "76bccd61d7f0",
+    "76f362ad2175",
     "771751fbde23",
     "774d945e1a6d",
     "77b5b9fa7457",
     "785715713e9d",
     "785a4b1ef081",
+    "786bd7e49000",
     "78b5152a28f7",
     "78bea6732650",
     "7970b869da16",
@@ -8081,6 +8410,7 @@
     "7af43bb8ac8f",
     "7af7aa45dd8e",
     "7afebed52836",
+    "7b27353f2e96",
     "7b293d4e2656",
     "7b772acbed4c",
     "7ba8b4c39d59",
@@ -8132,6 +8462,8 @@
     "8308f28dbaf0",
     "833019831530",
     "83450f7f5f24",
+    "8370b3dba890",
+    "83878cd07e0c",
     "83ac84c40f10",
     "83fc7905af26",
     "84692b8a32fb",
@@ -8166,15 +8498,20 @@
     "88eaddba5fb3",
     "88ec7e00c0cc",
     "89325ca93cd5",
+    "894cfd5aae97",
     "89528eac18e0",
     "895d422088d5",
     "897448cee06f",
     "899611d82c26",
     "89ac94a88dce",
     "89ccf5ab752a",
+    "89d608ea05ec",
+    "89ee9b9cd96f",
     "89f508a5d413",
     "89f73a29c1e8",
     "8a28e9361084",
+    "8a4fe0064743",
+    "8a77473e49b6",
     "8a9b819b736f",
     "8acf48bfcbac",
     "8b88bde76f88",
@@ -8192,6 +8529,7 @@
     "8d177545f523",
     "8d1f8ea38e79",
     "8d25b7e43be7",
+    "8d454529f7a8",
     "8d7b5c5a92bc",
     "8d92a95728b7",
     "8da29ab7371c",
@@ -8201,6 +8539,7 @@
     "8ee09090272c",
     "8ef88e49b934",
     "8f0b567e28ac",
+    "8f8ce3dc3541",
     "8f9f4eefe5f8",
     "8fded63010ee",
     "9079267af968",
@@ -8208,6 +8547,7 @@
     "90d54d7f5a34",
     "910823c18952",
     "915b77ac2bcc",
+    "915d5d92c8df",
     "917a62f04905",
     "917f53b41f75",
     "91b70c1c544a",
@@ -8231,6 +8571,7 @@
     "94f658195fde",
     "94f8c71bd187",
     "9539019cecfe",
+    "95b456d726d0",
     "95bc820b7878",
     "95c56ab3f25c",
     "95db4c52f0f6",
@@ -8239,6 +8580,7 @@
     "96725e59e1c5",
     "96a6404d26fa",
     "96ab67f51919",
+    "96f86bfe293c",
     "978807dd728d",
     "978fb72a3719",
     "97ab6dc6937a",
@@ -8248,7 +8590,9 @@
     "97fe647e8380",
     "98051db957b0",
     "984e460f2428",
+    "985c3f7e0282",
     "98804b4d8d5e",
+    "988911b6d600",
     "98a23ee9f605",
     "98ec943c615a",
     "98fe8f9a21a4",
@@ -8271,6 +8615,7 @@
     "9b908464dd64",
     "9b910a3e7c42",
     "9bd531dd35d6",
+    "9bd879b32dc9",
     "9be7f6e7b992",
     "9bed663f7f5a",
     "9bf6bca9a2ef",
@@ -8281,6 +8626,7 @@
     "9c935c3ae9ac",
     "9cab978a8c16",
     "9cac920ea998",
+    "9cd5734182de",
     "9cf116bf054a",
     "9d22fbaf95dd",
     "9d2395d298a9",
@@ -8288,6 +8634,7 @@
     "9d3cdf453b51",
     "9d60d7dbd01c",
     "9d65ac25e2ab",
+    "9d8f0617199c",
     "9d9f03e8b282",
     "9dbbe73c4659",
     "9dd7e41de08f",
@@ -8301,6 +8648,7 @@
     "9e7344e0187d",
     "9e76a7cbcadd",
     "9eb850610b1c",
+    "9ed3c33aefff",
     "9edeca820ffd",
     "9f46e6d87512",
     "a07354e75ac3",
@@ -8312,6 +8660,7 @@
     "a105b59104a6",
     "a11c2e586e71",
     "a1268701dd64",
+    "a1416f54bd5f",
     "a1cb95808708",
     "a1d26e5eba1f",
     "a278798b3f16",
@@ -8320,6 +8669,7 @@
     "a2c78ca58b97",
     "a2fcfd37079a",
     "a2ff936363fb",
+    "a323e1b97ba5",
     "a33ad7bb799d",
     "a346cbd1ed6a",
     "a3964af7fce1",
@@ -8335,6 +8685,7 @@
     "a5ac66421a1f",
     "a60bcee4158e",
     "a627d6caaf70",
+    "a6693c67d3f3",
     "a670e9a90380",
     "a6905b18b0ce",
     "a6b1c7734ae0",
@@ -8349,12 +8700,15 @@
     "a85134fcdc16",
     "a870d7d0a8e4",
     "a8ee22ae382a",
+    "a8fc1fa96059",
+    "a907714f99a5",
     "a93c824facc6",
     "a96d24fec682",
     "a9726f6a9a2b",
     "a97616801278",
     "a98aa19fcc52",
     "a99d1983df10",
+    "a9add5991274",
     "a9b842c32b9b",
     "a9bf3de081d2",
     "aa286856368d",
@@ -8369,6 +8723,7 @@
     "acc68c3f35e7",
     "acec070aa2d6",
     "ad081f82c74b",
+    "ad0e486ad044",
     "ad150b3f8378",
     "ad3a44a3b696",
     "ad4a8b3309cd",
@@ -8382,8 +8737,10 @@
     "ae1acbbe0671",
     "ae43e6d0d8a7",
     "ae864216c2da",
+    "ae86cbe53118",
     "ae91ac12979b",
     "aeb98f37ecb5",
+    "aec42a9a6ff0",
     "af837d768d26",
     "b0496ee5e260",
     "b090eb7b894b",
@@ -8391,7 +8748,9 @@
     "b11f697c74ba",
     "b1584c2bd3a9",
     "b1896eee1b51",
+    "b196ed9eb306",
     "b1a058c8b4be",
+    "b1d73a701737",
     "b202ded99b6c",
     "b223108ec609",
     "b2455d53019f",
@@ -8431,6 +8790,7 @@
     "b7f71395d845",
     "b84d9d946ce5",
     "b84ff054dcb9",
+    "b8f156a07876",
     "b8f445bb1cb2",
     "b9072fa8ffac",
     "b91f701dbb71",
@@ -8456,6 +8816,7 @@
     "bb7429b564cc",
     "bbdcf279e770",
     "bc320355677d",
+    "bc39660af631",
     "bc39a8c40875",
     "bc5bc327fa8f",
     "bc7371d4c0be",
@@ -8474,6 +8835,7 @@
     "beb2fb878bb5",
     "beee9f59f6fc",
     "bf3edb35aa75",
+    "bf411070429a",
     "bf45ee564a9b",
     "bf56379f8729",
     "bfac069077cf",
@@ -8510,8 +8872,10 @@
     "c445e61053ac",
     "c4483f7dd872",
     "c47b6992c049",
+    "c49008941a76",
     "c51f1d47799a",
     "c522ff366e54",
+    "c536d36b863e",
     "c54f8829e0d7",
     "c58594f6cdfc",
     "c5c015d67ed5",
@@ -8523,6 +8887,7 @@
     "c6bb38f337f6",
     "c6e7cd84e12c",
     "c73fa5b09e2c",
+    "c7440e0b994e",
     "c7be3df1a53c",
     "c7c3f76f1976",
     "c8381b6010e0",
@@ -8542,6 +8907,7 @@
     "ca761cc3aede",
     "ca76f5568f9d",
     "ca967654dbcc",
+    "cac82266b757",
     "cac998d694ad",
     "caf556e97f91",
     "cafd74f4e82b",
@@ -8558,6 +8924,7 @@
     "cc03c8ce0ee2",
     "cc75d9a88db4",
     "cc7d10de50e1",
+    "ccb029e65a78",
     "cd022fd2f310",
     "cd750e4ce860",
     "cdac2695216c",
@@ -8568,8 +8935,11 @@
     "ce8f40466480",
     "ce9bc0e8e199",
     "cf064666070f",
+    "cf2602df97fb",
     "cf3ba4fc92a2",
     "cf5d9e427719",
+    "cf860bf22f8a",
+    "cfc5ceaa09e5",
     "cfde99f2d228",
     "d032ab1115f9",
     "d05c7ddc84c3",
@@ -8582,6 +8952,7 @@
     "d0e7fabc18b7",
     "d0ecb7d0918c",
     "d0f67328c3fc",
+    "d1173113f8eb",
     "d132688289ab",
     "d14136ad319e",
     "d18123545c1b",
@@ -8593,6 +8964,7 @@
     "d2576aabdc70",
     "d2b83a1f3bb2",
     "d32ec653ecc1",
+    "d3362d1562dd",
     "d33e2dc7ace2",
     "d36b92845172",
     "d390fbcc5fed",
@@ -8619,6 +8991,7 @@
     "d5e9514f63c8",
     "d61803256700",
     "d657c3ebe649",
+    "d68a68c1ecb8",
     "d6aa3585e547",
     "d6aa90c8d842",
     "d6c69e2163ad",
@@ -8629,11 +9002,13 @@
     "d7b68e5d9f3a",
     "d7bde1a05c98",
     "d808bf041d2e",
+    "d833d92b9159",
     "d9457d37951b",
     "d967bb4e8252",
     "d96d58966665",
     "d9a44f95d8e8",
     "d9b1168e77d7",
+    "d9c3fdb8c7c7",
     "d9d7a64ec71a",
     "da341bed90a8",
     "da9d10814cc9",
@@ -8641,11 +9016,13 @@
     "db2daedc5cd4",
     "db5902198ec4",
     "db6668b33153",
+    "db808648f6a7",
     "db82b07c8d90",
     "dbb89959cc11",
     "dbf1e9c66c12",
     "dc27ded7ad11",
     "dc785b4c7445",
+    "dc837d4c5b73",
     "dc8ccb728a80",
     "dd5f0744f0f8",
     "ddb9e4860285",
@@ -8659,6 +9036,7 @@
     "defcd41431ed",
     "defd675f70c9",
     "df3ece94cbdd",
+    "df4958ec913d",
     "df9970162777",
     "dfea65692a43",
     "dff5c6317fae",
@@ -8676,12 +9054,15 @@
     "e1f3c6a070fd",
     "e2098d8747b7",
     "e265738e675d",
+    "e2733fc27259",
     "e292feb00406",
     "e2af1c71c71a",
+    "e2fbc1b6edd7",
     "e3050aa59945",
     "e314f99377b5",
     "e33d9dc1f36d",
     "e343b0b6fc9d",
+    "e380684aea29",
     "e3c42320ac21",
     "e455f65abee9",
     "e47d06a91707",
@@ -8692,6 +9073,7 @@
     "e5d659bb2351",
     "e64cb2bac462",
     "e64cc8a1f8c2",
+    "e6509bfa925a",
     "e656dd9cb3ba",
     "e6be509df5bc",
     "e6cccc446e92",
@@ -8706,6 +9088,7 @@
     "e90fe1b7e5f1",
     "e9a3498562f5",
     "e9e3ced78c0b",
+    "ea7f9bc8ef6b",
     "eb53d5b450f4",
     "eb5b2e1f7308",
     "eb8c5029dc53",
@@ -8713,6 +9096,7 @@
     "ebce5413207d",
     "ec3cf483835b",
     "ec40bbc9592b",
+    "ec5a73124f70",
     "ec9ead1123fc",
     "ecb2c31fbb0e",
     "ecdcce778d25",
@@ -8728,6 +9112,7 @@
     "eee06a7e4b47",
     "eef25585fc3c",
     "ef2960124c17",
+    "ef4122acf514",
     "ef4b7c55f15d",
     "ef6b7cc41194",
     "ef7228cdf573",
@@ -8747,8 +9132,8 @@
     "f3a60da88b11",
     "f3a6412aea2f",
     "f3ab8a24fb28",
-    "f3f412951359",
     "f40ee9f252a4",
+    "f41980639a37",
     "f45b77a3a5e4",
     "f46bec85cf58",
     "f46f769b36a2",
@@ -8763,6 +9148,7 @@
     "f5bfd131042a",
     "f5d83cb2c426",
     "f5f6ee482eba",
+    "f62928ff9035",
     "f73d2d3dd661",
     "f7508c08d541",
     "f7d71d80d4a4",
@@ -8785,6 +9171,7 @@
     "fa3353d897d4",
     "fadbb8c9e09d",
     "fb14bcaefae9",
+    "fb1ef47bf55e",
     "fb22d592d51d",
     "fb252e7a85aa",
     "fb4ae65ee7a2",
@@ -8802,23 +9189,29 @@
     "fc9023e026fe",
     "fc9cc8849155",
     "fc9d42f8cc4f",
+    "fca526fd062c",
     "fcb1738db235",
     "fcccd5accc24",
     "fcd2c6415e4d",
     "fd0423f4e8a4",
     "fd55328e1c63",
     "fd61e86d4390",
+    "fd62dc2f6ad5",
+    "fd99f085eda2",
     "fdbbfa8b2ec8",
     "fdd4721cb183",
     "fdda49de5668",
     "fe73da9d9dce",
     "fe74a7adedb6",
+    "fe78d40ad3a0",
     "fe7dd9c874a3",
     "fed428a0cdb6",
     "ff6fc1306939",
     "ff737dc254b2",
     "ffa45c2b09fc",
-    "ffd321cd6a1a"
+    "ffd321cd6a1a",
+    "ffdc255cab2d",
+    "fff00dbd1989"
   ],
   "news_english": {
     "2026-11-16": [
@@ -9234,6 +9627,24 @@
         "link": "https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html",
         "source": "CNBC"
       }
+    ],
+    "2026-12-18": [
+      {
+        "en": "scale back",
+        "ko": "(규모를) 줄이다, 축소하다",
+        "sentence": "Andy Burnham’s 10-year plan proposes big changes to how the UK electricity market works in what looks like a scaling back of clean energy ambitions Hope for Britain?",
+        "match": "scaling back",
+        "link": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/17/labour-cutting-energy-costs",
+        "source": "Guardian Business"
+      },
+      {
+        "en": "plunge",
+        "ko": "급락하다",
+        "sentence": "Singapore non-oil exports growth plunges in November, missing expectations by a wide margin",
+        "match": "plunges",
+        "link": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html",
+        "source": "CNBC"
+      }
     ]
   },
   "plant": {
@@ -9539,6 +9950,22 @@
         "title": "열기관과 내부에너지 (1) 내부 에너지, 현열 에너지, 잠열 에너지",
         "link": "https://blog.naver.com/palmarius/222706686590",
         "summary": "어떤 계(system)와 그 계를 둘러싸고 있는 주변 사이에서는 끊임없이 열전달과 일을 통해 에너지를 주고받는다. 아래 그림은 가열하는 냄비에서 끓는 물의 모습이다."
+      }
+    ],
+    "2026-12-18": [
+      {
+        "kind": "새 글",
+        "label": "기계설계",
+        "title": "도면틀 및 배치도 기호 5종 CAD 자료 공유(DWG, DXF) | Title Block & Site Plan Symbols",
+        "link": "https://blog.naver.com/palmarius/224520837124",
+        "summary": "이 포스팅에서는 도면틀과 표제란, 배치도 및 부지 기호, 도면 참조 기호 등 도면 작성에 활용할 수 있는 AutoCAD 파일 5종을 공유한다. 주요 기관들에서 open source나 free 라이브러리로 공개된 CAD 자료 중 완성도와 실무 활용도가 높은 자료를 선별하여 정리하였다."
+      },
+      {
+        "kind": "이어 읽기",
+        "label": "배관기술",
+        "title": "플랜트 배관재료 : 금속재료의 구조와 특성 (Intro)",
+        "link": "https://blog.naver.com/palmarius/222616610826",
+        "summary": "보통 기계공학과에서 배우는 핵심적인 과목들은 모두 물리학과 관련이 깊다. 5대 역학 과목인 정역학, 재료역학, 동역학, 열역학, 유체역학 모두 일반물리학(중에서도 대부분은 1권."
       }
     ]
   },
@@ -11214,6 +11641,10 @@
     "224518582467": [
       "플랜트공학",
       "계장 및 전기 심볼 AutoCAD 자료 8종 공유 (DWG, DXF)| 자동제어, 단선결선도, 건축전기설비"
+    ],
+    "224520837124": [
+      "기계설계",
+      "도면틀 및 배치도 기호 5종 CAD 자료 공유(DWG, DXF) | Title Block & Site Plan Symbols"
     ]
   },
   "plant_seen": [
@@ -11222,6 +11653,7 @@
     "222613681838",
     "222614071800",
     "222615056766",
+    "222616610826",
     "222630496115",
     "222631179554",
     "222631915142",
@@ -11254,52 +11686,10 @@
     "224503333785",
     "224504602476",
     "224513826379",
-    "224518582467"
+    "224518582467",
+    "224520837124"
   ],
   "blogs": {
-    "2026-12-04": [
-      {
-        "label": "메르의 블로그",
-        "posts": [
-          {
-            "title": "워렌 버핏 수익률의 비밀 (feat 플로트 투자와 식사 거절한 썰)",
-            "link": "https://blog.naver.com/ranto28/224502044719",
-            "category": "피드메이커4기(경제)"
-          },
-          {
-            "title": "네타냐후, 트럼프에게 뒤통수를 맞았나?",
-            "link": "https://blog.naver.com/ranto28/224502096487",
-            "category": "경제/주식/국제정세/사회"
-          }
-        ],
-        "more": 0,
-        "home": "https://blog.naver.com/ranto28"
-      },
-      {
-        "label": "시장을 보는 눈 (홍춘욱)",
-        "posts": [
-          {
-            "title": "\"연금 절세 공식\"에 대한 추천사",
-            "link": "https://blog.naver.com/hong8706/224503073143",
-            "category": "재테크"
-          }
-        ],
-        "more": 0,
-        "home": "https://blog.naver.com/hong8706"
-      },
-      {
-        "label": "AI와 성장하는 법 (천영록)",
-        "posts": [
-          {
-            "title": "버핏을 기리며",
-            "link": "https://blog.naver.com/juliuschun/224502309013",
-            "category": "경제와 시장 이야기"
-          }
-        ],
-        "more": 0,
-        "home": "https://blog.naver.com/juliuschun"
-      }
-    ],
     "2026-12-05": [
       {
         "label": "메르의 블로그",
@@ -11647,6 +12037,25 @@
         "more": 0,
         "home": "https://blog.naver.com/tosoha1"
       }
+    ],
+    "2026-12-18": [
+      {
+        "label": "메르의 블로그",
+        "posts": [
+          {
+            "title": "이번 네 마녀의 날이 특별한 이유(feat 12.18일,앤트로픽,코어위브)",
+            "link": "https://blog.naver.com/ranto28/224520320234",
+            "category": "피드메이커4기(경제)"
+          },
+          {
+            "title": "생산자물가(PPI)도 한번 뜯어보자",
+            "link": "https://blog.naver.com/ranto28/224519716372",
+            "category": "경제/주식/국제정세/사회"
+          }
+        ],
+        "more": 0,
+        "home": "https://blog.naver.com/ranto28"
+      }
     ]
   },
   "blogs_seen": [
@@ -11704,6 +12113,8 @@
     "https://blog.naver.com/ranto28/224517161047",
     "https://blog.naver.com/ranto28/224518402497",
     "https://blog.naver.com/ranto28/224518970200",
+    "https://blog.naver.com/ranto28/224519716372",
+    "https://blog.naver.com/ranto28/224520320234",
     "https://blog.naver.com/tosoha1/224496213240",
     "https://blog.naver.com/tosoha1/224504310783",
     "https://blog.naver.com/tosoha1/224505730160",
