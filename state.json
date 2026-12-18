@@ -1331,7 +1331,8 @@
     "2026-12-15": [],
     "2026-12-16": [],
     "2026-12-17": [],
-    "2026-12-18": []
+    "2026-12-18": [],
+    "2026-12-19": []
   },
   "articles": {
     "2026-10-11": [
@@ -2832,6 +2833,32 @@
         "link": "https://www.bbc.co.uk/news/articles/cmvg269xzpppo?at_medium=RSS&at_campaign=rss",
         "summary": "This year is expected to beat the record average annual temperature for the second year in a row."
       }
+    ],
+    "2026-12-19": [
+      {
+        "label": "NPR News",
+        "section": "top",
+        "guid": "https://www.npr.org/2026/12/18/g-s1-160229/up-first-newsletter-epstein-bill-veto-luigi-mangione-jacky-liang-lutnick-testimony",
+        "title": "Congress overrides Trump's Epstein bill veto. And, Luigi Mangione faces sentencing",
+        "link": "https://www.npr.org/2026/12/18/g-s1-160229/up-first-newsletter-epstein-bill-veto-luigi-mangione-jacky-liang-lutnick-testimony",
+        "summary": "Congress voted to override a veto and pass a bill to compel the release of more Epstein documents. And, Luigi Mangione could face life in prison for the killing of Brian Thompson."
+      },
+      {
+        "label": "BBC Business",
+        "section": "business",
+        "guid": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo#1",
+        "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
+        "link": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
+        "summary": "Lawyers for the disgraced former Theranos CEO have alleged evidence \"central to Holmes' defence\" was \"suppressed\" by prosecutors."
+      },
+      {
+        "label": "Guardian Environment",
+        "section": "environment",
+        "guid": "https://www.theguardian.com/environment/2026/dec/18/10-year-plan-climate-environment-nature",
+        "title": "Plenty to cheer for climate in 10-year plan but key questions left unanswered",
+        "link": "https://www.theguardian.com/environment/2026/dec/18/10-year-plan-climate-environment-nature",
+        "summary": "Plans on energy and low-carbon housing are welcome but there is little mention of net zero or nature Cutting energy bills, building low-carbon council houses, reducing train fares and helping North Sea workers find jobs in renewables: the g…"
+      }
     ]
   },
   "articles_used": [
@@ -2886,6 +2913,7 @@
     "https://www.bbc.co.uk/news/articles/cqn498mng08ro#1",
     "https://www.bbc.co.uk/news/articles/cqp8gjz4k7g6o#3",
     "https://www.bbc.co.uk/news/articles/cqrkyyd2j8mvo#1",
+    "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo#1",
     "https://www.bbc.co.uk/news/articles/cr0qk25p1yeno#3",
     "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o#0",
     "https://www.bbc.co.uk/news/articles/cr6240q1w136o#0",
@@ -2942,6 +2970,7 @@
     "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza",
     "https://www.npr.org/2026/12/10/g-s1-158613/russia-putin-end-of-year-news-conference",
     "https://www.npr.org/2026/12/16/g-s1-159548/up-first-newsletter-jesus-ochoa-alex-pretti-g20-russia-ukraine-howard-lutnick",
+    "https://www.npr.org/2026/12/18/g-s1-160229/up-first-newsletter-epstein-bill-veto-luigi-mangione-jacky-liang-lutnick-testimony",
     "https://www.npr.org/sections/planet-money/2026/10/09/nx-s1-5995606/why-american-investors-love-european-defense-startups",
     "https://www.npr.org/sections/planet-money/2026/10/16/nx-s1-6001828/what-this-bankruptcy-says-about-ai-startups",
     "https://www.npr.org/sections/planet-money/2026/11/02/g-s1-151009/two-economists-studied-californias-billionaire-tax-they-reached-wildly-different-conclusions",
@@ -2965,6 +2994,7 @@
     "https://www.theguardian.com/environment/2026/dec/05/farmers-england-nature-environment-conservation-funding",
     "https://www.theguardian.com/environment/2026/dec/09/carbon-emissions-hit-record-high-2025-coal-gas",
     "https://www.theguardian.com/environment/2026/dec/12/bee-killing-pesticides-uk-being-approved-wildlife-trusts",
+    "https://www.theguardian.com/environment/2026/dec/18/10-year-plan-climate-environment-nature",
     "https://www.theguardian.com/environment/2026/nov/06/uk-dairy-farmers-face-squeeze-as-milk-processor-cuts-prices",
     "https://www.theguardian.com/environment/2026/nov/10/leadbeaters-possum-victoria-endangered-species-australia-wildlife-conservation-haining-farm",
     "https://www.theguardian.com/environment/2026/nov/15/el-nino-cop31-turkey-climate",
@@ -3947,7 +3977,7 @@
       {
         "title": "BOJ Policy Rate",
         "country": "JPY",
-        "date": "2026-12-17T22:30:00-05:00",
+        "date": "2026-12-17T21:53:00-05:00",
         "impact": "High",
         "forecast": "<1.50%",
         "previous": "<1.25%"
@@ -3955,7 +3985,7 @@
       {
         "title": "Monetary Policy Statement",
         "country": "JPY",
-        "date": "2026-12-17T22:30:00-05:00",
+        "date": "2026-12-17T21:53:00-05:00",
         "impact": "High",
         "forecast": "",
         "previous": ""
@@ -4075,53 +4105,6 @@
     ]
   },
   "reports": {
-    "2026-12-05": [
-      {
-        "label": "밤사이 미국 시장",
-        "slot": "overnight",
-        "summary": [
-          "N S A 의 암 호 화 취약 경고가 디지털 자산 ( 비 트 코 인 - 8.",
-          "98 % ) 을 강 타 한 반면 사이버보안주(크라우드스트라이크 +13.53%)는 반사이익을 누렸고, 젠슨 황 CEO가 상원 청문회에서 양당의 질타를 받은 와중에도 반도체·기술주가 지수를 떠받친 …"
-        ],
-        "date": "2026-12-04",
-        "guid": "naver:market:38406",
-        "title": "유안타 AI 미국 주식시장 마감 시황 (26.12.04)",
-        "link": "https://stock.naver.com/research/market/38406",
-        "by": "유안타증권"
-      },
-      {
-        "label": "증권사 경제분석",
-        "slot": "",
-        "summary": [
-          "美 연말 소비, 긍정적으로 볼 수 있을까",
-          "전미소매협회(NRF)에 따르면 미국 연말 소비가 사상 처음으로 1조 달러를 돌파할 것으로 예상된다.",
-          "미국 연말 소비 지출이 견조한 흐름을 보였으나, 이러한 흐름이 지속적으로 유지되기는 어려울 것으로 판단한다.",
-          "번째는 지정학적 리스크에 따른 유가 불확실성 때문이다.",
-          "마지막으로 AI 투자 사이클에 따른 메모리 칩 등 부품 수요 증가가 전자제품 가격 상승으로 이어지고 있기 때문이다."
-        ],
-        "date": "2026-12-04",
-        "guid": "naver:economy:14094",
-        "title": "[Global Markets Monitor] 미국 소비의 명(明)과 암(暗)",
-        "link": "https://stock.naver.com/research/economy/14094",
-        "by": "IBK투자증권"
-      },
-      {
-        "label": "증권사 투자전략",
-        "slot": "",
-        "summary": [
-          "최근 2개월 간 실적모멘텀 팩터 급락폭 최근 10년 중 최고치, 앤트로픽 나스닥100 편입 전후 급등 가능성",
-          "미국 팩터 중 실적 상향(3M) 팩터는 중장기 성과 측면 여타 팩터 중 최상위권",
-          "다만 미국 2개월(10, 11월) 연속 실적(NP) 3M 상향 롱-숏 팩터 급락세(2개월 간 -12%p, 최근 10년간 최저치)",
-          "2개월 연속 NP 3M 상향 팩터 급락 후 그 다음달 평균 +2.4%p(롱-숏 기준) 상승(승률 80%), 최근과 같이 S&P500 하락과 동반한 2개월 부진 후 다음달에는 +3.6%p로 반등폭 …",
-          "다만 이번 10~11월과 같이 실적모멘텀 팩터 2개월 -9%p 이하일 때, 그 다음달은 +0.2%p로 반등폭 낮아, 다만 3개월 후에는 +3.3%p로 반등 성공(반등 지연)"
-        ],
-        "date": "2026-12-02",
-        "guid": "naver:invest:41033",
-        "title": "[실전 퀀트] 미국 실적모멘텀 팩터 급락, 대응은?",
-        "link": "https://stock.naver.com/research/invest/41033",
-        "by": "하나증권"
-      }
-    ],
     "2026-12-06": [
       {
         "label": "밤사이 미국 시장",
@@ -4837,6 +4820,55 @@
         "link": "https://www.bok.or.kr/portal/bbs/P0002353/view.do?nttId=11067905&menuNo=200433",
         "by": ""
       }
+    ],
+    "2026-12-19": [
+      {
+        "key": "nv_us_close",
+        "label": "미국 시황 리포트",
+        "slot": "overnight",
+        "summary": [
+          "국채 금리가 일제히 뛰어오르는 와중에도 엔비디아의 신규 칩 공급 소식과 마이크론 실적 호조가 성장주 전반의 AI 트레이드에 다시 불을 지피며, 나스닥이 연중 최고의 이틀 상승을 완성한 하루였습니다."
+        ],
+        "date": "2026-12-18",
+        "guid": "naver:market:38565",
+        "title": "유안타 AI 미국 주식시장 마감 시황 (26.12.18)",
+        "link": "https://stock.naver.com/research/market/38565",
+        "by": "유안타증권"
+      },
+      {
+        "key": "nv_economy",
+        "label": "증권사 경제분석",
+        "slot": "",
+        "summary": [
+          "다음 주에는 크리스마스 연휴를 앞두고 연준위원들의 공식 발언 일정이 제한적인 만큼 미국의 11 월 PCE 물가와 주요 실물경제지표를 통해 연준의 추가 통화긴축 가능성을 점검하는 한 주가 될 …",
+          "특히 근원 PCE 물가의 상승세가 둔화될 경우 내년 1 월 추가 금리 인상 우려를 완화하며 미 국채금리와 달러화의 하향 안정 요인으로 작용할 수 있다.",
+          "3 분기 GDP 확정치와 11 월 내구재 주문, 개인소비지출을 통해 미국의 견조한 내수 성장세와 기업 투자 모멘텀이 지속되고 있는지도 확인할 필요가 있다.",
+          "일본은행이 금일 추가 기준금리 인상에 나설 것으로 예상되는 가운데 다음 주 우에다 총재의 연설과 12 월 도쿄 소비자물가를 통해 내년 추가 긴축 가능성을 가늠할 수 있을 전망이다.",
+          "특히 일본은행의 통화정책 정상화 기조가 최근 이어진 엔화 약세 흐름을 제한할 수 있을지에 주목할 필요가 있다."
+        ],
+        "date": "2026-12-18",
+        "guid": "naver:economy:14149",
+        "title": "12/18 Weekly Macro : 미국 물가와 엔화 방향성에 주목",
+        "link": "https://stock.naver.com/research/economy/14149",
+        "by": "키움증권"
+      },
+      {
+        "key": "nv_invest",
+        "label": "증권사 투자전략",
+        "slot": "",
+        "summary": [
+          "증시 Comment (전일 아시아 증시)",
+          "최근 급락에 따른 가격 매력 부각으로 AI 밸류체인 중심의 저가 매수세 유입에 반등.",
+          "반도체주를 중심으로 낙폭 과대 인식이 확산되며 삼성전자, SK하이닉스 등 대형 반도체주와 전력기기주 강세.",
+          "KOSDAQ은 외국인과 기관의 순매도에 전 거래일 대비 1.08% 하락한 732.52P로 마감",
+          "부진한 11월 경제지표에 따른 경기 둔화 우려로 약보합 마감."
+        ],
+        "date": "2026-12-17",
+        "guid": "naver:invest:41179",
+        "title": "[IBKS Daily] Start with IBKS(2026.12.17) 매파 연준에도 살아난 반도체",
+        "link": "https://stock.naver.com/research/invest/41179",
+        "by": "IBK투자증권"
+      }
     ]
   },
   "reports_used": [
@@ -4911,6 +4943,7 @@
     "naver:economy:14135",
     "naver:economy:14145",
     "naver:economy:14147",
+    "naver:economy:14149",
     "naver:invest:40559",
     "naver:invest:40569",
     "naver:invest:40571",
@@ -4966,6 +4999,7 @@
     "naver:invest:41148",
     "naver:invest:41157",
     "naver:invest:41158",
+    "naver:invest:41179",
     "naver:market:38041",
     "naver:market:38056",
     "naver:market:38069",
@@ -5007,10 +5041,10 @@
     "naver:market:38505",
     "naver:market:38519",
     "naver:market:38533",
-    "naver:market:38546"
+    "naver:market:38546",
+    "naver:market:38565"
   ],
   "sent": [
-    "2026-12-05",
     "2026-12-06",
     "2026-12-07",
     "2026-12-08",
@@ -5023,33 +5057,10 @@
     "2026-12-15",
     "2026-12-16",
     "2026-12-17",
-    "2026-12-18"
+    "2026-12-18",
+    "2026-12-19"
   ],
   "markets_history": {
-    "2026-11-28": {
-      "KOSPI": "4,915.68",
-      "KOSDAQ": "708.99",
-      "KR 3Y": "3.69%",
-      "US 2Y": "4.69%",
-      "US 10Y": "4.94%",
-      "US 30Y": "5.33%",
-      "10Y-2Y spread": "+25bp",
-      "USD/KRW": "1,334.9",
-      "USD/JPY": "159.54",
-      "USD/EUR": "0.9127",
-      "S&P 500": "7,297.49",
-      "나스닥": "24,129.50",
-      "다우": "50,774.94",
-      "유로스톡스 50": "6,089.20",
-      "니케이 225": "58,711.11",
-      "상해종합": "3,606.49",
-      "항셍": "22,694.77",
-      "WTI": "$83.33",
-      "브렌트유": "$95.27",
-      "금": "$3,650.00",
-      "구리 (경기 선행)": "$5.5160",
-      "VIX (공포 지수)": "23.81"
-    },
     "2026-11-29": {
       "KOSPI": "4,915.68",
       "KOSDAQ": "708.99",
@@ -5514,6 +5525,27 @@
       "항셍": "21,872.67",
       "브렌트유": "$89.35",
       "VIX (공포 지수)": "20.31"
+    },
+    "2026-12-19": {
+      "KOSPI": "5,150.48",
+      "KOSDAQ": "746.92",
+      "KR 3Y": "3.56%",
+      "US 2Y": "4.82%",
+      "US 10Y": "4.98%",
+      "US 30Y": "5.37%",
+      "10Y-2Y spread": "+17bp",
+      "USD/KRW": "1,345.0",
+      "USD/JPY": "161.50",
+      "USD/EUR": "0.9342",
+      "S&P 500": "7,301.56",
+      "나스닥": "24,888.18",
+      "다우": "49,575.04",
+      "유로스톡스 50": "6,120.59",
+      "니케이 225": "60,482.35",
+      "상해종합": "3,619.74",
+      "항셍": "22,006.64",
+      "브렌트유": "$90.40",
+      "VIX (공포 지수)": "17.49"
     }
   },
   "estate": {
@@ -9645,6 +9677,24 @@
         "link": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html",
         "source": "CNBC"
       }
+    ],
+    "2026-12-19": [
+      {
+        "en": "renewable",
+        "ko": "재생 가능한 (에너지)",
+        "sentence": "Plans on energy and low-carbon housing are welcome but there is little mention of net zero or nature Cutting energy bills, building low-carbon council houses, reducing train fares and helping North Sea workers find jobs in renewables: the g",
+        "match": "renewables",
+        "link": "https://www.theguardian.com/environment/2026/dec/18/10-year-plan-climate-environment-nature",
+        "source": "Guardian Environment"
+      },
+      {
+        "en": "surge",
+        "ko": "급등하다; 급증",
+        "sentence": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
+        "match": "surges",
+        "link": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
+        "source": "CNBC"
+      }
     ]
   },
   "plant": {
@@ -9966,6 +10016,22 @@
         "title": "플랜트 배관재료 : 금속재료의 구조와 특성 (Intro)",
         "link": "https://blog.naver.com/palmarius/222616610826",
         "summary": "보통 기계공학과에서 배우는 핵심적인 과목들은 모두 물리학과 관련이 깊다. 5대 역학 과목인 정역학, 재료역학, 동역학, 열역학, 유체역학 모두 일반물리학(중에서도 대부분은 1권."
+      }
+    ],
+    "2026-12-19": [
+      {
+        "kind": "새 글",
+        "label": "플랜트공학",
+        "title": "가설 비계(Scaffold) :: 강관비계 설치 기준, 기둥 간격, 벽이음, 작업발판, 적재하중, 이동식 비계 높이",
+        "link": "https://blog.naver.com/palmarius/224521852267",
+        "summary": "강관비계의 설치 수치를 한 표로 정리하고, 사람과 바람의 힘이 지반과 구조물로 전달되는 경로로 각 수치의 의미를 설명한다. 비계는 높은 곳에서 일하는 사람과 자재를 받치기 위해 구조물의 주위에 임시로 조립하는 가설구조물이다."
+      },
+      {
+        "kind": "이어 읽기",
+        "label": "기계설계",
+        "title": "플랜트 기계설계 : 공동현상 (4) (토마의 공동계수, 토마의 캐비테이션 계수)",
+        "link": "https://blog.naver.com/palmarius/222637430677",
+        "summary": "■ 토마의 공동계수, 토마의 캐비테이션 계수(Thoma's Cavitation Parameter, σ) 토마의 공동계수는 NPSH를 직접 계산하는데 활용된다. 단흡입 펌프와 양흡입 펌프에 대해서 비속도에 대한 토마 공동계수의 구체적인 수치가 알려져 있다."
       }
     ]
   },
@@ -11645,6 +11711,14 @@
     "224520837124": [
       "기계설계",
       "도면틀 및 배치도 기호 5종 CAD 자료 공유(DWG, DXF) | Title Block & Site Plan Symbols"
+    ],
+    "224521852267": [
+      "플랜트공학",
+      "가설 비계(Scaffold) :: 강관비계 설치 기준, 기둥 간격, 벽이음, 작업발판, 적재하중, 이동식 비계 높이"
+    ],
+    "224521844168": [
+      "배관기술",
+      "배관 행거 및 서포트 AutoCAD 파일 8종 공유(DWG) Pipe Hanger and Support :: 클레비스, 트래피즈, 지지 간격표, U볼트"
     ]
   },
   "plant_seen": [
@@ -11659,6 +11733,7 @@
     "222631915142",
     "222635475131",
     "222636095725",
+    "222637430677",
     "222655485637",
     "222656526206",
     "222656991943",
@@ -11687,52 +11762,10 @@
     "224504602476",
     "224513826379",
     "224518582467",
-    "224520837124"
+    "224520837124",
+    "224521852267"
   ],
   "blogs": {
-    "2026-12-05": [
-      {
-        "label": "메르의 블로그",
-        "posts": [
-          {
-            "title": "일본 엔화가 요즘 왜 이럴까?",
-            "link": "https://blog.naver.com/ranto28/224504083345",
-            "category": "피드메이커4기(경제)"
-          },
-          {
-            "title": "미국 정부와 빅테크 8개사가 동시에 움직였다. 무슨 일이 일어났나?",
-            "link": "https://blog.naver.com/ranto28/224503424510",
-            "category": "피드메이커4기(경제)"
-          }
-        ],
-        "more": 0,
-        "home": "https://blog.naver.com/ranto28"
-      },
-      {
-        "label": "시장을 보는 눈 (홍춘욱)",
-        "posts": [
-          {
-            "title": "\"주가 하락하면 서울 집값도 떨어졌다… 이번엔?\" - 주간동아 칼럼(2026.11.3)",
-            "link": "https://blog.naver.com/hong8706/224504035021",
-            "category": "주택/토지시장"
-          }
-        ],
-        "more": 0,
-        "home": "https://blog.naver.com/hong8706"
-      },
-      {
-        "label": "이것 또한 지나가리라",
-        "posts": [
-          {
-            "title": "몇 개의 그래프들 - Spotify - 그래도 AI에 순방향일 서비스",
-            "link": "https://blog.naver.com/tosoha1/224504310783",
-            "category": "Investment"
-          }
-        ],
-        "more": 0,
-        "home": "https://blog.naver.com/tosoha1"
-      }
-    ],
     "2026-12-06": [
       {
         "label": "메르의 블로그",
@@ -12056,6 +12089,25 @@
         "more": 0,
         "home": "https://blog.naver.com/ranto28"
       }
+    ],
+    "2026-12-19": [
+      {
+        "label": "메르의 블로그",
+        "posts": [
+          {
+            "title": "치매에 획기적 치료법이?",
+            "link": "https://blog.naver.com/ranto28/224521316928",
+            "category": "건강/의학/맛집/일상/역사등"
+          },
+          {
+            "title": "이번주 국장에체크해야 할 한가지가 있다면? A/S",
+            "link": "https://blog.naver.com/ranto28/224521205606",
+            "category": "경제/주식/국제정세/사회"
+          }
+        ],
+        "more": 0,
+        "home": "https://blog.naver.com/ranto28"
+      }
     ]
   },
   "blogs_seen": [
@@ -12115,6 +12167,8 @@
     "https://blog.naver.com/ranto28/224518970200",
     "https://blog.naver.com/ranto28/224519716372",
     "https://blog.naver.com/ranto28/224520320234",
+    "https://blog.naver.com/ranto28/224521205606",
+    "https://blog.naver.com/ranto28/224521316928",
     "https://blog.naver.com/tosoha1/224496213240",
     "https://blog.naver.com/tosoha1/224504310783",
     "https://blog.naver.com/tosoha1/224505730160",
