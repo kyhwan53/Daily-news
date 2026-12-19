@@ -1332,7 +1332,8 @@
     "2026-12-16": [],
     "2026-12-17": [],
     "2026-12-18": [],
-    "2026-12-19": []
+    "2026-12-19": [],
+    "2026-12-20": []
   },
   "articles": {
     "2026-10-11": [
@@ -2859,6 +2860,32 @@
         "link": "https://www.theguardian.com/environment/2026/dec/18/10-year-plan-climate-environment-nature",
         "summary": "Plans on energy and low-carbon housing are welcome but there is little mention of net zero or nature Cutting energy bills, building low-carbon council houses, reducing train fares and helping North Sea workers find jobs in renewables: the g…"
       }
+    ],
+    "2026-12-20": [
+      {
+        "label": "BBC World",
+        "section": "top",
+        "guid": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo#1",
+        "title": "First Lady Melania Trump calls anti-Trump Republican's Epstein allegations 'lies'",
+        "link": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
+        "summary": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife."
+      },
+      {
+        "label": "Guardian Business",
+        "section": "business",
+        "guid": "https://www.theguardian.com/world/2026/dec/19/an-act-of-war-why-a-crypto-moguls-plan-for-a-private-caribbean-enclave-is-causing-outrage",
+        "title": "‘An act of war’: why a crypto mogul’s plan for a private Caribbean enclave is causing outrage",
+        "link": "https://www.theguardian.com/world/2026/dec/19/an-act-of-war-why-a-crypto-moguls-plan-for-a-private-caribbean-enclave-is-causing-outrage",
+        "summary": "Residents of Nevis say plans for a ‘Monaco-Dubai’, with its own criminal procedure and security, would create a ‘state within a state’ Palatial villas cascade down the mountainside to meet the ocean, each with its own pool and floor-to-ceil…"
+      },
+      {
+        "label": "NPR Climate",
+        "section": "environment",
+        "guid": "https://www.npr.org/2026/12/18/nx-s1-5823849/e15-cheaper-gasoline-ethanol-farm-bill",
+        "title": "Is cheaper gasoline on the way? Congress votes to make E15 legal year-round",
+        "link": "https://www.npr.org/2026/12/18/nx-s1-5823849/e15-cheaper-gasoline-ethanol-farm-bill",
+        "summary": "The provision that makes up part of the 2026 farm bill could slightly lower gasoline costs; it's also a boost for the agricultural sector."
+      }
     ]
   },
   "articles_used": [
@@ -2877,6 +2904,7 @@
     "https://www.bbc.co.uk/news/articles/c6qj5dl29zqro#0",
     "https://www.bbc.co.uk/news/articles/c6qxv55882z1o#0",
     "https://www.bbc.co.uk/news/articles/c6wy4rxn0141o#4",
+    "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo#1",
     "https://www.bbc.co.uk/news/articles/c6wy94d84533o#0",
     "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo#0",
     "https://www.bbc.co.uk/news/articles/c804wzp20ddvo#0",
@@ -2971,6 +2999,7 @@
     "https://www.npr.org/2026/12/10/g-s1-158613/russia-putin-end-of-year-news-conference",
     "https://www.npr.org/2026/12/16/g-s1-159548/up-first-newsletter-jesus-ochoa-alex-pretti-g20-russia-ukraine-howard-lutnick",
     "https://www.npr.org/2026/12/18/g-s1-160229/up-first-newsletter-epstein-bill-veto-luigi-mangione-jacky-liang-lutnick-testimony",
+    "https://www.npr.org/2026/12/18/nx-s1-5823849/e15-cheaper-gasoline-ethanol-farm-bill",
     "https://www.npr.org/sections/planet-money/2026/10/09/nx-s1-5995606/why-american-investors-love-european-defense-startups",
     "https://www.npr.org/sections/planet-money/2026/10/16/nx-s1-6001828/what-this-bankruptcy-says-about-ai-startups",
     "https://www.npr.org/sections/planet-money/2026/11/02/g-s1-151009/two-economists-studied-californias-billionaire-tax-they-reached-wildly-different-conclusions",
@@ -3040,6 +3069,7 @@
     "https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area",
     "https://www.theguardian.com/world/2026/dec/13/violence-chants-of-death-to-arabs-israeli-anti-government-protest",
     "https://www.theguardian.com/world/2026/dec/14/israel-new-government-approves-inquiry-into-7-october-2023-attacks",
+    "https://www.theguardian.com/world/2026/dec/19/an-act-of-war-why-a-crypto-moguls-plan-for-a-private-caribbean-enclave-is-causing-outrage",
     "https://www.theguardian.com/world/2026/nov/07/paraguay-ueno-bank-collapse-santiago-pena",
     "https://www.theguardian.com/world/2026/nov/10/french-police-raid-ritz-hotel-in-mohamed-al-fayed-sexual-abuse-investigation",
     "https://www.theguardian.com/world/2026/nov/17/how-ukraine-struck-kerch-bridge-symbol-vladimir-putin-rule",
@@ -4105,56 +4135,6 @@
     ]
   },
   "reports": {
-    "2026-12-06": [
-      {
-        "label": "밤사이 미국 시장",
-        "slot": "overnight",
-        "summary": [
-          "KOSPI는 2.1% 상승한 5,460.8p.",
-          ":美 11월 ADP 비농업고용(+7.6만건) 예상치 하회 불구 10Y 여전히 5.06%대 유지 가운데 증시 영향 제한",
-          ":Jensen Huang GTC 참석 및 정부 협력 필요성 강조.",
-          ":美 반도체 전반 단기 반등 따른 숨고르기(SOX 3일 간 12.6% 상승 후 -2.6%) 속 금융·헬스케어 순환매",
-          ":GOOGL(-2.8%), 170억$ 규모 Georgia DC 투자 발표."
-        ],
-        "date": "2026-12-03",
-        "guid": "naver:market:38388",
-        "title": "마켓레이더 - 미국 대비 아시아 선전, 외국인 5일 연속 KOSPI 순매수 (12월 3일)",
-        "link": "https://stock.naver.com/research/market/38388",
-        "by": "신한투자증권"
-      },
-      {
-        "label": "증권사 경제분석",
-        "slot": "",
-        "summary": [
-          "FOMC 직후 미국 CPI가 발표될 예정.",
-          "11월은 유가가 80$ 대에서 등락했던 만큼 유가 발 헤드라인 부담은 완화.",
-          "그러나 최근 미국 코어 CPI 쪽에서 상승 항목 수 확산이 나타나고 있음.",
-          "최근 엔/달러 환율이 다시 160엔대로 상승.",
-          "환율과 물가의 순환적 상방 압력에 대한 대응으로 금리 인상 템포를 높이고 있는 일본인 만큼 인플레이션의 추가 상방 압력이 심화되는지 여부가 BOJ 통화정책회의를 앞두고 영향력을 발휘할 수 있음."
-        ],
-        "date": "2026-12-04",
-        "guid": "naver:economy:14096",
-        "title": "Market Weekly Check ME up!",
-        "link": "https://stock.naver.com/research/economy/14096",
-        "by": "다올투자증권"
-      },
-      {
-        "label": "증권사 투자전략",
-        "slot": "",
-        "summary": [
-          "12월 FOMC 25bp 금리 인상은 이미 선 반영, 27년 스탠스가 더 중요",
-          "다음 주 12월 9일 FOMC는 25bp 금리 인상이 유력하다.",
-          "연준의 50bp 인상 우려는 쇼크 재료가 될 수 있으나, 그럴 가능성은 제한적이라 판단된다.",
-          "따라서, 다음 주 연준의 25bp 인상은 불확실성 해소로 작용할 가능성이 크고 금리 인상 자체보다 더 중요한 것은 27년 점도표와 스탠스이다.",
-          "9월 연준 점도표는 내년 말 4.375%로 타게팅되고 있으나, 시장은 이미 4.875%로 연준보다 2회 정도 더 인상할 수 있다고 가정하고 있어 점도표의 상향 조정 가능성이 부각될 전망이다."
-        ],
-        "date": "2026-12-04",
-        "guid": "naver:invest:41053",
-        "title": "[IBKS Market Comment] 다음 주 FOMC는 경계, 11월 물가는 기대",
-        "link": "https://stock.naver.com/research/invest/41053",
-        "by": "IBK투자증권"
-      }
-    ],
     "2026-12-07": [
       {
         "label": "밤사이 미국 시장",
@@ -4869,6 +4849,42 @@
         "link": "https://stock.naver.com/research/invest/41179",
         "by": "IBK투자증권"
       }
+    ],
+    "2026-12-20": [
+      {
+        "key": "nv_economy",
+        "label": "증권사 경제분석",
+        "slot": "",
+        "summary": [
+          "ECB, 재융자금리(정책금리) 2.90%로 25bp 인상.",
+          "예금금리(2.75%)와 한계대출금리(3.15%)도 마찬가지로 인상.",
+          "ECB는 에너지 충격이 예상보다 오래 이어지며 단기 물가 상승 압력이 커지고 있어, 높은 에너지 가격이 여타 품목 물가로 전이되는 것을 억제할 필요가 있다고 설명",
+          "올해 경제 성장률 전망치(경제 성장률: 0.9% → 1.1%)와 물가 상승률 전망치 소폭 조정(HICP: 3.0% → 3.1%, Core HICP: 2.5% → 2.4%).",
+          "내년 성장률 전망치(1.4%)는 유지했으나, 물가 상승률 전망치는 큰 폭 상향 조정(HICP: 2.5% → 3.1%, Core HICP: 2.6% → 2.8%)."
+        ],
+        "date": "2026-12-18",
+        "guid": "naver:economy:14151",
+        "title": "ECB, Terminal Rate 도달",
+        "link": "https://stock.naver.com/research/economy/14151",
+        "by": "한화투자증권"
+      },
+      {
+        "key": "nv_invest",
+        "label": "증권사 투자전략",
+        "slot": "",
+        "summary": [
+          "달러화는 주요국 통화 대비 큰 폭 상승 마감.",
+          "미국 11월 핵심 소매판매가 예상치를 상회하고 4분기 성장률 전망치도 상향 조정되면서 견조한 경기 여건과 연준의 추가 긴축 기대가 달러 강세를 뒷받침.",
+          "여기에 기술주 중심의 뉴욕증시 반등으로 미국 자산에 대한 투자 수요가 확대되면서 달러 매수세 강화.",
+          "반면 유로존과 영국의 경제지표 부진으로 주요국의 추가 긴축 기대가 약화되면서 미국과의 통화정책 차별화 부각.",
+          "이에 달러인덱스는 21개월만의 최고치를 기록하고 달러-엔 환율도 162엔을 상회했으나, 단기 급등에 따른 차익실현 경계감도 지속."
+        ],
+        "date": "2026-12-17",
+        "guid": "naver:invest:41180",
+        "title": "12/17 달러, 견조한 지표 속 강세",
+        "link": "https://stock.naver.com/research/invest/41180",
+        "by": "키움증권"
+      }
     ]
   },
   "reports_used": [
@@ -4944,6 +4960,7 @@
     "naver:economy:14145",
     "naver:economy:14147",
     "naver:economy:14149",
+    "naver:economy:14151",
     "naver:invest:40559",
     "naver:invest:40569",
     "naver:invest:40571",
@@ -5000,6 +5017,7 @@
     "naver:invest:41157",
     "naver:invest:41158",
     "naver:invest:41179",
+    "naver:invest:41180",
     "naver:market:38041",
     "naver:market:38056",
     "naver:market:38069",
@@ -5045,7 +5063,6 @@
     "naver:market:38565"
   ],
   "sent": [
-    "2026-12-06",
     "2026-12-07",
     "2026-12-08",
     "2026-12-09",
@@ -5058,33 +5075,10 @@
     "2026-12-16",
     "2026-12-17",
     "2026-12-18",
-    "2026-12-19"
+    "2026-12-19",
+    "2026-12-20"
   ],
   "markets_history": {
-    "2026-11-29": {
-      "KOSPI": "4,915.68",
-      "KOSDAQ": "708.99",
-      "KR 3Y": "3.69%",
-      "US 2Y": "4.69%",
-      "US 10Y": "4.94%",
-      "US 30Y": "5.33%",
-      "10Y-2Y spread": "+25bp",
-      "USD/KRW": "1,334.9",
-      "USD/JPY": "159.54",
-      "USD/EUR": "0.9127",
-      "S&P 500": "7,297.49",
-      "나스닥": "24,129.50",
-      "다우": "50,774.94",
-      "유로스톡스 50": "6,089.20",
-      "니케이 225": "58,711.11",
-      "상해종합": "3,606.49",
-      "항셍": "22,694.77",
-      "WTI": "$83.08",
-      "브렌트유": "$95.44",
-      "금": "$3,639.60",
-      "구리 (경기 선행)": "$5.5170",
-      "VIX (공포 지수)": "23.81"
-    },
     "2026-11-30": {
       "KOSPI": "4,915.68",
       "KOSDAQ": "708.99",
@@ -5546,6 +5540,27 @@
       "항셍": "22,006.64",
       "브렌트유": "$90.40",
       "VIX (공포 지수)": "17.49"
+    },
+    "2026-12-20": {
+      "KOSPI": "5,150.48",
+      "KOSDAQ": "746.92",
+      "KR 3Y": "3.56%",
+      "US 2Y": "4.82%",
+      "US 10Y": "4.99%",
+      "US 30Y": "5.38%",
+      "10Y-2Y spread": "+16bp",
+      "USD/KRW": "1,345.0",
+      "USD/JPY": "161.50",
+      "USD/EUR": "0.9342",
+      "S&P 500": "7,301.33",
+      "나스닥": "24,888.18",
+      "다우": "49,574.63",
+      "유로스톡스 50": "6,120.59",
+      "니케이 225": "60,482.35",
+      "상해종합": "3,619.74",
+      "항셍": "22,006.64",
+      "브렌트유": "$90.02",
+      "VIX (공포 지수)": "17.39"
     }
   },
   "estate": {
@@ -9695,6 +9710,24 @@
         "link": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
         "source": "CNBC"
       }
+    ],
+    "2026-12-20": [
+      {
+        "en": "boost",
+        "ko": "끌어올리다; 활성화",
+        "sentence": "The provision that makes up part of the 2026 farm bill could slightly lower gasoline costs; it's also a boost for the agricultural sector.",
+        "match": "boost",
+        "link": "https://www.npr.org/2026/12/18/nx-s1-5823849/e15-cheaper-gasoline-ethanol-farm-bill",
+        "source": "NPR Climate"
+      },
+      {
+        "en": "lay off",
+        "ko": "해고하다 (구조조정)",
+        "sentence": "Guggenheim museum lays off dozens in New York, days after opening $1bn Abu Dhabi outpost.",
+        "match": "lays off",
+        "link": "https://www.theguardian.com/culture/2026/dec/18/guggenheim-museum-new-york-layoffs",
+        "source": "Guardian Business"
+      }
     ]
   },
   "plant": {
@@ -10032,6 +10065,22 @@
         "title": "플랜트 기계설계 : 공동현상 (4) (토마의 공동계수, 토마의 캐비테이션 계수)",
         "link": "https://blog.naver.com/palmarius/222637430677",
         "summary": "■ 토마의 공동계수, 토마의 캐비테이션 계수(Thoma's Cavitation Parameter, σ) 토마의 공동계수는 NPSH를 직접 계산하는데 활용된다. 단흡입 펌프와 양흡입 펌프에 대해서 비속도에 대한 토마 공동계수의 구체적인 수치가 알려져 있다."
+      }
+    ],
+    "2026-12-20": [
+      {
+        "kind": "새 글",
+        "label": "배관기술",
+        "title": "배관 앵커와 신축 AutoCAD 파일 8개 공유(DWG) Pipe Anchor and Expansion Loop :: 소구경 앵커, 대구경 앵커",
+        "link": "https://blog.naver.com/palmarius/224523203777",
+        "summary": "이 포스팅은 배관 앵커와 신축 AutoCAD 파일 8개(DWG 8개)를 공유하는 글이다. 프리 라이브러리로 공개된 CAD 자료 가운데 골라 한국어 이름과 짧은 설명을 붙였다."
+      },
+      {
+        "kind": "이어 읽기",
+        "label": "플랜트공학",
+        "title": "5. 방사선 발생 장치와 측정(방사선 발생 장치, 엑스선 발생 장치, 입자가속기, 방사선 검출기)",
+        "link": "https://blog.naver.com/palmarius/222657614100",
+        "summary": "엑스선 발생 장치는 의료(일반진단, 치과 등), 산업 등 다양한 분야에서 활용 ② 전기 전자 제어부(관 전압 및 관전류 조정)"
       }
     ]
   },
@@ -11719,6 +11768,10 @@
     "224521844168": [
       "배관기술",
       "배관 행거 및 서포트 AutoCAD 파일 8종 공유(DWG) Pipe Hanger and Support :: 클레비스, 트래피즈, 지지 간격표, U볼트"
+    ],
+    "224523203777": [
+      "배관기술",
+      "배관 앵커와 신축 AutoCAD 파일 8개 공유(DWG) Pipe Anchor and Expansion Loop :: 소구경 앵커, 대구경 앵커"
     ]
   },
   "plant_seen": [
@@ -11738,6 +11791,7 @@
     "222656526206",
     "222656991943",
     "222657390835",
+    "222657614100",
     "222705637126",
     "222706083121",
     "222706686590",
@@ -11763,28 +11817,10 @@
     "224513826379",
     "224518582467",
     "224520837124",
-    "224521852267"
+    "224521852267",
+    "224523203777"
   ],
   "blogs": {
-    "2026-12-06": [
-      {
-        "label": "메르의 블로그",
-        "posts": [
-          {
-            "title": "아파트 관리비의 숨겨진 폭탄, 지하주차장 (feat 아파트 이야기 7)",
-            "link": "https://blog.naver.com/ranto28/224505110422",
-            "category": "피드메이커4기(경제)"
-          },
-          {
-            "title": "일론 머스크의 뇌 임플란트, 뉴럴링크 근황",
-            "link": "https://blog.naver.com/ranto28/224504751534",
-            "category": "건강/의학/맛집/일상/역사등"
-          }
-        ],
-        "more": 0,
-        "home": "https://blog.naver.com/ranto28"
-      }
-    ],
     "2026-12-07": [
       {
         "label": "메르의 블로그",
@@ -12108,6 +12144,25 @@
         "more": 0,
         "home": "https://blog.naver.com/ranto28"
       }
+    ],
+    "2026-12-20": [
+      {
+        "label": "메르의 블로그",
+        "posts": [
+          {
+            "title": "주절주절...자본주의와 감자탕 이야기",
+            "link": "https://blog.naver.com/ranto28/224523135039",
+            "category": "주절주절"
+          },
+          {
+            "title": "옛날 망한회사 이야기 (feat 엔비디아, IBM, 코어위브, 아이텔)",
+            "link": "https://blog.naver.com/ranto28/224522492334",
+            "category": "피드메이커4기(경제)"
+          }
+        ],
+        "more": 0,
+        "home": "https://blog.naver.com/ranto28"
+      }
     ]
   },
   "blogs_seen": [
@@ -12169,6 +12224,8 @@
     "https://blog.naver.com/ranto28/224520320234",
     "https://blog.naver.com/ranto28/224521205606",
     "https://blog.naver.com/ranto28/224521316928",
+    "https://blog.naver.com/ranto28/224522492334",
+    "https://blog.naver.com/ranto28/224523135039",
     "https://blog.naver.com/tosoha1/224496213240",
     "https://blog.naver.com/tosoha1/224504310783",
     "https://blog.naver.com/tosoha1/224505730160",
