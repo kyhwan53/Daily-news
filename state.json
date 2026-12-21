@@ -1334,7 +1334,8 @@
     "2026-12-18": [],
     "2026-12-19": [],
     "2026-12-20": [],
-    "2026-12-21": []
+    "2026-12-21": [],
+    "2026-12-22": []
   },
   "articles": {
     "2026-10-11": [
@@ -2913,6 +2914,32 @@
         "link": "https://www.theguardian.com/environment/2026/dec/20/ev-electric-cars-ditching-petrol-improved-finances-save-money",
         "summary": "Drivers say lower charging prices have eased cost of living pressure, but the UK government may still slash ZEV target “We don’t pay road tax, we don’t pay certain congestion charges and we also got the electric vehicle grant which took mon…"
       }
+    ],
+    "2026-12-22": [
+      {
+        "label": "BBC World",
+        "section": "top",
+        "guid": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo#0",
+        "title": "Four Seasons singer Frankie Valli dies aged 92",
+        "link": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
+        "summary": "The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You."
+      },
+      {
+        "label": "BBC Business",
+        "section": "business",
+        "guid": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o#0",
+        "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+        "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+        "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals."
+      },
+      {
+        "label": "Guardian Environment",
+        "section": "environment",
+        "guid": "https://www.theguardian.com/environment/2026/dec/21/sheldon-whitehouse-senate-baaja-climate",
+        "title": "He was a climate change warrior in the Senate. Then he championed Trump’s permitting law",
+        "link": "https://www.theguardian.com/environment/2026/dec/21/sheldon-whitehouse-senate-baaja-climate",
+        "summary": "Sheldon Whitehouse was a trusted voice on climate issues, until he championed a bill advocates see as a betrayal Last month Sheldon Whitehouse, a patrician Rhode Island Democrat who has long been heralded as a climate change champion, spoke…"
+      }
     ]
   },
   "articles_used": [
@@ -2920,6 +2947,7 @@
     "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo#0",
     "https://www.bbc.co.uk/news/articles/c3dxw10rjn9no#1",
     "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo#0",
+    "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo#0",
     "https://www.bbc.co.uk/news/articles/c50meerl8xp1o#1",
     "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o#0",
     "https://www.bbc.co.uk/news/articles/c6742m39xgzxo#1",
@@ -2942,6 +2970,7 @@
     "https://www.bbc.co.uk/news/articles/ckd71ypy9e8eo#0",
     "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o#0",
     "https://www.bbc.co.uk/news/articles/ckpdw4d0z2dwo#1",
+    "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o#0",
     "https://www.bbc.co.uk/news/articles/ckr5g8edl94eo#0",
     "https://www.bbc.co.uk/news/articles/ckregdgnl0xpo#0",
     "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo#0",
@@ -3053,6 +3082,7 @@
     "https://www.theguardian.com/environment/2026/dec/12/bee-killing-pesticides-uk-being-approved-wildlife-trusts",
     "https://www.theguardian.com/environment/2026/dec/18/10-year-plan-climate-environment-nature",
     "https://www.theguardian.com/environment/2026/dec/20/ev-electric-cars-ditching-petrol-improved-finances-save-money",
+    "https://www.theguardian.com/environment/2026/dec/21/sheldon-whitehouse-senate-baaja-climate",
     "https://www.theguardian.com/environment/2026/nov/06/uk-dairy-farmers-face-squeeze-as-milk-processor-cuts-prices",
     "https://www.theguardian.com/environment/2026/nov/10/leadbeaters-possum-victoria-endangered-species-australia-wildlife-conservation-haining-farm",
     "https://www.theguardian.com/environment/2026/nov/15/el-nino-cop31-turkey-climate",
@@ -3147,14 +3177,6 @@
         "previous": "5.0%"
       },
       {
-        "title": "Foreign Direct Investment ytd/y",
-        "country": "CNY",
-        "date": "2026-12-21T02:02:00-05:00",
-        "impact": "Low",
-        "forecast": "",
-        "previous": "-2.4%"
-      },
-      {
         "title": "German Buba Monthly Report",
         "country": "EUR",
         "date": "2026-12-21T06:00:00-05:00",
@@ -3187,6 +3209,14 @@
         "previous": ""
       },
       {
+        "title": "BOJ Core CPI y/y",
+        "country": "JPY",
+        "date": "2026-12-22T00:00:00-05:00",
+        "impact": "Low",
+        "forecast": "",
+        "previous": "2.3%"
+      },
+      {
         "title": "Current Account",
         "country": "GBP",
         "date": "2026-12-22T02:00:00-05:00",
@@ -3217,6 +3247,14 @@
         "impact": "Low",
         "forecast": "0.4%",
         "previous": "0.4%"
+      },
+      {
+        "title": "Foreign Direct Investment ytd/y",
+        "country": "CNY",
+        "date": "2026-12-22T02:02:00-05:00",
+        "impact": "Low",
+        "forecast": "",
+        "previous": "-2.4%"
       },
       {
         "title": "ADP Weekly Employment Change",
@@ -3509,52 +3547,6 @@
     ]
   },
   "reports": {
-    "2026-12-08": [
-      {
-        "label": "밤사이 미국 시장",
-        "slot": "overnight",
-        "summary": [
-          "지난주는 미 장기금리 급등과 암호자산 붕괴가 맞물리며 AI 대형주에서 산업재·신흥국으로 자금이 이동한 한 주였습니다.",
-          "지수 자체는 보합권에 머물렀으나 내부에서는 뚜렷한 로테이션이 진행됐습니다.",
-          "[이번 주 키워드: 금리 급등 · AI 리더십 균열 · 비트코인 디레버리징]"
-        ],
-        "date": "2026-12-07",
-        "guid": "naver:market:38426",
-        "title": "유안타 AI 미국 주식시장 주간 시황 (26.12.07)",
-        "link": "https://stock.naver.com/research/market/38426",
-        "by": "유안타증권"
-      },
-      {
-        "label": "증권사 경제분석",
-        "slot": "",
-        "summary": [
-          "11월 미국 비농업부문 고용은 전월대비 0.6만 명 감소하면서 예상치(+9.0만 명, Bloomberg 기준) 하회.",
-          "9월과 10월 고용도 하향 조정.",
-          "실업률은 4.0%로 전월대비 0.1%p 하락, 경제활동참가율도 61.8%로 0.1%p 하락.",
-          "풀타임 취업자가 4개월 연속으로 늘어난 반면, 실업자는 2개월 연속 감소.",
-          "시간당 평균임금은 전월대비 0.2%(전년동월대비 3.0%) 상승."
-        ],
-        "date": "2026-12-07",
-        "guid": "naver:economy:14112",
-        "title": "11월 미국 고용: 회복을 논하기에는 이르다",
-        "link": "https://stock.naver.com/research/economy/14112",
-        "by": "한화투자증권"
-      },
-      {
-        "label": "증권사 투자전략",
-        "slot": "",
-        "summary": [
-          "금주 증시는 AI 투자심리 회복에도 금리·엔비디아 중국 칩 밀반출 논란으로 상승폭 제한",
-          "차주는 FOMC 금리 결정과 CPI, 브로드컴·어도비 실적을 확인하는 가운데 연방정부 임시예산 시한 등으로 변동성 확대 전망",
-          "AI 데이터센터발 전력 수요 확대와 송전망 인허가 개혁법 서명으로 본격화되는 전력망 투자 사이클에 주목해, 송배전·전력기기·엔지니어링 기업에 분산 투자하는 ETF 'GRID' 소개"
-        ],
-        "date": "2026-12-07",
-        "guid": "naver:invest:41065",
-        "title": "키움 글로벌 키차트(12월 1주)",
-        "link": "https://stock.naver.com/research/invest/41065",
-        "by": "키움증권"
-      }
-    ],
     "2026-12-09": [
       {
         "key": "nv_us_close",
@@ -4262,6 +4254,55 @@
         "link": "https://www.bok.or.kr/portal/bbs/P0002353/view.do?nttId=11067966&menuNo=200433",
         "by": ""
       }
+    ],
+    "2026-12-22": [
+      {
+        "key": "nv_us_close",
+        "label": "미국 시황 리포트",
+        "slot": "overnight",
+        "summary": [
+          "지난 주는 오라클 실적을 방아쇠로 AI·반도체 대형주가 지수를 끌어올린 가운데 금리는 오히려 상승하며, 테크로 쏠린 좁은 폭의 리스크온 장세였습니다.",
+          "나스닥이 +5.51% 급등한 반면 소재·헬스케어·한국 증시는 소외되며 시장 내부의 격차가 뚜렷하게 벌어진 한 주였습니다.",
+          "[이번 주 키워드: AI 실적 랠리 · 금리 상승 속 테크 쏠림 · PCE]"
+        ],
+        "date": "2026-12-21",
+        "guid": "naver:market:38581",
+        "title": "유안타 AI 미국 주식시장 주간 시황 (26.12.21)",
+        "link": "https://stock.naver.com/research/market/38581",
+        "by": "유안타증권"
+      },
+      {
+        "key": "nv_economy",
+        "label": "증권사 경제분석",
+        "slot": "",
+        "summary": [
+          "연준을 비롯한 주요 중앙은행의 금리 인상 사이클이 예상보다 길어지고 있다.",
+          "11월 수입물가는 전월 대비 하락(-0.4%)할 것으로 예상되었지만 전월 대비 0.8% 상승했다.",
+          "여타 선진국 중앙은행의 상황도 유사하다.",
+          "일본은행 역시 내년 1분기 추가 금리 인상을 단행할 것으로 보인다.",
+          "이처럼 해소되지 못한 인플레이션 리스크 등으로 주요 중앙은행의 금리 인상 사이클은 당분간 지속될 가능성이 높아졌다."
+        ],
+        "date": "2026-12-21",
+        "guid": "naver:economy:14156",
+        "title": "19년 연준 피벗 사례가 재연될 수 있다",
+        "link": "https://stock.naver.com/research/economy/14156",
+        "by": "iM증권"
+      },
+      {
+        "key": "nv_invest",
+        "label": "증권사 투자전략",
+        "slot": "",
+        "summary": [
+          "금주 증시는 근원 PPI 상회 등 긴축 경계에도 美中 반도체 협력 합의와 마이크론-애플 계약에 반도체 ETF 중심 반등",
+          "차주는 美 11월 PCE·3분기 GDP로 연준 1월 인상 여부를 가늠하는 가운데 연휴 거래 감소로 변동성 확대 전망",
+          "겨울철 경유 수급 부담과 중동발 석유제품 공급 불확실성에 따른 정제마진 개선에 주목해, 글로벌 주요 정유사에 투자하는 ETF 'CRAK' 소개"
+        ],
+        "date": "2026-12-21",
+        "guid": "naver:invest:41198",
+        "title": "키움 글로벌 키차트(12월 3주)",
+        "link": "https://stock.naver.com/research/invest/41198",
+        "by": "키움증권"
+      }
     ]
   },
   "reports_used": [
@@ -4340,6 +4381,7 @@
     "naver:economy:14149",
     "naver:economy:14150",
     "naver:economy:14151",
+    "naver:economy:14156",
     "naver:invest:40559",
     "naver:invest:40569",
     "naver:invest:40571",
@@ -4398,6 +4440,7 @@
     "naver:invest:41179",
     "naver:invest:41180",
     "naver:invest:41193",
+    "naver:invest:41198",
     "naver:market:38041",
     "naver:market:38056",
     "naver:market:38069",
@@ -4440,10 +4483,10 @@
     "naver:market:38519",
     "naver:market:38533",
     "naver:market:38546",
-    "naver:market:38565"
+    "naver:market:38565",
+    "naver:market:38581"
   ],
   "sent": [
-    "2026-12-08",
     "2026-12-09",
     "2026-12-10",
     "2026-12-11",
@@ -4456,33 +4499,10 @@
     "2026-12-18",
     "2026-12-19",
     "2026-12-20",
-    "2026-12-21"
+    "2026-12-21",
+    "2026-12-22"
   ],
   "markets_history": {
-    "2026-12-01": {
-      "KOSPI": "5,221.17",
-      "KOSDAQ": "736.55",
-      "KR 3Y": "3.67%",
-      "US 2Y": "4.69%",
-      "US 10Y": "4.94%",
-      "US 30Y": "5.33%",
-      "10Y-2Y spread": "+25bp",
-      "USD/KRW": "1,330.9",
-      "USD/JPY": "159.64",
-      "USD/EUR": "0.9179",
-      "S&P 500": "7,344.48",
-      "나스닥": "24,479.21",
-      "다우": "50,822.90",
-      "유로스톡스 50": "6,092.09",
-      "니케이 225": "60,070.75",
-      "상해종합": "3,674.49",
-      "항셍": "22,902.43",
-      "WTI": "$82.72",
-      "브렌트유": "$95.62",
-      "금": "$3,626.20",
-      "구리 (경기 선행)": "$5.4715",
-      "VIX (공포 지수)": "21.68"
-    },
     "2026-12-02": {
       "KOSPI": "5,284.58",
       "KOSDAQ": "731.72",
@@ -4938,6 +4958,27 @@
       "항셍": "22,006.64",
       "브렌트유": "$90.02",
       "VIX (공포 지수)": "17.39"
+    },
+    "2026-12-22": {
+      "KOSPI": "5,290.34",
+      "KOSDAQ": "759.19",
+      "KR 3Y": "3.52%",
+      "US 2Y": "4.86%",
+      "US 10Y": "5.02%",
+      "US 30Y": "5.40%",
+      "10Y-2Y spread": "+16bp",
+      "USD/KRW": "1,333.3",
+      "USD/JPY": "161.62",
+      "USD/EUR": "0.9340",
+      "S&P 500": "7,349.09",
+      "나스닥": "25,017.28",
+      "다우": "49,799.24",
+      "유로스톡스 50": "6,160.26",
+      "니케이 225": "61,438.76",
+      "상해종합": "3,624.26",
+      "항셍": "22,214.80",
+      "브렌트유": "$90.62",
+      "VIX (공포 지수)": "17.01"
     }
   },
   "estate": {
@@ -9123,6 +9164,24 @@
         "link": "https://www.theguardian.com/business/2026/dec/19/ai-workers-job-replacement",
         "source": "Guardian Business"
       }
+    ],
+    "2026-12-22": [
+      {
+        "en": "come into force",
+        "ko": "(법·규정이) 발효되다",
+        "sentence": "A blanket 10% tariff on EV imports and exports in each other’s territories was due to come into force on 1 January as part of the original Brexit trade and cooperation agreement in 2020.",
+        "match": "come into force",
+        "link": "https://www.theguardian.com/business/2026/dec/21/eu-uk-suspend-tariffs-ev-exports-car-industry-brexit",
+        "source": "Guardian Business"
+      },
+      {
+        "en": "slump",
+        "ko": "급락하다, 부진; 불황",
+        "sentence": "China's investment slump continued in November, with key economic indicators faring worse than expected in the world's second largest economy.",
+        "match": "slump",
+        "link": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html",
+        "source": "CNBC Economy"
+      }
     ]
   },
   "plant": {
@@ -9492,6 +9551,22 @@
         "title": "플랜트 배관재료 : 금속재료의 구조와 특성 (1) (화학 결합, 원자 결합, 금속 결합, 결정, 결정구조, 7가지 결정계, 14가지 결정 격자, 단위정, 격자점)",
         "link": "https://blog.naver.com/palmarius/222617416985",
         "summary": "산업분야에서 사용되는 대부분의 공학 재료는 원자가 규칙적이고, 반복적인 방식으로 배열된 결정질 구조를 갖는다. 결정 구조의 가장 근본적인 원자단위 결합과 구조부터 구조를 구성하는 원자의 위치, 결정 방향 그리고 결정면을 표현하는 방법에 대해 알아보자."
+      }
+    ],
+    "2026-12-22": [
+      {
+        "kind": "새 글",
+        "label": "배관기술",
+        "title": "매설 배관과 벽 관통 AutoCAD 파일 13개 공유(DWG) Buried Pipe and Wall Penetration :: 급수관 트렌치 되메우기, 밸브 박스 | 토목시공",
+        "link": "https://blog.naver.com/palmarius/224525745593",
+        "summary": "이 포스팅은 매설 배관과 벽 관통 AutoCAD 파일 13개(DWG 13개)를 첨부하였다. 해외 오픈 소스 또는 free 라이브러리로 공개된 CAD 자료 가운데 유용한 자료만 골라 짧은 설명을 붙였다."
+      },
+      {
+        "kind": "이어 읽기",
+        "label": "유체역학 온앤오프",
+        "title": "유체의 성질 :: 유체역학의 정의, 유체의 정의와 상태, 유체의 분류",
+        "link": "https://blog.naver.com/palmarius/224120839106",
+        "summary": "유체역학의 정의, 유체의 정의와 상태, 유체의 분류 유체역학(Fluid Mechanics)은 유체의 정적·동적 거동과 유체와 경계면 사이의 상호작용을 다루는 역학의 한 분야이다. 여기서 유체(fluid)라 하면, 전단응력(shear stress)이 작용할 때 저항하지 못하고 연속적으로 변형되는 물질이다."
       }
     ]
   },
@@ -11183,6 +11258,10 @@
     "224523203777": [
       "배관기술",
       "배관 앵커와 신축 AutoCAD 파일 8개 공유(DWG) Pipe Anchor and Expansion Loop :: 소구경 앵커, 대구경 앵커"
+    ],
+    "224525745593": [
+      "배관기술",
+      "매설 배관과 벽 관통 AutoCAD 파일 13개 공유(DWG) Buried Pipe and Wall Penetration :: 급수관 트렌치 되메우기, 밸브 박스 | 토목시공"
     ]
   },
   "plant_seen": [
@@ -11213,6 +11292,7 @@
     "223867117043",
     "223867806221",
     "223868310883",
+    "224120839106",
     "224259949147",
     "224260891930",
     "224325868962",
@@ -11231,28 +11311,10 @@
     "224520837124",
     "224521844168",
     "224521852267",
-    "224523203777"
+    "224523203777",
+    "224525745593"
   ],
   "blogs": {
-    "2026-12-08": [
-      {
-        "label": "메르의 블로그",
-        "posts": [
-          {
-            "title": "SK하이닉스가 미국 공장을 포기한 비밀 (feat 삼성전자)",
-            "link": "https://blog.naver.com/ranto28/224507167574",
-            "category": "경제/주식/국제정세/사회"
-          },
-          {
-            "title": "오픈AI에 무슨 일이 생긴 걸까?",
-            "link": "https://blog.naver.com/ranto28/224506722778",
-            "category": "피드메이커4기(경제)"
-          }
-        ],
-        "more": 0,
-        "home": "https://blog.naver.com/ranto28"
-      }
-    ],
     "2026-12-09": [
       {
         "label": "메르의 블로그",
@@ -11564,6 +11626,49 @@
         "more": 0,
         "home": "https://blog.naver.com/tosoha1"
       }
+    ],
+    "2026-12-22": [
+      {
+        "label": "메르의 블로그",
+        "posts": [
+          {
+            "title": "한국이 미국에 보내는 100억달러는 어디로 갈까? (feat. AI 발전소)",
+            "link": "https://blog.naver.com/ranto28/224525257502",
+            "category": "경제/주식/국제정세/사회"
+          },
+          {
+            "title": "팥죽 이야기 (feat. 소금과 설탕, 그리고 대방어)",
+            "link": "https://blog.naver.com/ranto28/224523643155",
+            "category": "건강/의학/맛집/일상/역사등"
+          }
+        ],
+        "more": 0,
+        "home": "https://blog.naver.com/ranto28"
+      },
+      {
+        "label": "시장을 보는 눈 (홍춘욱)",
+        "posts": [
+          {
+            "title": "공식 단톡방,  ‘홍박사의 작은부자 챌린지톡’을 오픈했습니다 - 365일 언제나 무료 입니다!",
+            "link": "https://blog.naver.com/hong8706/224525000217",
+            "category": "공지글 모음"
+          }
+        ],
+        "more": 0,
+        "home": "https://blog.naver.com/hong8706"
+      },
+      {
+        "label": "AI와 성장하는 법 (천영록)",
+        "posts": [
+          {
+            "title": "수백 명의 인터뷰를 하루 만에 진행하는 AI 활용 방법",
+            "link": "https://blog.naver.com/juliuschun/224525389734",
+            "category": "AI 시대의 무형자산"
+          }
+        ],
+        "more": 0,
+        "home": "https://blog.naver.com/juliuschun"
+      }
     ]
   },
   "blogs_seen": [
@@ -11577,9 +11682,11 @@
     "https://blog.naver.com/hong8706/224504035021",
     "https://blog.naver.com/hong8706/224506273243",
     "https://blog.naver.com/hong8706/224509582639",
+    "https://blog.naver.com/hong8706/224525000217",
     "https://blog.naver.com/juliuschun/224495014287",
     "https://blog.naver.com/juliuschun/224496732062",
     "https://blog.naver.com/juliuschun/224502309013",
+    "https://blog.naver.com/juliuschun/224525389734",
     "https://blog.naver.com/ranto28/224494575952",
     "https://blog.naver.com/ranto28/224495421625",
     "https://blog.naver.com/ranto28/224495442492",
@@ -11628,7 +11735,9 @@
     "https://blog.naver.com/ranto28/224522492334",
     "https://blog.naver.com/ranto28/224522621936",
     "https://blog.naver.com/ranto28/224523135039",
+    "https://blog.naver.com/ranto28/224523643155",
     "https://blog.naver.com/ranto28/224524012665",
+    "https://blog.naver.com/ranto28/224525257502",
     "https://blog.naver.com/tosoha1/224496213240",
     "https://blog.naver.com/tosoha1/224504310783",
     "https://blog.naver.com/tosoha1/224505730160",
