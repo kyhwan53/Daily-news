@@ -1335,7 +1335,8 @@
     "2026-12-19": [],
     "2026-12-20": [],
     "2026-12-21": [],
-    "2026-12-22": []
+    "2026-12-22": [],
+    "2026-12-23": []
   },
   "articles": {
     "2026-10-11": [
@@ -2940,6 +2941,32 @@
         "link": "https://www.theguardian.com/environment/2026/dec/21/sheldon-whitehouse-senate-baaja-climate",
         "summary": "Sheldon Whitehouse was a trusted voice on climate issues, until he championed a bill advocates see as a betrayal Last month Sheldon Whitehouse, a patrician Rhode Island Democrat who has long been heralded as a climate change champion, spoke…"
       }
+    ],
+    "2026-12-23": [
+      {
+        "label": "Guardian World",
+        "section": "top",
+        "guid": "https://www.theguardian.com/us-news/2026/dec/22/trump-red-cross-headquarters-sale",
+        "title": "Trump says cut-price deal to sell American Red Cross HQ will expand White House",
+        "link": "https://www.theguardian.com/us-news/2026/dec/22/trump-red-cross-headquarters-sale",
+        "summary": "Humanitarian body seeks meeting over government’s planned sale of site to post-presidential library foundation Donald Trump has confirmed his administration had agreed to sell the American Red Cross headquarters in Washington DC to the foun…"
+      },
+      {
+        "label": "Guardian Business",
+        "section": "business",
+        "guid": "https://www.theguardian.com/us-news/2026/dec/21/spacex-elon-musk-trump-accounts-share-donation",
+        "title": "Elon Musk and SpaceX donate shares worth billions to ‘Trump accounts’ for children",
+        "link": "https://www.theguardian.com/us-news/2026/dec/21/spacex-elon-musk-trump-accounts-share-donation",
+        "summary": "Trump praises Musk, who pledged to match shares for child investment accounts, as ‘very spectacular’ Elon Musk and SpaceX have donated billions of dollars’ worth of shares in the rocket and satellite giant to “ Trump accounts ” for US child…"
+      },
+      {
+        "label": "BBC Science & Environment",
+        "section": "environment",
+        "guid": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o#0",
+        "title": "Severe weather threatens busy US holiday travel",
+        "link": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss",
+        "summary": "Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas."
+      }
     ]
   },
   "articles_used": [
@@ -3004,6 +3031,7 @@
     "https://www.bbc.co.uk/news/articles/cr894gjz0j0yo#0",
     "https://www.bbc.co.uk/news/articles/cr93z1e87e0do#2",
     "https://www.bbc.co.uk/news/articles/cre3dj5n7dpwo#0",
+    "https://www.bbc.co.uk/news/articles/crn88j3z3w00o#0",
     "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo#0",
     "https://www.bbc.co.uk/news/articles/cw1mdlv0k2r4o#1",
     "https://www.bbc.co.uk/news/articles/cw987343352go#0",
@@ -3117,6 +3145,8 @@
     "https://www.theguardian.com/technology/live/2026/nov/13/microsoft-outage-down-today-live-update-outlook-teams-365-when-fixed-latest-status-cause-news",
     "https://www.theguardian.com/uk-news/2026/dec/05/seized-russia-tanker-oil-spill-threat-uk-coast-dorset",
     "https://www.theguardian.com/us-news/2026/dec/17/trump-veto-epstein-files-bills",
+    "https://www.theguardian.com/us-news/2026/dec/21/spacex-elon-musk-trump-accounts-share-donation",
+    "https://www.theguardian.com/us-news/2026/dec/22/trump-red-cross-headquarters-sale",
     "https://www.theguardian.com/us-news/2026/nov/25/trump-new-china-tariffs-europe",
     "https://www.theguardian.com/us-news/2026/oct/23/father-killed-oregon-shooter-speaks-out",
     "https://www.theguardian.com/us-news/live/2026/oct/26/donald-trump-abdul-el-sayed-midterms-michigan-rally-space-latest-us-politics-news-updates",
@@ -3249,14 +3279,6 @@
         "previous": "0.4%"
       },
       {
-        "title": "Foreign Direct Investment ytd/y",
-        "country": "CNY",
-        "date": "2026-12-22T02:02:00-05:00",
-        "impact": "Low",
-        "forecast": "",
-        "previous": "-2.4%"
-      },
-      {
         "title": "ADP Weekly Employment Change",
         "country": "USD",
         "date": "2026-12-22T08:15:00-05:00",
@@ -3313,6 +3335,22 @@
         "previous": ""
       },
       {
+        "title": "German Import Prices m/m",
+        "country": "EUR",
+        "date": "2026-12-23T02:00:00-05:00",
+        "impact": "Low",
+        "forecast": "-0.4%",
+        "previous": "1.8%"
+      },
+      {
+        "title": "Foreign Direct Investment ytd/y",
+        "country": "CNY",
+        "date": "2026-12-23T02:02:00-05:00",
+        "impact": "Low",
+        "forecast": "",
+        "previous": "-2.4%"
+      },
+      {
         "title": "UBS Economic Expectations",
         "country": "CHF",
         "date": "2026-12-23T04:00:00-05:00",
@@ -3365,7 +3403,7 @@
         "country": "USD",
         "date": "2026-12-23T08:30:00-05:00",
         "impact": "Low",
-        "forecast": "-0.5%",
+        "forecast": "-0.7%",
         "previous": "0.2%"
       },
       {
@@ -3397,7 +3435,7 @@
         "country": "USD",
         "date": "2026-12-23T10:30:00-05:00",
         "impact": "Low",
-        "forecast": "",
+        "forecast": "-0.9M",
         "previous": "-2.1M"
       },
       {
@@ -3405,7 +3443,7 @@
         "country": "USD",
         "date": "2026-12-23T12:00:00-05:00",
         "impact": "Low",
-        "forecast": "",
+        "forecast": "-100B",
         "previous": "-55B"
       },
       {
@@ -3547,59 +3585,6 @@
     ]
   },
   "reports": {
-    "2026-12-09": [
-      {
-        "key": "nv_us_close",
-        "label": "미국 시황 리포트",
-        "slot": "overnight",
-        "summary": [
-          "미국 상무부 산업안보국(BIS)은 11월 16일에 ‘첨단 반도체 원격 접근 규제’ 잠정 규칙을 발표했다.",
-          "핵심 내용은 미국산 첨단 AI 반도체를 직접 수입하지 않더라도, 제3국 데이터센터에 설치된 미국산 반도체의 컴퓨팅 자원을 원격 이용하는 방식까지 통제하는 것이다.",
-          "미국 경제안보 전문 연구기관인 CTS(Center for Technology & Statecraft)는 현재 중국이 해외에서 임차한 컴퓨팅 규모를 엔비디아 B300 기준 약 67만장으로 추산했다.",
-          "기업별로 보면 당연히 해외 컴퓨팅 확보량이 큰 바이트댄스 타격이 크다.",
-          "결국 단기적으로 중국 AI 모델은 선단 칩 조달이 어려워지면서 미국 모델과의 격차가 재차 확대될 수 있다."
-        ],
-        "date": "2026-12-08",
-        "guid": "naver:market:38443",
-        "title": "미국 BIS 규제: 또 한번 중국 AI 국산화 가속화의 계기",
-        "link": "https://stock.naver.com/research/market/38443",
-        "by": "메리츠증권"
-      },
-      {
-        "key": "nv_economy",
-        "label": "증권사 경제분석",
-        "slot": "",
-        "summary": [
-          "달러-원 환율, 2년 2개월만에 최저치",
-          "달러 강세, 주식시장 불안 및 12월 FOMC회의 경계감 등에도 불구하고 달러-원 환율은 거침없는 하락세, 즉 원화 강세 흐름을 이어가고 있다.",
-          "달러 강세로 주요국 통화가 대부분 약세를 보이고 있는 가운데 원화만 나홀로 강세 현상을 이어가고 있는 것은 수급요인 이외에는 별다른 재료가 안 보인다.",
-          "이러한 상황에서 주요 IB들 역시 잇따라 원화 강세 전망을 내놓고 있는 것도 원화 강세 심리를 부추기고 있다.",
-          "한국씨티은행은 한국의 구조적인 경상수지 흑자에 힘입어 원화 강세가 이어지면서 향후 6∼12개월 내 달러-원 환율이 1,270원까지 하락할 것으로 전망했고 바클레이즈도 반도체 수출로 벌어들인 달러를 …"
-        ],
-        "date": "2026-12-08",
-        "guid": "naver:economy:14116",
-        "title": "1,200원대로 달려가고 있는 달러-원 환율",
-        "link": "https://stock.naver.com/research/economy/14116",
-        "by": "iM증권"
-      },
-      {
-        "key": "nv_invest",
-        "label": "증권사 투자전략",
-        "slot": "",
-        "summary": [
-          "AI 밸류체인 저가매수세에 아시아 증시 반등, 안전자산 선호 속 금, 달러화 강세 전개",
-          "지난주 글로벌 증시는 AI 밸류체인 중심의 저가매수세 유입으로 아시아 주도 반등세 시현.",
-          "KOSPI(+6.6%)가 상승률 1위, TOPIX(+2.7%)·신흥 아시아(+2.6%)도 상승.",
-          "원자재 시장에서는 금 가격 강세 뚜렷.",
-          "외환 시장에서는 달러화와 원화의 동반 강세 두드러짐."
-        ],
-        "date": "2026-12-07",
-        "guid": "naver:invest:41081",
-        "title": "산타 랠리의 조건! 슈퍼 목요일, 10일 변곡점! FOMC, CPI, 브로드컴, 쿼드러플 위칭데이 집중",
-        "link": "https://stock.naver.com/research/invest/41081",
-        "by": "대신증권"
-      }
-    ],
     "2026-12-10": [
       {
         "key": "nv_us_close",
@@ -4303,6 +4288,72 @@
         "link": "https://stock.naver.com/research/invest/41198",
         "by": "키움증권"
       }
+    ],
+    "2026-12-23": [
+      {
+        "key": "nv_us_close",
+        "label": "미국 시황 리포트",
+        "slot": "overnight",
+        "summary": [
+          "국채 금리가 일제히 뛰어오르는 와중에도 엔비디아의 신규 칩 공급 소식과 마이크론 실적 호조가 성장주 전반의 AI 트레이드에 다시 불을 지피며, 나스닥이 연중 최고의 이틀 상승을 완성한 하루였습니다."
+        ],
+        "date": "2026-12-22",
+        "guid": "naver:market:38593",
+        "title": "유안타 AI 미국 주식시장 마감 시황 (26.12.22)",
+        "link": "https://stock.naver.com/research/market/38593",
+        "by": "유안타증권"
+      },
+      {
+        "key": "nv_economy",
+        "label": "증권사 경제분석",
+        "slot": "",
+        "summary": [
+          "주간 동향: ECB 및 BOJ 추가 금리 인상에 무덤덤",
+          "11월 물가지표 서프라이즈 및 미 연준 인사들의 강한 매파적 발언 등으로 달러 강세 기조가 지속됨.",
+          "ECB가 추가 금리 인상을 단행한 데 이어 당초 예상과 달리 내년 1분기 중 추가 인상 가능성이 높아졌지만 유로화에는 큰 영향을 미치지 못함",
+          "엔화 역시 BOJ의 추가 금리 인상 결정에도 불구하고 이미 노출된 재료라는 점에서 약세 흐름을 반전시키지 못함.",
+          "역외 위안화 역시 약세를 보임."
+        ],
+        "date": "2026-12-21",
+        "guid": "naver:economy:14155",
+        "title": "수급보다 달러화",
+        "link": "https://stock.naver.com/research/economy/14155",
+        "by": "iM증권"
+      },
+      {
+        "key": "nv_invest",
+        "label": "증권사 투자전략",
+        "slot": "",
+        "summary": [
+          "신규 상장 ETF(12/22) - TIGER 글로벌 메모리반도체 TOP10",
+          "TIGER 글로벌 메모리반도체 TOP10: 한국과 미국, 일본, 중국, 대만의 메모리 반도체 및 데이터 저장장치 제조기업 10개사에 투자하는 패시브 ETF이다.",
+          "AI 모델이 답변을 생성하는 추론 과정에서는 GPU가 연산에 필요한 데이터를 반복적으로 읽어 들이기 때문에 메모리의 용량과 데이터 전송 속도가 중요해진다.",
+          "선진국과 신흥국 증시에 상장된 기업 가운데 유동성 조건(시가총액 10억달러↑, 일평균 거래대금 200만달러↑, 유동주식비율 10%↑)을 충족하고, 최근 6개월간 거래 가능일의 90% 이상에서 …",
+          "첨단 메모리 반도체 관련 매출이 전체 매출의 50% 이상인 기업을 편입 대상으로 한다."
+        ],
+        "date": "2026-12-21",
+        "guid": "naver:invest:41212",
+        "title": "[New K-ETF] 글로벌 메모리반도체 TOP10",
+        "link": "https://stock.naver.com/research/invest/41212",
+        "by": "하나증권"
+      },
+      {
+        "key": "bok_issue",
+        "label": "한국은행 이슈노트",
+        "slot": "",
+        "summary": [
+          "금리상승은 기업의 차입금에 대한 이자비용을 늘리지만, 예금 등 보유 금융자산의 이자수익도 함께 늘린다.",
+          "2025년말 현재 재무제표를 통해 외감기업의 금리 노출 구조를 살펴본 결과, 전체 기업의 67% 기업수 기준 가 순차입 상태 차입금>금융자산 이며, 차입 의존도와 조달금리가 높은 중소기업과 …",
+          "금리상승에 따른 기업부문의 재무 부담 완충여력은 팬데믹 이후 ’22~’23년 약화되었으나 2025년 들어 개선되는 모습을 보였다.",
+          "추정되는데, 전체 순부담률: ’25년 0.34% → ’26년 1/4~3/4분기 0.13% 금년 중 완충여력의 큰 폭 확대는 반도체 대기업의 실적 개선에 상당 부분 기인한 것으로 판단된다.",
+          "기업별 순재무영향의 차이는 실물·금융 반응의 차이로 이어졌다."
+        ],
+        "date": "2026-12-22",
+        "guid": "https://www.bok.or.kr/portal/bbs/P0002353/view.do?nttId=11068063&menuNo=200433",
+        "title": "[제2026-40호] 기업 대차대조표를 통한 금리상승의 파급효과: 재무영향과 실물&middot;금융 반응을 중심으로",
+        "link": "https://www.bok.or.kr/portal/bbs/P0002353/view.do?nttId=11068063&menuNo=200433",
+        "by": ""
+      }
     ]
   },
   "reports_used": [
@@ -4323,6 +4374,7 @@
     "https://www.bok.or.kr/portal/bbs/P0002353/view.do?nttId=11067826&menuNo=200433",
     "https://www.bok.or.kr/portal/bbs/P0002353/view.do?nttId=11067905&menuNo=200433",
     "https://www.bok.or.kr/portal/bbs/P0002353/view.do?nttId=11067966&menuNo=200433",
+    "https://www.bok.or.kr/portal/bbs/P0002353/view.do?nttId=11068063&menuNo=200433",
     "naver:economy:13935",
     "naver:economy:13939",
     "naver:economy:13941",
@@ -4381,6 +4433,7 @@
     "naver:economy:14149",
     "naver:economy:14150",
     "naver:economy:14151",
+    "naver:economy:14155",
     "naver:economy:14156",
     "naver:invest:40559",
     "naver:invest:40569",
@@ -4441,6 +4494,7 @@
     "naver:invest:41180",
     "naver:invest:41193",
     "naver:invest:41198",
+    "naver:invest:41212",
     "naver:market:38041",
     "naver:market:38056",
     "naver:market:38069",
@@ -4484,10 +4538,10 @@
     "naver:market:38533",
     "naver:market:38546",
     "naver:market:38565",
-    "naver:market:38581"
+    "naver:market:38581",
+    "naver:market:38593"
   ],
   "sent": [
-    "2026-12-09",
     "2026-12-10",
     "2026-12-11",
     "2026-12-12",
@@ -4500,29 +4554,10 @@
     "2026-12-19",
     "2026-12-20",
     "2026-12-21",
-    "2026-12-22"
+    "2026-12-22",
+    "2026-12-23"
   ],
   "markets_history": {
-    "2026-12-02": {
-      "KOSPI": "5,284.58",
-      "KOSDAQ": "731.72",
-      "KR 3Y": "3.69%",
-      "USD/KRW": "1,327.5",
-      "USD/JPY": "159.87",
-      "USD/EUR": "0.9168",
-      "S&P 500": "7,404.74",
-      "나스닥": "24,800.05",
-      "다우": "50,937.35",
-      "유로스톡스 50": "6,137.36",
-      "니케이 225": "60,355.85",
-      "상해종합": "3,653.22",
-      "항셍": "22,800.89",
-      "WTI": "$86.25",
-      "브렌트유": "$95.66",
-      "금": "$3,601.60",
-      "구리 (경기 선행)": "$5.5095",
-      "VIX (공포 지수)": "19.31"
-    },
     "2026-12-03": {
       "KOSPI": "5,348.86",
       "KOSDAQ": "732.20",
@@ -4979,6 +5014,27 @@
       "항셍": "22,214.80",
       "브렌트유": "$90.62",
       "VIX (공포 지수)": "17.01"
+    },
+    "2026-12-23": {
+      "KOSPI": "5,173.41",
+      "KOSDAQ": "744.27",
+      "KR 3Y": "3.48%",
+      "US 2Y": "4.85%",
+      "US 10Y": "5.02%",
+      "US 30Y": "5.41%",
+      "10Y-2Y spread": "+17bp",
+      "USD/KRW": "1,338.9",
+      "USD/JPY": "161.68",
+      "USD/EUR": "0.9355",
+      "S&P 500": "7,318.08",
+      "나스닥": "24,745.98",
+      "다우": "49,781.94",
+      "유로스톡스 50": "6,173.03",
+      "니케이 225": "61,013.60",
+      "상해종합": "3,603.06",
+      "항셍": "22,230.68",
+      "브렌트유": "$93.92",
+      "VIX (공포 지수)": "17.39"
     }
   },
   "estate": {
@@ -9182,6 +9238,24 @@
         "link": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html",
         "source": "CNBC Economy"
       }
+    ],
+    "2026-12-23": [
+      {
+        "en": "pledge",
+        "ko": "약속하다, 공약; 서약",
+        "sentence": "Trump praises Musk, who pledged to match shares for child investment accounts, as ‘very spectacular’ Elon Musk and SpaceX have donated billions of dollars’ worth of shares in the rocket and satellite giant to “ Trump accounts ” for US child",
+        "match": "pledged",
+        "link": "https://www.theguardian.com/us-news/2026/dec/21/spacex-elon-musk-trump-accounts-share-donation",
+        "source": "Guardian Business"
+      },
+      {
+        "en": "safe haven",
+        "ko": "안전 자산, 피난처",
+        "sentence": "Often regarded as safe haven against inflation and political turmoil, the metal is down almost 17% since 1 January Gold is poised to suffer its worst year since 2013 after a bruising 12 months for the precious metal.",
+        "match": "safe haven",
+        "link": "https://www.theguardian.com/business/2026/dec/22/gold-poised-for-worst-year-since-2013-and-first-annual-fall-in-four-years",
+        "source": "Guardian Business"
+      }
     ]
   },
   "plant": {
@@ -9567,6 +9641,22 @@
         "title": "유체의 성질 :: 유체역학의 정의, 유체의 정의와 상태, 유체의 분류",
         "link": "https://blog.naver.com/palmarius/224120839106",
         "summary": "유체역학의 정의, 유체의 정의와 상태, 유체의 분류 유체역학(Fluid Mechanics)은 유체의 정적·동적 거동과 유체와 경계면 사이의 상호작용을 다루는 역학의 한 분야이다. 여기서 유체(fluid)라 하면, 전단응력(shear stress)이 작용할 때 저항하지 못하고 연속적으로 변형되는 물질이다."
+      }
+    ],
+    "2026-12-23": [
+      {
+        "kind": "새 글",
+        "label": "배관기술",
+        "title": "증기트랩 배관 AutoCAD 파일 12개 공유(DWG) Steam Trap Piping :: 드립 포켓, 역버킷식 트랩, 플로트 온도조절식 트랩, 온도조절식 트랩 | 건축기계설비",
+        "link": "https://blog.naver.com/palmarius/224527178468",
+        "summary": "이 포스팅에서는 증기트랩 배관 AutoCAD 첨부파일 12개(DWG 12개)를 공유한다. 공공기관이나 프리 라이브러리에서 무료로 공개된 CAD 자료 중 활용도가 높은 자료를 골라 정리하였다."
+      },
+      {
+        "kind": "이어 읽기",
+        "label": "한눈에 보이는 밸브의 역사",
+        "title": "한눈에 보이는 밸브의 역사 ④ :: 제철용 풀무에 사용된 역지 밸브(11세기경), 피스톤식 펌프에 사용된 역지밸브(17세기)",
+        "link": "https://blog.naver.com/palmarius/223868603760",
+        "summary": "<한눈에 보이는 밸브의 역사> 시리즈는 '그림으로 쉽게 배우는 배관 기술(繪とき 配管技術 基礎のきそ)'의 저자 니시노 유우지(西野 悠司)가 일본 배관기술연구협회에서 발표한 77페이지 분량의 '보는 밸브 역사(観る配管の歴史)'를 바탕으로, 일부 내용을 보완하고 사진과 주석을 추가해 재구성한 자료이다. 중세 유럽의 제철로 에서는 고온의 연소를 유지하기 위해 지속적으로 공기를 공급하는 풀무(풍구)가 사용되었다."
       }
     ]
   },
@@ -11262,6 +11352,10 @@
     "224525745593": [
       "배관기술",
       "매설 배관과 벽 관통 AutoCAD 파일 13개 공유(DWG) Buried Pipe and Wall Penetration :: 급수관 트렌치 되메우기, 밸브 박스 | 토목시공"
+    ],
+    "224527178468": [
+      "배관기술",
+      "증기트랩 배관 AutoCAD 파일 12개 공유(DWG) Steam Trap Piping :: 드립 포켓, 역버킷식 트랩, 플로트 온도조절식 트랩, 온도조절식 트랩 | 건축기계설비"
     ]
   },
   "plant_seen": [
@@ -11292,6 +11386,7 @@
     "223867117043",
     "223867806221",
     "223868310883",
+    "223868603760",
     "224120839106",
     "224259949147",
     "224260891930",
@@ -11312,28 +11407,10 @@
     "224521844168",
     "224521852267",
     "224523203777",
-    "224525745593"
+    "224525745593",
+    "224527178468"
   ],
   "blogs": {
-    "2026-12-09": [
-      {
-        "label": "메르의 블로그",
-        "posts": [
-          {
-            "title": "한국인은 왜 약을 사러 일본까지 가게 됐을까?",
-            "link": "https://blog.naver.com/ranto28/224508676091",
-            "category": "건강/의학/맛집/일상/역사등"
-          },
-          {
-            "title": "테슬라와 스페이스X의 합병에 어떤 문제가?",
-            "link": "https://blog.naver.com/ranto28/224507926110",
-            "category": "경제/주식/국제정세/사회"
-          }
-        ],
-        "more": 0,
-        "home": "https://blog.naver.com/ranto28"
-      }
-    ],
     "2026-12-10": [
       {
         "label": "메르의 블로그",
@@ -11669,6 +11746,25 @@
         "more": 0,
         "home": "https://blog.naver.com/juliuschun"
       }
+    ],
+    "2026-12-23": [
+      {
+        "label": "메르의 블로그",
+        "posts": [
+          {
+            "title": "금융권에 폭탄 하나가 터지나? (feat 대부업)",
+            "link": "https://blog.naver.com/ranto28/224526127229",
+            "category": "경제/주식/국제정세/사회"
+          },
+          {
+            "title": "크리스마스에 눈이 내리면 슬픈 사람들",
+            "link": "https://blog.naver.com/ranto28/224525831579",
+            "category": "경제/주식/국제정세/사회"
+          }
+        ],
+        "more": 0,
+        "home": "https://blog.naver.com/ranto28"
+      }
     ]
   },
   "blogs_seen": [
@@ -11738,6 +11834,8 @@
     "https://blog.naver.com/ranto28/224523643155",
     "https://blog.naver.com/ranto28/224524012665",
     "https://blog.naver.com/ranto28/224525257502",
+    "https://blog.naver.com/ranto28/224525831579",
+    "https://blog.naver.com/ranto28/224526127229",
     "https://blog.naver.com/tosoha1/224496213240",
     "https://blog.naver.com/tosoha1/224504310783",
     "https://blog.naver.com/tosoha1/224505730160",
