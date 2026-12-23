@@ -1336,7 +1336,8 @@
     "2026-12-20": [],
     "2026-12-21": [],
     "2026-12-22": [],
-    "2026-12-23": []
+    "2026-12-23": [],
+    "2026-12-24": []
   },
   "articles": {
     "2026-10-11": [
@@ -2967,6 +2968,32 @@
         "link": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss",
         "summary": "Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas."
       }
+    ],
+    "2026-12-24": [
+      {
+        "label": "Guardian World",
+        "section": "top",
+        "guid": "https://www.theguardian.com/world/2026/dec/23/gadi-eisenkot-donald-trump-meeting-netanyahu-israel",
+        "title": "Eisenkot meeting shows Trump ready to move on from Netanyahu",
+        "link": "https://www.theguardian.com/world/2026/dec/23/gadi-eisenkot-donald-trump-meeting-netanyahu-israel",
+        "summary": "Having backed Israel’s former PM in election, Trump talked of him in past tense while hosting ‘other guy’ at Mar-a-Lago Donald Trump’s first meeting as president with an Israeli prime minister other than Benjamin Netanyahu has the potential…"
+      },
+      {
+        "label": "Guardian Business",
+        "section": "business",
+        "guid": "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran",
+        "title": "Oil price falls after Trump says no immediate plans for strikes on Iran",
+        "link": "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran",
+        "summary": "Brent crude slips about 3% to $91.01 a barrel, bringing five-day run of rising prices to end The price of oil has fallen after Donald Trump said there were no “immediate” plans for US military action against Iran, and there are forecasts of…"
+      },
+      {
+        "label": "Guardian Environment",
+        "section": "environment",
+        "guid": "https://www.theguardian.com/business/2026/dec/22/tough-new-rules-for-water-firms-could-blow-4bn-hole-in-public-finances-no-10-told",
+        "title": "Tough new rules for water firms could blow £4bn hole in public finances, No 10 told",
+        "link": "https://www.theguardian.com/business/2026/dec/22/tough-new-rules-for-water-firms-could-blow-4bn-hole-in-public-finances-no-10-told",
+        "summary": "Exclusive: Treasury warns liabilities for England and Wales’s water sector will be added to government balance sheet Greater state control of water companies and tough new rules are likely to blow a £4bn hole in the public finances, the Gua…"
+      }
     ]
   },
   "articles_used": [
@@ -3095,6 +3122,8 @@
     "https://www.theguardian.com/business/2026/dec/03/thames-water-pollution-heatwaves-profits",
     "https://www.theguardian.com/business/2026/dec/09/fed-interest-rates-inflation",
     "https://www.theguardian.com/business/2026/dec/16/uk-inflation-steady-fuel-and-energy-prices-cpi-interest-rates",
+    "https://www.theguardian.com/business/2026/dec/22/tough-new-rules-for-water-firms-could-blow-4bn-hole-in-public-finances-no-10-told",
+    "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran",
     "https://www.theguardian.com/business/2026/nov/01/investors-take-out-36bn-from-binance-after-record-hack-that-stole-billions",
     "https://www.theguardian.com/business/2026/nov/20/global-stock-markets-slump-anthropic-ipo-ai-sell-off",
     "https://www.theguardian.com/business/2026/nov/27/norse-atlantic-airways-files-for-bankruptcy-cancels-all-future-flights",
@@ -3160,6 +3189,7 @@
     "https://www.theguardian.com/world/2026/dec/14/israel-new-government-approves-inquiry-into-7-october-2023-attacks",
     "https://www.theguardian.com/world/2026/dec/19/an-act-of-war-why-a-crypto-moguls-plan-for-a-private-caribbean-enclave-is-causing-outrage",
     "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions",
+    "https://www.theguardian.com/world/2026/dec/23/gadi-eisenkot-donald-trump-meeting-netanyahu-israel",
     "https://www.theguardian.com/world/2026/nov/07/paraguay-ueno-bank-collapse-santiago-pena",
     "https://www.theguardian.com/world/2026/nov/10/french-police-raid-ritz-hotel-in-mohamed-al-fayed-sexual-abuse-investigation",
     "https://www.theguardian.com/world/2026/nov/17/how-ukraine-struck-kerch-bridge-symbol-vladimir-putin-rule",
@@ -3343,14 +3373,6 @@
         "previous": "1.8%"
       },
       {
-        "title": "Foreign Direct Investment ytd/y",
-        "country": "CNY",
-        "date": "2026-12-23T02:02:00-05:00",
-        "impact": "Low",
-        "forecast": "",
-        "previous": "-2.4%"
-      },
-      {
         "title": "UBS Economic Expectations",
         "country": "CHF",
         "date": "2026-12-23T04:00:00-05:00",
@@ -3423,6 +3445,14 @@
         "previous": "0.3%"
       },
       {
+        "title": "Unemployment Claims",
+        "country": "USD",
+        "date": "2026-12-23T08:30:00-05:00",
+        "impact": "Low",
+        "forecast": "190K",
+        "previous": "181K"
+      },
+      {
         "title": "New Home Sales",
         "country": "USD",
         "date": "2026-12-23T10:00:00-05:00",
@@ -3471,20 +3501,20 @@
         "previous": ""
       },
       {
+        "title": "Foreign Direct Investment ytd/y",
+        "country": "CNY",
+        "date": "2026-12-24T02:02:00-05:00",
+        "impact": "Low",
+        "forecast": "",
+        "previous": "-2.4%"
+      },
+      {
         "title": "German Bank Holiday",
         "country": "EUR",
         "date": "2026-12-24T02:02:00-05:00",
         "impact": "Holiday",
         "forecast": "",
         "previous": ""
-      },
-      {
-        "title": "Unemployment Claims",
-        "country": "USD",
-        "date": "2026-12-24T08:30:00-05:00",
-        "impact": "Low",
-        "forecast": "190K",
-        "previous": "181K"
       },
       {
         "title": "Bank Holiday",
@@ -3585,56 +3615,6 @@
     ]
   },
   "reports": {
-    "2026-12-10": [
-      {
-        "key": "nv_us_close",
-        "label": "미국 시황 리포트",
-        "slot": "overnight",
-        "summary": [
-          "금리 인상이 임박한 FOMC를 코앞에 두고도 기술주(나스닥 +0.84%)가 이틀간의 매도세를 딛고 반등을 시도한 하루였습니다.",
-          "다만 중소형주(러셀2000 -0.32%)와 방어주(유틸리티·소재)는 뒤처지며, 반등의 온기가 성장 핵심주에 쏠린 차별화 장세였습니다."
-        ],
-        "date": "2026-12-09",
-        "guid": "naver:market:38456",
-        "title": "유안타 AI 미국 주식시장 마감 시황 (26.12.09)",
-        "link": "https://stock.naver.com/research/market/38456",
-        "by": "유안타증권"
-      },
-      {
-        "key": "nv_economy",
-        "label": "증권사 경제분석",
-        "slot": "",
-        "summary": [
-          "개월 만에 감소한 미국 고용, 실업률은 추가 하락",
-          "월 미국 비농업 취업자는 전월비 -0.6 만 명 감소했다.",
-          "지난 7 월 이후 처음으로 감소다.",
-          "직전 2 개월 고용도 -7.8 만 명 하향 조정되었다.",
-          "11 월 기준 3 개월 평균 취업자는 +4.7 만 명 증가했다."
-        ],
-        "date": "2026-12-07",
-        "guid": "naver:economy:14109",
-        "title": "미국 고용: 달라진 것은 없다",
-        "link": "https://stock.naver.com/research/economy/14109",
-        "by": "대신증권"
-      },
-      {
-        "key": "nv_invest",
-        "label": "증권사 투자전략",
-        "slot": "",
-        "summary": [
-          "26년 연간 미국 원유 생산 및 수입 감소 지속, 경기 둔화 반영",
-          "2월 말 이란 전쟁 발발 이후 글로벌 원유 공급 충격에 따른 고유가 흐름이 지속되고 있으나 WTI의 경우 4분기 들어 $80대로 안정화.",
-          "26년 하반기 미국 원유 생산 속도와 수출량, 재고 감소가 지속 중.",
-          "Brent-WTI Spread는 EU-US간 상대 경기 강도를 나타내는 소매판매 증가율 Spread와 동행.",
-          "최근 Brent-WTI 스프레드 Peak-Out은 EU의 선제적 금리 인상 및 상대적 경기 부진(소매판매 부진)을 반영한 결과 [차트 4]."
-        ],
-        "date": "2026-12-08",
-        "guid": "naver:invest:41096",
-        "title": "Peak-Out의 두 단서, 미국 원유 시황과 관세 재부과",
-        "link": "https://stock.naver.com/research/invest/41096",
-        "by": "유안타증권"
-      }
-    ],
     "2026-12-11": [
       {
         "key": "nv_us_close",
@@ -4354,6 +4334,70 @@
         "link": "https://www.bok.or.kr/portal/bbs/P0002353/view.do?nttId=11068063&menuNo=200433",
         "by": ""
       }
+    ],
+    "2026-12-24": [
+      {
+        "key": "nv_us_close",
+        "label": "미국 시황 리포트",
+        "slot": "overnight",
+        "summary": [
+          "엔비디아 신용등급 강등과 반도체 수출 규제 강화가 AI 대장주를 일제히 끌어내린 가운데, 호르무즈 해협 긴장에 유가가 급등하고 비트코인만 홀로 6%대 상승한 차별화 장세였습니다."
+        ],
+        "date": "2026-12-23",
+        "guid": "naver:market:38606",
+        "title": "유안타 AI 미국 주식시장 마감 시황 (26.12.23)",
+        "link": "https://stock.naver.com/research/market/38606",
+        "by": "유안타증권"
+      },
+      {
+        "key": "nv_economy",
+        "label": "증권사 경제분석",
+        "slot": "",
+        "summary": [
+          "Review: 긴축 경계에 강달러.",
+          "원/달러 수급 충격에 급등",
+          "달러화지수 주중 106p 중반까지 올라 21개월 만에 최고 기록 후 106p 초반으로 반락.",
+          "달러/유로 1.06달러 후반으로 내려 작년 3월 이후 최저 기록 후 1.07달러 초반 반등.",
+          "원/달러 1,320원대에서 1,350원까지 급등해 11월 초 이후 최고 기록, 이후 1,340원 부근 반락."
+        ],
+        "date": "2026-12-21",
+        "guid": "naver:economy:14153",
+        "title": "신한 FX Check-up",
+        "link": "https://stock.naver.com/research/economy/14153",
+        "by": "신한투자증권"
+      },
+      {
+        "key": "nv_invest",
+        "label": "증권사 투자전략",
+        "slot": "",
+        "summary": [
+          "최근 미국 증시의 특징 중 하나는 대형주 변동성이 소형주보다 크다는 것.",
+          "그 격차는 2000년대 초반 이후 최대이고, 코스피는 더 극단적(그림2, 5).",
+          "그렇다고 지수 전반을 닷컴버블에 빗댈 국면은 아님.",
+          "주목할 것은 피봇에 대한 기대.",
+          "통상 연준의 톤 변화는 주도주 복귀 신호."
+        ],
+        "date": "2026-12-23",
+        "guid": "naver:invest:41228",
+        "title": "[주황전략] 연준의 마지막 인상, 주도주 복귀의 트리거",
+        "link": "https://stock.naver.com/research/invest/41228",
+        "by": "한화투자증권"
+      },
+      {
+        "key": "bok_policy",
+        "label": "한국은행 통화정책",
+        "slot": "",
+        "summary": [
+          "한국은행은 한국은행법 제96조 제1항에 의거 「금융안정보고서」(2026년 12월)를 작성하였음.",
+          "※ 자세한 내용은 아래 링크를 참고하시기 바랍니다.",
+          "조사연구 > 간행물 > 금융안정보고서 > 금융안정보고서(2026년 12월)"
+        ],
+        "date": "2026-12-23",
+        "guid": "https://www.bok.or.kr/portal/bbs/P0000559/view.do?nttId=11068125&menuNo=200690",
+        "title": "「금융안정보고서」(2026년 12월)",
+        "link": "https://www.bok.or.kr/portal/bbs/P0000559/view.do?nttId=11068125&menuNo=200690",
+        "by": ""
+      }
     ]
   },
   "reports_used": [
@@ -4361,6 +4405,7 @@
     "https://www.bok.or.kr/portal/bbs/P0000559/view.do?nttId=11066447&menuNo=200690",
     "https://www.bok.or.kr/portal/bbs/P0000559/view.do?nttId=11067084&menuNo=200690",
     "https://www.bok.or.kr/portal/bbs/P0000559/view.do?nttId=11067843&menuNo=200690",
+    "https://www.bok.or.kr/portal/bbs/P0000559/view.do?nttId=11068125&menuNo=200690",
     "https://www.bok.or.kr/portal/bbs/P0002353/view.do?nttId=11065913&menuNo=200433",
     "https://www.bok.or.kr/portal/bbs/P0002353/view.do?nttId=11065979&menuNo=200433",
     "https://www.bok.or.kr/portal/bbs/P0002353/view.do?nttId=11066699&menuNo=200433",
@@ -4433,6 +4478,7 @@
     "naver:economy:14149",
     "naver:economy:14150",
     "naver:economy:14151",
+    "naver:economy:14153",
     "naver:economy:14155",
     "naver:economy:14156",
     "naver:invest:40559",
@@ -4495,6 +4541,7 @@
     "naver:invest:41193",
     "naver:invest:41198",
     "naver:invest:41212",
+    "naver:invest:41228",
     "naver:market:38041",
     "naver:market:38056",
     "naver:market:38069",
@@ -4539,10 +4586,10 @@
     "naver:market:38546",
     "naver:market:38565",
     "naver:market:38581",
-    "naver:market:38593"
+    "naver:market:38593",
+    "naver:market:38606"
   ],
   "sent": [
-    "2026-12-10",
     "2026-12-11",
     "2026-12-12",
     "2026-12-13",
@@ -4555,29 +4602,10 @@
     "2026-12-20",
     "2026-12-21",
     "2026-12-22",
-    "2026-12-23"
+    "2026-12-23",
+    "2026-12-24"
   ],
   "markets_history": {
-    "2026-12-03": {
-      "KOSPI": "5,348.86",
-      "KOSDAQ": "732.20",
-      "KR 3Y": "3.73%",
-      "USD/KRW": "1,327.4",
-      "USD/JPY": "161.36",
-      "USD/EUR": "0.9212",
-      "S&P 500": "7,401.45",
-      "나스닥": "24,689.01",
-      "다우": "51,257.85",
-      "유로스톡스 50": "6,210.59",
-      "니케이 225": "60,632.73",
-      "상해종합": "3,667.76",
-      "항셍": "22,663.35",
-      "WTI": "$87.18",
-      "브렌트유": "$95.51",
-      "금": "$3,665.10",
-      "구리 (경기 선행)": "$5.5855",
-      "VIX (공포 지수)": "18.20"
-    },
     "2026-12-04": {
       "KOSPI": "5,518.27",
       "KOSDAQ": "756.13",
@@ -5035,6 +5063,27 @@
       "항셍": "22,230.68",
       "브렌트유": "$93.92",
       "VIX (공포 지수)": "17.39"
+    },
+    "2026-12-24": {
+      "KOSPI": "5,223.44",
+      "KOSDAQ": "740.53",
+      "KR 3Y": "3.47%",
+      "US 2Y": "4.86%",
+      "US 10Y": "5.02%",
+      "US 30Y": "5.42%",
+      "10Y-2Y spread": "+16bp",
+      "USD/KRW": "1,338.7",
+      "USD/JPY": "161.76",
+      "USD/EUR": "0.9365",
+      "S&P 500": "7,378.43",
+      "나스닥": "25,028.96",
+      "다우": "50,106.04",
+      "유로스톡스 50": "6,241.50",
+      "니케이 225": "60,196.63",
+      "상해종합": "3,578.63",
+      "항셍": "22,593.49",
+      "브렌트유": "$88.52",
+      "VIX (공포 지수)": "15.87"
     }
   },
   "estate": {
@@ -9256,6 +9305,24 @@
         "link": "https://www.theguardian.com/business/2026/dec/22/gold-poised-for-worst-year-since-2013-and-first-annual-fall-in-four-years",
         "source": "Guardian Business"
       }
+    ],
+    "2026-12-24": [
+      {
+        "en": "warn",
+        "ko": "경고하다",
+        "sentence": "Exclusive: Treasury warns liabilities for England and Wales’s water sector will be added to government balance sheet Greater state control of water companies and tough new rules are likely to blow a £4bn hole in the public finances, the Gua",
+        "match": "warns",
+        "link": "https://www.theguardian.com/business/2026/dec/22/tough-new-rules-for-water-firms-could-blow-4bn-hole-in-public-finances-no-10-told",
+        "source": "Guardian Environment"
+      },
+      {
+        "en": "rate hike",
+        "ko": "금리 인상",
+        "sentence": "European Central Bank follows Fed with rate hike after surprise UK hold.",
+        "match": "rate hike",
+        "link": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
+        "source": "CNBC Economy"
+      }
     ]
   },
   "plant": {
@@ -9657,6 +9724,22 @@
         "title": "한눈에 보이는 밸브의 역사 ④ :: 제철용 풀무에 사용된 역지 밸브(11세기경), 피스톤식 펌프에 사용된 역지밸브(17세기)",
         "link": "https://blog.naver.com/palmarius/223868603760",
         "summary": "<한눈에 보이는 밸브의 역사> 시리즈는 '그림으로 쉽게 배우는 배관 기술(繪とき 配管技術 基礎のきそ)'의 저자 니시노 유우지(西野 悠司)가 일본 배관기술연구협회에서 발표한 77페이지 분량의 '보는 밸브 역사(観る配管の歴史)'를 바탕으로, 일부 내용을 보완하고 사진과 주석을 추가해 재구성한 자료이다. 중세 유럽의 제철로 에서는 고온의 연소를 유지하기 위해 지속적으로 공기를 공급하는 풀무(풍구)가 사용되었다."
+      }
+    ],
+    "2026-12-24": [
+      {
+        "kind": "이어 읽기",
+        "label": "기계설계",
+        "title": "플랜트 기계설계 : 원심펌프 (1) (원심펌프의 정의, 원심펌프의 작동원리, 원심펌프의 구성, 벌류트 펌프, 터빈 펌프, 디퓨져 펌프)",
+        "link": "https://blog.naver.com/palmarius/222639129319",
+        "summary": "원심펌프(Centrifugal pump)는 가장 대표적인 (반경류) 터보기계이다. 원심펌프는 한 개 또는 그 이상의 회전하는 임펠러(impeller)에 의해 액체를 수송하거나 압력을 발생시킨다."
+      },
+      {
+        "kind": "이어 읽기",
+        "label": "공정설계",
+        "title": "P&ID Development 마일스톤 정리 :: IFR, IFA, IFD, IFC, IFH, IFE, As-built의 의미와 흐름",
+        "link": "https://blog.naver.com/palmarius/224327918547",
+        "summary": "1️⃣ P&ID Development 마일스톤의 의미와 흐름 2️⃣ IFR, IFA, IFD, IFC의 단계별 목적과 차이"
       }
     ]
   },
@@ -11372,6 +11455,7 @@
     "222635475131",
     "222636095725",
     "222637430677",
+    "222639129319",
     "222655485637",
     "222656526206",
     "222656991943",
@@ -11391,6 +11475,7 @@
     "224259949147",
     "224260891930",
     "224325868962",
+    "224327918547",
     "224477922616",
     "224478190075",
     "224478202374",
@@ -11411,37 +11496,6 @@
     "224527178468"
   ],
   "blogs": {
-    "2026-12-10": [
-      {
-        "label": "메르의 블로그",
-        "posts": [
-          {
-            "title": "한국과 미국의 퇴직연금이 움직이기 시작하나?",
-            "link": "https://blog.naver.com/ranto28/224510082754",
-            "category": "피드메이커4기(경제)"
-          },
-          {
-            "title": "미국 국채가 돌아왔다. 하지만, 큰 돈이 움직인 곳은?",
-            "link": "https://blog.naver.com/ranto28/224509383397",
-            "category": "피드메이커4기(경제)"
-          }
-        ],
-        "more": 0,
-        "home": "https://blog.naver.com/ranto28"
-      },
-      {
-        "label": "시장을 보는 눈 (홍춘욱)",
-        "posts": [
-          {
-            "title": "\"젠슨 황 복귀에도 증시 급락… 네오클라우드 자금경색 때문\" - 주간동아(2026.11.25)",
-            "link": "https://blog.naver.com/hong8706/224509582639",
-            "category": "주식시장"
-          }
-        ],
-        "more": 0,
-        "home": "https://blog.naver.com/hong8706"
-      }
-    ],
     "2026-12-11": [
       {
         "label": "메르의 블로그",
@@ -11765,6 +11819,25 @@
         "more": 0,
         "home": "https://blog.naver.com/ranto28"
       }
+    ],
+    "2026-12-24": [
+      {
+        "label": "메르의 블로그",
+        "posts": [
+          {
+            "title": "차세대 비만치료제 전쟁 (feat 글렘웨이 vs 레타르투타이트)",
+            "link": "https://blog.naver.com/ranto28/224527682116",
+            "category": "건강/의학/맛집/일상/역사등"
+          },
+          {
+            "title": "삼성전자와 SK하이닉스가 12월 31일을 신경 쓰는 이유",
+            "link": "https://blog.naver.com/ranto28/224527449434",
+            "category": "경제/주식/국제정세/사회"
+          }
+        ],
+        "more": 0,
+        "home": "https://blog.naver.com/ranto28"
+      }
     ]
   },
   "blogs_seen": [
@@ -11836,6 +11909,8 @@
     "https://blog.naver.com/ranto28/224525257502",
     "https://blog.naver.com/ranto28/224525831579",
     "https://blog.naver.com/ranto28/224526127229",
+    "https://blog.naver.com/ranto28/224527449434",
+    "https://blog.naver.com/ranto28/224527682116",
     "https://blog.naver.com/tosoha1/224496213240",
     "https://blog.naver.com/tosoha1/224504310783",
     "https://blog.naver.com/tosoha1/224505730160",
