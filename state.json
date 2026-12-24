@@ -1337,7 +1337,8 @@
     "2026-12-21": [],
     "2026-12-22": [],
     "2026-12-23": [],
-    "2026-12-24": []
+    "2026-12-24": [],
+    "2026-12-25": []
   },
   "articles": {
     "2026-10-11": [
@@ -2994,6 +2995,32 @@
         "link": "https://www.theguardian.com/business/2026/dec/22/tough-new-rules-for-water-firms-could-blow-4bn-hole-in-public-finances-no-10-told",
         "summary": "Exclusive: Treasury warns liabilities for England and Wales’s water sector will be added to government balance sheet Greater state control of water companies and tough new rules are likely to blow a £4bn hole in the public finances, the Gua…"
       }
+    ],
+    "2026-12-25": [
+      {
+        "label": "Guardian World",
+        "section": "top",
+        "guid": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
+        "title": "Zelenskyy and European leaders call for Russia-Ukraine ceasefire extension",
+        "link": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
+        "summary": "Proposal for two-week Christmas ceasefire comes as Kyiv and Moscow accuse each other of violating initial truce The Ukrainian president, Volodymyr Zelenskyy, and European leaders have called for a series of Christmas ceasefires with Russia …"
+      },
+      {
+        "label": "BBC Business",
+        "section": "business",
+        "guid": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o#0",
+        "title": "Sale of Meta smart glasses banned in Netherlands",
+        "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+        "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections."
+      },
+      {
+        "label": "Guardian Environment",
+        "section": "environment",
+        "guid": "https://www.theguardian.com/environment/2026/dec/24/devon-plans-for-39000-trees-to-restore-rainforest",
+        "title": "Charity plans to restore Devon rainforest ‘where wildlife doesn’t just survive but thrives’",
+        "link": "https://www.theguardian.com/environment/2026/dec/24/devon-plans-for-39000-trees-to-restore-rainforest",
+        "summary": "Devon Wildlife Trust given first option to buy 50-hectare Muxworthy site in Exmoor national park, where it proposes to plant 39,000 trees A wooded ravine in Exmoor national park could become a temperate rainforest under plans to plant 39,00…"
+      }
     ]
   },
   "articles_used": [
@@ -3047,6 +3074,7 @@
     "https://www.bbc.co.uk/news/articles/cmzxjvpqrjxro#0",
     "https://www.bbc.co.uk/news/articles/cq1kd1nee80eo#0",
     "https://www.bbc.co.uk/news/articles/cq772vk664yvo#1",
+    "https://www.bbc.co.uk/news/articles/cqdrrd642v36o#0",
     "https://www.bbc.co.uk/news/articles/cqm2l304w0x9o#2",
     "https://www.bbc.co.uk/news/articles/cqn498mng08ro#1",
     "https://www.bbc.co.uk/news/articles/cqp8gjz4k7g6o#3",
@@ -3140,6 +3168,7 @@
     "https://www.theguardian.com/environment/2026/dec/18/10-year-plan-climate-environment-nature",
     "https://www.theguardian.com/environment/2026/dec/20/ev-electric-cars-ditching-petrol-improved-finances-save-money",
     "https://www.theguardian.com/environment/2026/dec/21/sheldon-whitehouse-senate-baaja-climate",
+    "https://www.theguardian.com/environment/2026/dec/24/devon-plans-for-39000-trees-to-restore-rainforest",
     "https://www.theguardian.com/environment/2026/nov/06/uk-dairy-farmers-face-squeeze-as-milk-processor-cuts-prices",
     "https://www.theguardian.com/environment/2026/nov/10/leadbeaters-possum-victoria-endangered-species-australia-wildlife-conservation-haining-farm",
     "https://www.theguardian.com/environment/2026/nov/15/el-nino-cop31-turkey-climate",
@@ -3190,6 +3219,7 @@
     "https://www.theguardian.com/world/2026/dec/19/an-act-of-war-why-a-crypto-moguls-plan-for-a-private-caribbean-enclave-is-causing-outrage",
     "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions",
     "https://www.theguardian.com/world/2026/dec/23/gadi-eisenkot-donald-trump-meeting-netanyahu-israel",
+    "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
     "https://www.theguardian.com/world/2026/nov/07/paraguay-ueno-bank-collapse-santiago-pena",
     "https://www.theguardian.com/world/2026/nov/10/french-police-raid-ritz-hotel-in-mohamed-al-fayed-sexual-abuse-investigation",
     "https://www.theguardian.com/world/2026/nov/17/how-ukraine-struck-kerch-bridge-symbol-vladimir-putin-rule",
@@ -3495,18 +3525,10 @@
       {
         "title": "BOJ Gov Ueda Speaks",
         "country": "JPY",
-        "date": "2026-12-23T20:05:00-05:00",
+        "date": "2026-12-23T22:44:00-05:00",
         "impact": "High",
         "forecast": "",
         "previous": ""
-      },
-      {
-        "title": "Foreign Direct Investment ytd/y",
-        "country": "CNY",
-        "date": "2026-12-24T02:02:00-05:00",
-        "impact": "Low",
-        "forecast": "",
-        "previous": "-2.4%"
       },
       {
         "title": "German Bank Holiday",
@@ -3573,6 +3595,14 @@
         "previous": ""
       },
       {
+        "title": "Foreign Direct Investment ytd/y",
+        "country": "CNY",
+        "date": "2026-12-25T02:02:00-05:00",
+        "impact": "Low",
+        "forecast": "",
+        "previous": "-2.4%"
+      },
+      {
         "title": "German Bank Holiday",
         "country": "EUR",
         "date": "2026-12-25T02:02:00-05:00",
@@ -3615,73 +3645,6 @@
     ]
   },
   "reports": {
-    "2026-12-11": [
-      {
-        "key": "nv_us_close",
-        "label": "미국 시황 리포트",
-        "slot": "overnight",
-        "summary": [
-          "연준이 2차 인상과 내년 최대 3회 추가 인상을 예고한 매파적 결정에도, 국채금리는 오히려 밀리고 반도체(마이크론 +11%)와 위험자산(비트코인 +5.65%, 구리 +3.33%)이 동반 강세를 …",
-          "매파 연준과 버티는 위험선호의 긴장은 오늘 밤 CPI가 가릅니다."
-        ],
-        "date": "2026-12-10",
-        "guid": "naver:market:38470",
-        "title": "유안타 AI 미국 주식시장 마감 시황 (26.12.10)",
-        "link": "https://stock.naver.com/research/market/38470",
-        "by": "유안타증권"
-      },
-      {
-        "key": "nv_economy",
-        "label": "증권사 경제분석",
-        "slot": "",
-        "summary": [
-          "월 11 일 미국 연방정부의 임시예산안 만료를 앞두고 의회의 예산안 협상 과정에 주목할 필요가 있다.",
-          "최근 파이낸셜타임즈는 민주당이 이란과의 전쟁 관련 예산 지원 중단을 추진하는 가운데 트럼프 대통령이 이를 전쟁 종료의 정치적 명분으로 활용할 가능성을 제기했다.",
-          "미국 의회의 전쟁 관련 예산 지원 중단이 실제 중동전쟁의 종결이나 호르무즈 해협의 정상화로 이어질지는 불확실하다.",
-          "미국 인플레이션이 연준의 물가 목표치인 2%를 여전히 상회하고 있는 만큼 12 월 FOMC 에서 연준은 기준금리를 추가로 인상하고 점도표를 통해 내년도 추가 인상 가능성도 열어둘 것으로 예상한다.",
-          "이번 미국 예산안 협상은 단순히 연방정부 셧다운 여부를 결정하는 정치적 이벤트 이상의 의미를 지닐 수 있다."
-        ],
-        "date": "2026-12-08",
-        "guid": "naver:economy:14114",
-        "title": "(Macro Snapshot) 미국 예산안 협상, 중동 리스크의 변곡점 될까",
-        "link": "https://stock.naver.com/research/economy/14114",
-        "by": "키움증권"
-      },
-      {
-        "key": "nv_invest",
-        "label": "증권사 투자전략",
-        "slot": "",
-        "summary": [
-          "연준은 이번 12월 FOMC에서 25bp 기준 금리 인상을 단행하며 기준 금리를 4~4.25%로 인상했다.",
-          "여름철 유가 상승 영향과 칩플레이션, 서비스 물가 상승 등의 영향으로 미국의 물가 상승 압력은 상당히 높은 상황으로 추정된다.",
-          "12월 FOMC에서 연준은 27년말 기준 금리 전망치를 4.6%로 상향했다.",
-          "점도표를 발표하는 3, 6, 9, 12월 FOMC 수치를 보면 27년말 금리에 대해 0.5%p씩 일관되게 상향하는 흐름을 보이고 있고 이는 연준의 긴축 스탠스가 지속적으로 필요함을 시사해 준다.",
-          "연준은 이번 12월 FOMC에서 지난 9월대비 27년 경제 및 물가 전망을 일제히 상향 조정했다."
-        ],
-        "date": "2026-12-10",
-        "guid": "naver:invest:41120",
-        "title": "[IBKS Market Comment] 12월 FOMC, 시장 예상에 부합",
-        "link": "https://stock.naver.com/research/invest/41120",
-        "by": "IBK투자증권"
-      },
-      {
-        "key": "bok_issue",
-        "label": "한국은행 이슈노트",
-        "slot": "",
-        "summary": [
-          "글로벌 금융위기 이후 전세계적인 기업저축 증가 및 투자 부진으로 기업 순대출 저축·투자 차액 이 늘어남에 따라 경상수지에 대한 기업부문의 설명력이 확대되었다.",
-          "특히 올해 우리나라와 같이 수출과 기업이익이 이례적인 수준으로 급증하는 경우 배당, 투자 등이 단기에 큰 폭으로 늘어나 기 어려워 기업 순대출과 경상수지 흑자의 확대가 불가피한 측면이 있다.",
-          "실제로 기업부문에 초점을 맞춘 소규모 개방경제 DSGE 모형을 통해 분석한 결과 대외수요 수출 증가시 기업의 투자조정 비용이 클수록 수입 자본재 증가가 제약되면서 경상수지 흑자가 더 크게 확대되는 …",
-          "이처럼 기업부문과 대외부문 간 관계가 강화된 상황에서 경상수지를 평가할 때 가계저축 중심의 전통적 관념에서 벗어나 기업부문 반영 정도를 높일 필요가 있다.",
-          "중장기적으로는 수출 호조가 우리 경제의 성장을 안정적으로 뒷받침할 수 있도록 수출 증가의 내수 파급력 증대를 모색할 필요가 있다."
-        ],
-        "date": "2026-12-10",
-        "guid": "https://www.bok.or.kr/portal/bbs/P0002353/view.do?nttId=11067656&menuNo=200433",
-        "title": "[제2026-34호] 기업저축 관점에서 본 최근 경상수지 흑자 평가",
-        "link": "https://www.bok.or.kr/portal/bbs/P0002353/view.do?nttId=11067656&menuNo=200433",
-        "by": ""
-      }
-    ],
     "2026-12-12": [
       {
         "key": "nv_us_close",
@@ -4398,6 +4361,56 @@
         "link": "https://www.bok.or.kr/portal/bbs/P0000559/view.do?nttId=11068125&menuNo=200690",
         "by": ""
       }
+    ],
+    "2026-12-25": [
+      {
+        "key": "nv_us_close",
+        "label": "미국 시황 리포트",
+        "slot": "overnight",
+        "summary": [
+          "11월 근원 PCE가 3년래 최고치로 확인되며 연준 금리 인상 베팅이 강화됐지만, 앤트로픽이 10% 넘게 급등하며 AI 성장주로 매수세가 되돌아온 하루였습니다.",
+          "다만 기술 섹터(XLK)는 약세로, 전통 대형주(다우)가 지수를 떠받친 교차된 장세였습니다."
+        ],
+        "date": "2026-12-24",
+        "guid": "naver:market:38619",
+        "title": "유안타 AI 미국 주식시장 마감 시황 (26.12.24)",
+        "link": "https://stock.naver.com/research/market/38619",
+        "by": "유안타증권"
+      },
+      {
+        "key": "nv_economy",
+        "label": "증권사 경제분석",
+        "slot": "",
+        "summary": [
+          "12월 동향: 에너지 가격 하락에도 누적된 비용 부담의 가격 전가 막기 위한 주요국 긴축 지속.",
+          "긴축 강도는 내수 여건에 따라 차별화.",
+          "내수가 견조한 미국은 인상과 함께 점도표로 내년 2~3회 추가 인상 제시.",
+          "1월 전망: 금번 긴축은 수요 누르는 2022년식 긴축보다 누적 비용의 가격 전가 차단에 목적.",
+          "비용 부담은 정점 지났으나 생산자물가에 영향이 큰 경유 가격의 추가 안정 필요."
+        ],
+        "date": "2026-12-22",
+        "guid": "naver:economy:14159",
+        "title": "1월 Econ Signal; 변곡점을 가늠하는 주요국 긴축",
+        "link": "https://stock.naver.com/research/economy/14159",
+        "by": "신한투자증권"
+      },
+      {
+        "key": "nv_invest",
+        "label": "증권사 투자전략",
+        "slot": "",
+        "summary": [
+          "신규 상장 ETF(12/22) - SKY 미국 코어 반도체 액티브",
+          "SKY 미국 코어 반도체 액티브: 미국 증시에 상장된 반도체 관련 기업에 신탁재산의 60% 이상을 분산투자하는 액티브 ETF이다.",
+          "비교지수인 ‘Solactive US Semiconductors Index’는 ‘Solactive GBS Global Markets Semiconductor All Cap USD Index’의 구성 …",
+          "반도체 서비스(Semiconductor Services), 반도체 제조(Semiconductor Manufacturers), 스마트 반도체(Smart Semiconductors), 반도체 …",
+          "개별 종목의 편입 비중은 유동시가총액 가중방식으로 결정하되, 상위 5개 종목에는 각각 8%, 나머지 종목에는 각각 4%의 Cap Rate를 적용한다."
+        ],
+        "date": "2026-12-22",
+        "guid": "naver:invest:41219",
+        "title": "[New K-ETF] 미국 코어 반도체 액티브",
+        "link": "https://stock.naver.com/research/invest/41219",
+        "by": "하나증권"
+      }
     ]
   },
   "reports_used": [
@@ -4481,6 +4494,7 @@
     "naver:economy:14153",
     "naver:economy:14155",
     "naver:economy:14156",
+    "naver:economy:14159",
     "naver:invest:40559",
     "naver:invest:40569",
     "naver:invest:40571",
@@ -4541,6 +4555,7 @@
     "naver:invest:41193",
     "naver:invest:41198",
     "naver:invest:41212",
+    "naver:invest:41219",
     "naver:invest:41228",
     "naver:market:38041",
     "naver:market:38056",
@@ -4587,10 +4602,10 @@
     "naver:market:38565",
     "naver:market:38581",
     "naver:market:38593",
-    "naver:market:38606"
+    "naver:market:38606",
+    "naver:market:38619"
   ],
   "sent": [
-    "2026-12-11",
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
@@ -4603,29 +4618,10 @@
     "2026-12-21",
     "2026-12-22",
     "2026-12-23",
-    "2026-12-24"
+    "2026-12-24",
+    "2026-12-25"
   ],
   "markets_history": {
-    "2026-12-04": {
-      "KOSPI": "5,518.27",
-      "KOSDAQ": "756.13",
-      "KR 3Y": "3.77%",
-      "USD/KRW": "1,321.5",
-      "USD/JPY": "160.35",
-      "USD/EUR": "0.9236",
-      "S&P 500": "7,405.87",
-      "나스닥": "24,773.02",
-      "다우": "51,156.46",
-      "유로스톡스 50": "6,221.01",
-      "니케이 225": "61,609.90",
-      "상해종합": "3,664.02",
-      "항셍": "22,536.62",
-      "WTI": "$84.21",
-      "브렌트유": "$92.78",
-      "금": "$3,738.00",
-      "구리 (경기 선행)": "$5.6100",
-      "VIX (공포 지수)": "18.61"
-    },
     "2026-12-05": {
       "KOSPI": "5,241.55",
       "KOSDAQ": "711.39",
@@ -5084,6 +5080,27 @@
       "항셍": "22,593.49",
       "브렌트유": "$88.52",
       "VIX (공포 지수)": "15.87"
+    },
+    "2026-12-25": {
+      "KOSPI": "5,246.43",
+      "KOSDAQ": "737.23",
+      "KR 3Y": "3.46%",
+      "US 2Y": "4.86%",
+      "US 10Y": "5.03%",
+      "US 30Y": "5.43%",
+      "10Y-2Y spread": "+17bp",
+      "USD/KRW": "1,334.8",
+      "USD/JPY": "161.95",
+      "USD/EUR": "0.9350",
+      "S&P 500": "7,430.93",
+      "나스닥": "25,187.15",
+      "다우": "50,539.15",
+      "유로스톡스 50": "6,257.19",
+      "니케이 225": "60,615.39",
+      "상해종합": "3,583.72",
+      "항셍": "22,697.41",
+      "브렌트유": "$87.97",
+      "VIX (공포 지수)": "14.82"
     }
   },
   "estate": {
@@ -6425,89 +6442,240 @@
           ]
         }
       ]
+    },
+    "2026-12-25": {
+      "ydp": [
+        {
+          "title": "[속보]서울 아파트값 4주째 하락…양천·영등포도 꺾였다",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBJYm5Qc0x6MWg4emVNMDVJRlRXeFI2ZUxTTnBYWEZ2NkFBUGJlcUZXZU9KSkVYQmlsb0gzdjRTYmo1ZWF0S1h1bDNaRFhFUXlaa0l4MHg5ZEs?oc=5",
+          "outlet": "매일경제",
+          "outlets": 9,
+          "date": "12/24",
+          "others": [
+            "Chosunbiz",
+            "서울경제",
+            "스트레이트뉴스",
+            "신아일보"
+          ]
+        },
+        {
+          "title": "서울 주택공급 책임 놓고 서울시장-영등포구청장 공개 설전",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE82V1RLQ0stcmpKVVdGX2NHZ21IcEhmM3R2LWk5Nnp2XzlhZzB1XzNLR0ozQUdKS0Y2LWx4NmdDM1NHUnh2R3FDV2RCZEFmM1NyZkZVSDFqQ3BOM0HSAWBBVV95cUxQN0l3QTJXYklrZ0x5Rmw3TzE5MXJ2akN0T1JqeWFDdW52WFhUOERqSlp3V25jbkFMNXN3OGdBX0tOUmdWbUg1YlVUY0pYckpkUXRGMW9VcEw3aWMySWhZano?oc=5",
+          "outlet": "연합뉴스",
+          "outlets": 3,
+          "date": "12/24",
+          "others": [
+            "Dosya Haber",
+            "더팩트"
+          ]
+        },
+        {
+          "title": "전승관 서울시의원, 영등포 등 준공업지역 노후 아파트 정비·산업 발전 전략 주문",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE85S0doOHdIT2JfaEdzTUlrdVdWTTBzekNVdnhGMWNUSWp6X3JFeUdVbjhUOXVRclR0VTlrblBvX2M2TnNMa0VkVVhVU3J4R0JreG04MU9jMll2X1ROdkNsUnZpdE9meTE0RFZsZ05oMjk?oc=5",
+          "outlet": "더 데일리가드",
+          "outlets": 1,
+          "date": "12/24",
+          "others": []
+        },
+        {
+          "title": "KB부동산 \"2주 연속 조정받는 서울 아파트값…영등포도 꺾여\"",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAxRnpPc0YwdExIQTRLcXZEeEYyVXE1ZUZTOWI5cG9EOEcxcHdFUjdEREtqMkJYNnB1ZWpiSWk4amJGNnVSUWN0Mmp1NlJ6YnJUeWVLVDFPTDVMXzVBcjBZTEJxQnBaLWxvd1ZBeXctSmU?oc=5",
+          "outlet": "연합인포맥스",
+          "outlets": 1,
+          "date": "12/24",
+          "others": []
+        },
+        {
+          "title": "영등포자이 디그니티(조합원 취소분) 청약 (’27. 1/4~6)",
+          "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE93WTVQQWI5TXFRbjJLcHIxNklJN25helN5V21iQTE0N25IQVNLVVV1cUoydWs5MDRoSW5EckU0cXo?oc=5",
+          "outlet": "홈두부",
+          "outlets": 2,
+          "date": "12/23",
+          "others": [
+            "이즈보험"
+          ]
+        },
+        {
+          "title": "당산현대3차 재건축 정비사업전문관리업자·설계자 선정",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9tSGUtZTRxdm10WmluQS1yNHBuY2laR3BmUEV4UkRFVmRHUUs0Mm9nTEt0V1BMbzJzdWxobGxwUmxoX2U4Rk1QTjQya2JtR0JlamJsVU9UZTIwZlNWQzBGYzV6ODNrMDdaLUxrRWdRenp4N1k?oc=5",
+          "outlet": "하우징헤럴드",
+          "outlets": 2,
+          "date": "12/23",
+          "others": [
+            "한국주택경제신문"
+          ]
+        }
+      ],
+      "areas": [
+        {
+          "title": "화성특례시, 동탄2신도시 입주자대표회의와 소통간담회…주민 생활불편 해소 논의",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAtZWdRcDNIVFdYSGozd3FtY09DQlhydUxVa29GRlhQUkN6VnN5bF8xT3JhVUloOHpyVDhWUnc2bGFYZmlaNklCdDdlLUN4cWNfLUdKTHVBY0hHMEt6SmVlaHljVFZXVnAzei10RQ?oc=5",
+          "outlet": "파이낸스투데이",
+          "outlets": 3,
+          "date": "12/23",
+          "others": [
+            "경기뉴스광장",
+            "화성저널"
+          ]
+        },
+        {
+          "title": "사당5구역, 최고 20층 아파트 521세대로 재건축",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE05MTFFVVNoUXhNUnZRSVdzX04yWXpmS2RvTzFSbW9xZWZsc09jWEMtYVlmSzJ5bnRwdXB1SkpaM2lrUE43QmJORllXeDZ4UFFEUnp2UGowa3JoNkJQYllfM1Y0RG9fUkVXS2Jv0gFvQVVfeXFMTlB4U2hLem9FWXVwdDV2NkpFWmhSR3VuQ3JQcFpQam5uQmVnXzJleWd3cUtvWm5nbkFqZXZCUE5tQTVLeFF6MlAyRDVMcHZZS2I2SW5zLVVKN3BZbTNaVXo1Rzg3eXNOUEg4dEg5LWQ4?oc=5",
+          "outlet": "핫콘뉴스",
+          "outlets": 2,
+          "date": "12/22",
+          "others": [
+            "한국주택경제신문"
+          ]
+        },
+        {
+          "title": "동탄 월 200만원 이상 계약 3배로… 경기 아파트 월세 역대 최대폭 상승",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOX1U5bk92d3UzUkF5a2w3clZRRnZ1d0RoR1ZZcGNIOVcyamxoaHh6LUc4ejk4aF9hczJyTjRiNDF1dTMtakNybkdGYU4yRGM3ekFrM0VGMGNoeWZNNGFHamtFUHl2QUlqTkhFNEt3cXZ1a0p6VHdaTDhwSnhTQWtmdXNGVml0WW4tLVgzSmo5V201dTdDYmNaYdIBrAFBVV95cUxPTXhNclFQemJ5TEJXRnBqX0JSWERqbHg0WXJJSU5nbU50d0ttSUxnNzlZeng0c0lJTTBFYS1qMUIzVkhJWF8tQWhpSlc3MDhHQW1BdFROR3YzT09hVUxRZC0td0JWZE1iZXB4TVhzSi1WcU83R2VlU2w1MkVGZ3JMOFg1RjFpYUZzbk1BcmxvZHNOX24tcXBqaDNUZFctSVRfU2JCRmQ3OE5jZzVF?oc=5",
+          "outlet": "Chosunbiz",
+          "outlets": 2,
+          "date": "12/19",
+          "others": [
+            "Dosya Haber"
+          ]
+        },
+        {
+          "title": "격전지 된 동탄…포스코이앤씨 등 건설사 공급 경쟁 탄력",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBFVWlrdzlNZTRyMlRETHhyb3dlNEVNb1pYY2JUZVBIU0g0bjJhcTdXalFPcC1hb3U5enprSkJ2ZHdrYUlpaEFuMjhTeVJBcVVqZ1E?oc=5",
+          "outlet": "매일경제 마켓",
+          "outlets": 1,
+          "date": "12/23",
+          "others": []
+        }
+      ],
+      "metro": [
+        {
+          "title": "내년 서울 집값 '상저하고'…전셋값은 3.7%↑",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4xM0VOUGJybHVvVDExWXQ1ZWcxelNNZXFwa05NMlRuY1VlbFlXZWNsTTFBUGQya0pQcWI2RlVRWDFGVDM1M3cxclA0U0w3bEFLel8ydnoxMjRHSmPSAWBBVV95cUxNX3g2NTFjRmNlT1NCelVQYUdLcHd2UFg0VmQxRnFyZXVVd0dpZGVublFqVlFacXotOWdENWU5OWRKZ0p4NFJBTjlENmFXYVJGS1VwTXRXMmh3VTFad05lT0s?oc=5",
+          "outlet": "연합뉴스",
+          "outlets": 16,
+          "date": "12/23",
+          "others": [
+            "M이코노미뉴스",
+            "고령자주택신문",
+            "노컷뉴스",
+            "딜사이트"
+          ]
+        },
+        {
+          "title": "11월 서울 아파트 매매량 27% 급감… 전월세 거래도 15% '뚝'",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5lbm9jQXF2eFdDZDVoX1NZZi1HcE9EQmdsQUNtaDRzd3dPSi1GeUE1LURvNEJ3Y00yeHNJY2hlUFNkeUFpQWNfOFpFOGJZREtneFh0ZWcyZEhwQXcxWWtwblpBa1Q1VUZEN3fSAW9BVV95cUxNNjhkUmFJYmRwWEJPV0NueVBUQWh4OG90S2w3X3Nxd0hSY3dBYXJ5b1RJRFdsV2pBdXlrMlR3VTBnb3pYNTE5WTAtSDRyRVRVbW5RSEdvejMxS1k4aFR0RTY4bFA0eFVNS1hYN2w4Y1E?oc=5",
+          "outlet": "머니투데이",
+          "outlets": 17,
+          "date": "12/22",
+          "others": [
+            "SK브로드밴드 회사소개",
+            "경인방송 뉴스",
+            "국민기자뉴스",
+            "뉴데일리"
+          ]
+        },
+        {
+          "title": "“서울 전세 비상? 경기도는 전쟁”…매물 67% 증발하고 전셋값 2배 폭등",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5JZkNrT0s3dVN0ZWZDdXRRX2xMT3BBc3hYSjR5ZGFEaXRwblFPMXVVdGdZMVNuWXdYVkdhMVdtdzZjMzJGbkt6M2Y1UlNGY25QTlB3VXl0Z18?oc=5",
+          "outlet": "매일경제",
+          "outlets": 5,
+          "date": "12/21",
+          "others": [
+            "nbn 시사경제",
+            "이데일리",
+            "재경일보",
+            "핀포인트뉴스"
+          ]
+        },
+        {
+          "title": "한국부동산원, 서울 아파트값 하락폭 확대···경기는 상승세",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1qc3ZVbUR1cEVzS2NGV2FiYzB0anpPc2V0bW54MVJVX18yZUZfUkZ2NVdwdGE4YW1WenM2TElxR2M3UFV6Mjcxa3JUMkgxUGJfVTVCcFUtVFFuUW40Z0lxZEVSblJ5XzgzQ01TMQ?oc=5",
+          "outlet": "스마트비즈",
+          "outlets": 1,
+          "date": "12/24",
+          "others": []
+        },
+        {
+          "title": "강남 수억 빠질 때 영등포·도봉은 ‘신고가’…엇갈린 서울 아파트값",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9IdktlQXRvV3cta1I4ZjFxLTlkMjF0M1RzekRNTWhyTWItT2tqbFRFdGtvazBjNXluaFlTVHdMQk9EOFRhNUQtQVdyeXBlWEtMOUJWVkVwZndpMDVXSGc?oc=5",
+          "outlet": "기후에너지데이터뱅크",
+          "outlets": 2,
+          "date": "12/21",
+          "others": [
+            "에너지경제신문"
+          ]
+        }
+      ],
+      "invest": [
+        {
+          "title": "호남 반도체 산단 토지거래허가구역 94% 해제 공고(종합)",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1BSDlManRlcjZWQS1UVktLSTRqNFRVS1RDSldzRHpEQXNtREY1NWFnclBaNG9GZDBpTGI0MjlvbEtSRHliR1cyQjVrMTBZNU5XOUxnbjl6Tk5NUFnSAWBBVV95cUxQMmFxWm95NWtBVUdVd1V0YkgybzRBN1dPNHdwWXpNM0hKbWJ2LTFWTk94SURKUGtGYkpCWmVjbFhxWEpkc3NXQVZUTzl0aXEzSUVMUmhaZVUtQ0pFSUV1NGQ?oc=5",
+          "outlet": "연합뉴스",
+          "outlets": 49,
+          "date": "12/24",
+          "others": [
+            "BBS불교방송",
+            "CNB뉴스",
+            "CWN",
+            "Chosunbiz"
+          ]
+        },
+        {
+          "title": "아산-서산-당진 토지거래허가구역 지정",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5lUGFCTmxKcG1HenpDeko2RTZJb0NHLVV6X00yTWJSX3BDUFpaTU5Ra29xYkRsZDlpdDFJTzFfQ2Q1anh2d25sOXNQM05BWGxtTEExWUU5NmxvZ1NacExOMWlhQWlZN0l1M2NpaC1VdkJlSmdwZFHSAWZBVV95cUxNdEp5X1NFcHQyS2JuUVFjTmtKY1lubmVyUDhIR2MwYmpPd0tEa1FKaDBWSjdXWHdaQVZ2V005SGQ4SDNhZ0MxX3pCU2xQZ1JjTlhOREN2eDFGd0Jka2ZkdldqQkl3d0E?oc=5",
+          "outlet": "동아일보",
+          "outlets": 33,
+          "date": "12/22",
+          "others": [
+            "Chosunbiz",
+            "KBS 뉴스",
+            "MTN 머니투데이방송",
+            "YTN"
+          ]
+        },
+        {
+          "title": "李대통령, 부동산 불법투기 대책회의 주재…부동산감독원 설립 방안 논의",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5lZU9xVEVxWHU0M1BhQ2dVOXVxX0xidDYyN0ZHSnFHc2Vrc2RzMU5Rak05OUUxcGJDT0FUcmw3bHZTNnRXeVhhLVFkLTNHbWR4bWc5OGhaazktdw?oc=5",
+          "outlet": "파이낸셜뉴스",
+          "outlets": 22,
+          "date": "12/23",
+          "others": [
+            "Chosunbiz",
+            "JTBC",
+            "KBS 뉴스",
+            "MBC 뉴스"
+          ]
+        },
+        {
+          "title": "한은 \"월세 확대, 가계빚 줄이지만…저소득층 주거비 부담 우려\"",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1jeHM5bWkxQjFmazdUODg1cjNWRS0zSXVOU0wyQWFTWEF5SWJtZ2hmdzdhVG1oRVFxeGR6bWlqalgyQjRvc0JxUTNweHhEdnhFYTZmdjhLSUlmZw?oc=5",
+          "outlet": "파이낸셜뉴스",
+          "outlets": 17,
+          "date": "12/23",
+          "others": [
+            "CNB뉴스",
+            "경기신문",
+            "경기일보",
+            "공뉴스"
+          ]
+        },
+        {
+          "title": "LH, 수도권 민간택지 미분양 매입확약…PF 부담 낮춰 조기착공 유도",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1GM1lhVVExdmJUU0M3ZGRDUWpWM2ZEZEhzLXBZRUtmaEFsOVhMMEd1aU1jQUpVRVdEc2ZtY2R6TjJiUEV5d2x6cUM4eTF5M0FoaEt0TkhiWHF5OF9KZlpoQtIBeEFVX3lxTE9HNHlrSjBaeVVyemV6aVNMcTdJbmlPV1FBTTBISHdlY2NBa1ZILXN0dzQyckdaalBNS2N1c0ZDUjFWMk01b0R0Wm5yUktadFlwTVhQYzFrMlJOazY0MjNlU2NBN1hqbmJ1el9nTzBSbHVTOGxDQ2R5Rw?oc=5",
+          "outlet": "뉴시스",
+          "outlets": 10,
+          "date": "12/23",
+          "others": [
+            "더팩트",
+            "라이센스뉴스",
+            "베타뉴스",
+            "아시아투데이"
+          ]
+        }
+      ]
     }
   },
   "estate_seen": [
-    [
-      "2026-12-11",
-      "쪽방촌, 용적률 800% 고밀개발…영등포 등 4400가구 공급"
-    ],
-    [
-      "2026-12-11",
-      "서울 아파트 증여 5년만에 최대… 동작·영등포, 강남3구 앞질렀다"
-    ],
-    [
-      "2026-12-11",
-      "영등포 쪽방촌 공공개발로 주거복지·주택공급 ‘두토끼’ 잡는다"
-    ],
-    [
-      "2026-12-11",
-      "100년 전부터 영등포 성매매...'작은방 다닥다닥' 건물주 일본인이었다"
-    ],
-    [
-      "2026-12-11",
-      "재개발 이주 지연에 안전 사각지대…서울시, 영등포 쪽방촌 화재안전 강화"
-    ],
-    [
-      "2026-12-11",
-      "서울 아파트 상승거래 5개월 연속 감소…영등포·강서 등 서남권은 상승"
-    ],
-    [
-      "2026-12-11",
-      "반세권도 집값 열기 식나 … 동탄 상승폭 '반토막'"
-    ],
-    [
-      "2026-12-11",
-      "[아유경제_부동산] 서초로 및 사당ㆍ이수 지구단위계획 높이 제한 완화… 이동노동자 쉼터 설치 땐 용적률 혜택"
-    ],
-    [
-      "2026-12-11",
-      "동탄 묶자 옆 동네 병점 84㎡ 10억 돌파… 규제지역보다 더 올랐다"
-    ],
-    [
-      "2026-12-11",
-      "GTX-A 동탄 집값 효과 29.2%…D·E·F 예정지 하남·부천·남양주는"
-    ],
-    [
-      "2026-12-11",
-      "'최장 상승' 끝낸 서울 집값, 2주 연속 하락…강남·한강벨트 낙폭 확대"
-    ],
-    [
-      "2026-12-11",
-      "한국부동산원, 전국 아파트 매매 0.02%·전세 0.07% 상승…서울 매매는 0.05% 하락"
-    ],
-    [
-      "2026-12-11",
-      "94주간 집값 상승폭, 2017년의 두 배…성동·마포 많이 올라"
-    ],
-    [
-      "2026-12-11",
-      "서울 매물 40% 증가… 강남 매물 소진에 최대 8년 걸려 [서울 아파트 매물 양극화]"
-    ],
-    [
-      "2026-12-11",
-      "강남보다 동작·종로가 더 비싸…분상제가 뒤집은 서울 분양가 지도"
-    ],
-    [
-      "2026-12-11",
-      "금리 인상에도 지난달 가계대출 4조7000억원 늘어…대부분 주담대"
-    ],
-    [
-      "2026-12-11",
-      "\"집 샀다고 전기·수도·교통카드까지 뒤지나\" 추미애 경기도의 '토허제 단속 강화'"
-    ],
-    [
-      "2026-12-11",
-      "'재초환 폐지' 청원 5만명 돌파…국회 상임위 회부"
-    ],
-    [
-      "2026-12-11",
-      "'재산권 침해 논란' 토지거래허가제 폐지 법안 발의"
-    ],
-    [
-      "2026-12-11",
-      "서초 '디에이치 반포124' 5007가구…분상제 청약 경쟁률에 촉각"
-    ],
     [
       "2026-12-18",
       "대신자산신탁, 문래두산아파트 재건축 협약…627가구 조성"
@@ -6587,6 +6755,86 @@
     [
       "2026-12-18",
       "‘닥공’ 외쳐도…부동산 공급 법안 3건 중 2건 발 묶여"
+    ],
+    [
+      "2026-12-25",
+      "[속보]서울 아파트값 4주째 하락…양천·영등포도 꺾였다"
+    ],
+    [
+      "2026-12-25",
+      "서울 주택공급 책임 놓고 서울시장-영등포구청장 공개 설전"
+    ],
+    [
+      "2026-12-25",
+      "전승관 서울시의원, 영등포 등 준공업지역 노후 아파트 정비·산업 발전 전략 주문"
+    ],
+    [
+      "2026-12-25",
+      "KB부동산 \"2주 연속 조정받는 서울 아파트값…영등포도 꺾여\""
+    ],
+    [
+      "2026-12-25",
+      "영등포자이 디그니티(조합원 취소분) 청약 (’27. 1/4~6)"
+    ],
+    [
+      "2026-12-25",
+      "당산현대3차 재건축 정비사업전문관리업자·설계자 선정"
+    ],
+    [
+      "2026-12-25",
+      "화성특례시, 동탄2신도시 입주자대표회의와 소통간담회…주민 생활불편 해소 논의"
+    ],
+    [
+      "2026-12-25",
+      "사당5구역, 최고 20층 아파트 521세대로 재건축"
+    ],
+    [
+      "2026-12-25",
+      "동탄 월 200만원 이상 계약 3배로… 경기 아파트 월세 역대 최대폭 상승"
+    ],
+    [
+      "2026-12-25",
+      "격전지 된 동탄…포스코이앤씨 등 건설사 공급 경쟁 탄력"
+    ],
+    [
+      "2026-12-25",
+      "내년 서울 집값 '상저하고'…전셋값은 3.7%↑"
+    ],
+    [
+      "2026-12-25",
+      "11월 서울 아파트 매매량 27% 급감… 전월세 거래도 15% '뚝'"
+    ],
+    [
+      "2026-12-25",
+      "“서울 전세 비상? 경기도는 전쟁”…매물 67% 증발하고 전셋값 2배 폭등"
+    ],
+    [
+      "2026-12-25",
+      "한국부동산원, 서울 아파트값 하락폭 확대···경기는 상승세"
+    ],
+    [
+      "2026-12-25",
+      "강남 수억 빠질 때 영등포·도봉은 ‘신고가’…엇갈린 서울 아파트값"
+    ],
+    [
+      "2026-12-25",
+      "호남 반도체 산단 토지거래허가구역 94% 해제 공고(종합)"
+    ],
+    [
+      "2026-12-25",
+      "아산-서산-당진 토지거래허가구역 지정"
+    ],
+    [
+      "2026-12-25",
+      "李대통령, 부동산 불법투기 대책회의 주재…부동산감독원 설립 방안 논의"
+    ],
+    [
+      "2026-12-25",
+      "한은 \"월세 확대, 가계빚 줄이지만…저소득층 주거비 부담 우려\""
+    ],
+    [
+      "2026-12-25",
+      "LH, 수도권 민간택지 미분양 매입확약…PF 부담 낮춰 조기착공 유도"
     ]
   ],
   "estate_deals": {
@@ -7202,12 +7450,13 @@
     "2026-11-27",
     "2026-12-04",
     "2026-12-11",
-    "2026-12-18"
+    "2026-12-18",
+    "2026-12-25"
   ],
   "estate_sig": {
-    "2026-12-04": "b0af962358",
     "2026-12-11": "b0af962358",
-    "2026-12-18": "b0af962358"
+    "2026-12-18": "b0af962358",
+    "2026-12-25": "b0af962358"
   },
   "estate_deals_seen2": [
     "000ba2854a03",
@@ -8784,24 +9033,6 @@
     "fff00dbd1989"
   ],
   "news_english": {
-    "2026-11-16": [
-      {
-        "en": "fuel",
-        "ko": "(감정·현상을) 부추기다, 키우다",
-        "sentence": "‘Risk multiplier’: super El Niño looms over Cop31 as climate pattern fuels global disasters.",
-        "match": "fuels",
-        "link": "https://www.theguardian.com/environment/2026/nov/15/el-nino-cop31-turkey-climate",
-        "source": "Guardian Environment"
-      },
-      {
-        "en": "rate hike",
-        "ko": "금리 인상",
-        "sentence": "Euro zone inflation hits 4% for first time in three years as interest rate hike looms.",
-        "match": "rate hike",
-        "link": "https://www.cnbc.com/2026/11/04/euro-zone-cpi-inflation-october-ecb-rate-hike.html",
-        "source": "CNBC Economy"
-      }
-    ],
     "2026-11-17": [
       {
         "en": "labor market",
@@ -9323,6 +9554,24 @@
         "link": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
         "source": "CNBC Economy"
       }
+    ],
+    "2026-12-25": [
+      {
+        "en": "roll out",
+        "ko": "출시하다, 단계적으로 도입하다",
+        "sentence": "Meta Ray-Ban smart glasses, which were rolled out in 2021, have swiftly grown in popularity around the world, with more than 7m of the AI-powered devices sold last year.",
+        "match": "rolled out",
+        "link": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns",
+        "source": "Guardian Business"
+      },
+      {
+        "en": "amid",
+        "ko": "~ 가운데, ~ 속에서",
+        "sentence": "Liesman: Amid renewed pressure, Warsh is set to defy Trump on rates…again.",
+        "match": "Amid",
+        "link": "https://www.cnbc.com/2026/12/09/kevin-warsh-trump-fed-rate-hike.html",
+        "source": "CNBC Economy"
+      }
     ]
   },
   "plant": {
@@ -9740,6 +9989,22 @@
         "title": "P&ID Development 마일스톤 정리 :: IFR, IFA, IFD, IFC, IFH, IFE, As-built의 의미와 흐름",
         "link": "https://blog.naver.com/palmarius/224327918547",
         "summary": "1️⃣ P&ID Development 마일스톤의 의미와 흐름 2️⃣ IFR, IFA, IFD, IFC의 단계별 목적과 차이"
+      }
+    ],
+    "2026-12-25": [
+      {
+        "kind": "새 글",
+        "label": "배관기술",
+        "title": "CSO와 CSC(Car Seal Open, Car Seal Closed)의 의미와 표기 | 배관기술",
+        "link": "https://blog.naver.com/palmarius/224517677400",
+        "summary": "CSO(Car Seal Open)와 CSC(Car Seal Closed)의 의미와 표기 밸브를 열린 상태나 닫힌 상태로 봉인해 두는 CSO와 CSC가 NO, NC, LO, LC와 어떻게 다른지, P&ID 표기와 봉인을 푸는 관리 절차를 설명한다."
+      },
+      {
+        "kind": "이어 읽기",
+        "label": "배관기술",
+        "title": "플랜트 배관재료 : 금속재료의 구조와 특성 (2) (FCC, BCC, HCP, 면심입방구조, 체심입방구조, 육방조밀충진구조, 원자 충진도, 슬립면 방향)",
+        "link": "https://blog.naver.com/palmarius/222617596901",
+        "summary": "금속 재료를 구성하는 금속원자들은 금속 결합을 한다. 금속 결합은 본질적으로 결합의 방향성이 없으므로 인접 원자의 수, 위치가 제한되지 않는다."
       }
     ]
   },
@@ -11439,6 +11704,10 @@
     "224527178468": [
       "배관기술",
       "증기트랩 배관 AutoCAD 파일 12개 공유(DWG) Steam Trap Piping :: 드립 포켓, 역버킷식 트랩, 플로트 온도조절식 트랩, 온도조절식 트랩 | 건축기계설비"
+    ],
+    "224517677400": [
+      "배관기술",
+      "CSO와 CSC(Car Seal Open, Car Seal Closed)의 의미와 표기 | 배관기술"
     ]
   },
   "plant_seen": [
@@ -11449,6 +11718,7 @@
     "222615056766",
     "222616610826",
     "222617416985",
+    "222617596901",
     "222630496115",
     "222631179554",
     "222631915142",
@@ -11487,6 +11757,7 @@
     "224503333785",
     "224504602476",
     "224513826379",
+    "224517677400",
     "224518582467",
     "224520837124",
     "224521844168",
@@ -11496,37 +11767,6 @@
     "224527178468"
   ],
   "blogs": {
-    "2026-12-11": [
-      {
-        "label": "메르의 블로그",
-        "posts": [
-          {
-            "title": "엔비디아 10-Q 보고서의 숨겨진 내용",
-            "link": "https://blog.naver.com/ranto28/224511321393",
-            "category": "경제/주식/국제정세/사회"
-          },
-          {
-            "title": "연준과 워시의 매파본능이 나왔다 (feat 점도표와 중립금리)",
-            "link": "https://blog.naver.com/ranto28/224510675510",
-            "category": "피드메이커4기(경제)"
-          }
-        ],
-        "more": 0,
-        "home": "https://blog.naver.com/ranto28"
-      },
-      {
-        "label": "이것 또한 지나가리라",
-        "posts": [
-          {
-            "title": "몇 개의 그래프들  - SW 및 플랫폼 기업들의 주가 차별화",
-            "link": "https://blog.naver.com/tosoha1/224511268341",
-            "category": "Investment"
-          }
-        ],
-        "more": 0,
-        "home": "https://blog.naver.com/tosoha1"
-      }
-    ],
     "2026-12-12": [
       {
         "label": "메르의 블로그",
@@ -11838,6 +12078,42 @@
         "more": 0,
         "home": "https://blog.naver.com/ranto28"
       }
+    ],
+    "2026-12-25": [
+      {
+        "label": "메르의 블로그",
+        "posts": [
+          {
+            "title": "크리스마스에 읽는 제주도 이야기",
+            "link": "https://blog.naver.com/ranto28/224529139121",
+            "category": "건강/의학/맛집/일상/역사등"
+          },
+          {
+            "title": "주절주절...오늘 못하면 평생 하지 못하는 것, 블로그 조회수 1억",
+            "link": "https://blog.naver.com/ranto28/224529747986",
+            "category": "주절주절"
+          },
+          {
+            "title": "엔비디아의 신용등급이 떨어진 비밀",
+            "link": "https://blog.naver.com/ranto28/224528705258",
+            "category": "피드메이커4기(경제)"
+          }
+        ],
+        "more": 0,
+        "home": "https://blog.naver.com/ranto28"
+      },
+      {
+        "label": "이것 또한 지나가리라",
+        "posts": [
+          {
+            "title": "몇 개의 그래프들 - 인터넷버블 시기 IPO, 당시의 드러켄밀러, 워렌버핏",
+            "link": "https://blog.naver.com/tosoha1/224529898295",
+            "category": "Investment"
+          }
+        ],
+        "more": 0,
+        "home": "https://blog.naver.com/tosoha1"
+      }
     ]
   },
   "blogs_seen": [
@@ -11911,12 +12187,16 @@
     "https://blog.naver.com/ranto28/224526127229",
     "https://blog.naver.com/ranto28/224527449434",
     "https://blog.naver.com/ranto28/224527682116",
+    "https://blog.naver.com/ranto28/224528705258",
+    "https://blog.naver.com/ranto28/224529139121",
+    "https://blog.naver.com/ranto28/224529747986",
     "https://blog.naver.com/tosoha1/224496213240",
     "https://blog.naver.com/tosoha1/224504310783",
     "https://blog.naver.com/tosoha1/224505730160",
     "https://blog.naver.com/tosoha1/224511268341",
     "https://blog.naver.com/tosoha1/224513704105",
     "https://blog.naver.com/tosoha1/224519127196",
-    "https://blog.naver.com/tosoha1/224523515113"
+    "https://blog.naver.com/tosoha1/224523515113",
+    "https://blog.naver.com/tosoha1/224529898295"
   ]
 }
