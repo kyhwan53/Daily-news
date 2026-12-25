@@ -1338,7 +1338,8 @@
     "2026-12-22": [],
     "2026-12-23": [],
     "2026-12-24": [],
-    "2026-12-25": []
+    "2026-12-25": [],
+    "2026-12-26": []
   },
   "articles": {
     "2026-10-11": [
@@ -3021,6 +3022,32 @@
         "link": "https://www.theguardian.com/environment/2026/dec/24/devon-plans-for-39000-trees-to-restore-rainforest",
         "summary": "Devon Wildlife Trust given first option to buy 50-hectare Muxworthy site in Exmoor national park, where it proposes to plant 39,000 trees A wooded ravine in Exmoor national park could become a temperate rainforest under plans to plant 39,00…"
       }
+    ],
+    "2026-12-26": [
+      {
+        "label": "Guardian World",
+        "section": "top",
+        "guid": "https://www.theguardian.com/world/2026/dec/25/pope-leo-laments-darkness-of-wars-warns-ai-risks-christmas-message",
+        "title": "Pope Leo laments ‘darkness of wars’ and warns of AI risks in Christmas message",
+        "link": "https://www.theguardian.com/world/2026/dec/25/pope-leo-laments-darkness-of-wars-warns-ai-risks-christmas-message",
+        "summary": "Pontiff decries civilian suffering in Ukraine, Sudan and Gaza and ‘grave violations of international humanitarian law’ Pope Leo has lamented the “darkness of wars” while reiterating warnings over the risks associated with artificial intelli…"
+      },
+      {
+        "label": "BBC Business",
+        "section": "business",
+        "guid": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o#0",
+        "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
+        "link": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
+        "summary": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100."
+      },
+      {
+        "label": "NPR Climate",
+        "section": "environment",
+        "guid": "https://www.npr.org/2026/12/25/nx-s1-6092052/storms-continue-to-disrupt-travel-as-the-holidays-provide-no-break-from-winters-grasp",
+        "title": "Storms continue to disrupt travel as the holidays provide no break from winter's grasp",
+        "link": "https://www.npr.org/2026/12/25/nx-s1-6092052/storms-continue-to-disrupt-travel-as-the-holidays-provide-no-break-from-winters-grasp",
+        "summary": "Storms that forced hundreds of flight delays and cancellations and disrupted holiday travel plans for thousands of travelers are continuing into the long weekend."
+      }
     ]
   },
   "articles_used": [
@@ -3087,6 +3114,7 @@
     "https://www.bbc.co.uk/news/articles/cr93z1e87e0do#2",
     "https://www.bbc.co.uk/news/articles/cre3dj5n7dpwo#0",
     "https://www.bbc.co.uk/news/articles/crn88j3z3w00o#0",
+    "https://www.bbc.co.uk/news/articles/crpddvjpyx50o#0",
     "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo#0",
     "https://www.bbc.co.uk/news/articles/cw1mdlv0k2r4o#1",
     "https://www.bbc.co.uk/news/articles/cw987343352go#0",
@@ -3140,6 +3168,7 @@
     "https://www.npr.org/2026/12/18/g-s1-160229/up-first-newsletter-epstein-bill-veto-luigi-mangione-jacky-liang-lutnick-testimony",
     "https://www.npr.org/2026/12/18/nx-s1-5823849/e15-cheaper-gasoline-ethanol-farm-bill",
     "https://www.npr.org/2026/12/19/nx-s1-6071666-e1/buy-now-pay-later-loans-being-used-more-and-more-for-groceries",
+    "https://www.npr.org/2026/12/25/nx-s1-6092052/storms-continue-to-disrupt-travel-as-the-holidays-provide-no-break-from-winters-grasp",
     "https://www.npr.org/sections/planet-money/2026/10/09/nx-s1-5995606/why-american-investors-love-european-defense-startups",
     "https://www.npr.org/sections/planet-money/2026/10/16/nx-s1-6001828/what-this-bankruptcy-says-about-ai-startups",
     "https://www.npr.org/sections/planet-money/2026/11/02/g-s1-151009/two-economists-studied-californias-billionaire-tax-they-reached-wildly-different-conclusions",
@@ -3220,6 +3249,7 @@
     "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions",
     "https://www.theguardian.com/world/2026/dec/23/gadi-eisenkot-donald-trump-meeting-netanyahu-israel",
     "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
+    "https://www.theguardian.com/world/2026/dec/25/pope-leo-laments-darkness-of-wars-warns-ai-risks-christmas-message",
     "https://www.theguardian.com/world/2026/nov/07/paraguay-ueno-bank-collapse-santiago-pena",
     "https://www.theguardian.com/world/2026/nov/10/french-police-raid-ritz-hotel-in-mohamed-al-fayed-sexual-abuse-investigation",
     "https://www.theguardian.com/world/2026/nov/17/how-ukraine-struck-kerch-bridge-symbol-vladimir-putin-rule",
@@ -3595,14 +3625,6 @@
         "previous": ""
       },
       {
-        "title": "Foreign Direct Investment ytd/y",
-        "country": "CNY",
-        "date": "2026-12-25T02:02:00-05:00",
-        "impact": "Low",
-        "forecast": "",
-        "previous": "-2.4%"
-      },
-      {
         "title": "German Bank Holiday",
         "country": "EUR",
         "date": "2026-12-25T02:02:00-05:00",
@@ -3627,6 +3649,14 @@
         "previous": ""
       },
       {
+        "title": "Foreign Direct Investment ytd/y",
+        "country": "CNY",
+        "date": "2026-12-25T04:00:00-05:00",
+        "impact": "Low",
+        "forecast": "",
+        "previous": "-2.4%"
+      },
+      {
         "title": "Bank Holiday",
         "country": "CAD",
         "date": "2026-12-25T08:00:00-05:00",
@@ -3645,56 +3675,6 @@
     ]
   },
   "reports": {
-    "2026-12-12": [
-      {
-        "key": "nv_us_close",
-        "label": "미국 시황 리포트",
-        "slot": "overnight",
-        "summary": [
-          "끈적한 물가 속 연준의 추가 긴축 신호에 더해 엔비디아가 투자한 Nscale의 데이터센터 공사 중단이 AI 자금조달 불안을 키우며 4대 지수가 일제히 3% 안팎 급락했습니다.",
-          "안전자산인 금(-2.54%)마저 밀리고 비트코인은 -6%대로 무너져 피할 곳 없는 리스크오프 하루였습니다."
-        ],
-        "date": "2026-12-11",
-        "guid": "naver:market:38488",
-        "title": "유안타 AI 미국 주식시장 마감 시황 (26.12.11)",
-        "link": "https://stock.naver.com/research/market/38488",
-        "by": "유안타증권"
-      },
-      {
-        "key": "nv_economy",
-        "label": "증권사 경제분석",
-        "slot": "",
-        "summary": [
-          "11월 미국 소비자물가는 전년동월대비 3.7%(전월대비 -0.1%), 근원 물가는 전년동월대비 2.9%(전월대비 +0.2%) 오르며 예상치 부합.",
-          "에너지와 주거 제외 서비스 물가(Supercore CPI)는 전월대비 0.45% 상승",
-          "상품: YoY +3.8%, MoM -0.8%.",
-          "차량 연료(-8.1%) 물가가 급락했고 중고차(-1.6%) 물가 또한 재차 하락.",
-          "서비스: YoY +3.6%, MoM +0.3%."
-        ],
-        "date": "2026-12-11",
-        "guid": "naver:economy:14130",
-        "title": "11월 미국 CPI: 유가 빼면 여전한 압력",
-        "link": "https://stock.naver.com/research/economy/14130",
-        "by": "한화투자증권"
-      },
-      {
-        "key": "nv_invest",
-        "label": "증권사 투자전략",
-        "slot": "",
-        "summary": [
-          "\" 2026/12월 연준은 기준금리를 예상대로 인상했음(4.0~4.25%, 12명 만장일치).",
-          "\" 1) 성명서에서는 지난 10월 ‘더 많은 정보를 축적해야’하는 언급이 제외된 것을 제외하면 거의 변화는 없었음.",
-          "\" 2) 점도표 상으로 내년 기준금리가 지난 9월 4.1%에서 4.6%로 50bp 상향됨.",
-          "\" 3) 그러나 워시 의장의 기자회견은 상대적으로 비둘기적이었음.",
-          "\" 결론적으로, 미국 연준의 금리인상 기조는 2027년 1Q까지 이어질 가능성이 높음."
-        ],
-        "date": "2026-12-10",
-        "guid": "naver:invest:41117",
-        "title": "Equity Strategy - 12월 FOMC회의: 예정된 수순",
-        "link": "https://stock.naver.com/research/invest/41117",
-        "by": "유진투자증권"
-      }
-    ],
     "2026-12-13": [
       {
         "key": "nv_economy",
@@ -4411,6 +4391,42 @@
         "link": "https://stock.naver.com/research/invest/41219",
         "by": "하나증권"
       }
+    ],
+    "2026-12-26": [
+      {
+        "key": "nv_economy",
+        "label": "증권사 경제분석",
+        "slot": "",
+        "summary": [
+          "어제 발표된 정부의 2027년 경제정책방향은 반도체 중심의 높은 성장세를 유지하는 가운데 성장의 성과를 내수와 경제 전반으로 확산하는 데 중점을 두고 있다.",
+          "일반적으로 금융시장의 비관론이 실물경제의 둔화 가능성을 반영하는 경우 향후 경제성장률과 기업이익 전망치의 하향 조정이 수반된다.",
+          "주요 경제전망 기관들은 2027 년 글로벌 경제가 국제유가의 점진적인 하향 안정화와 AI 관련 투자 확대에 힘입어 비교적 견조한 성장세를 유지할 것으로 보고 있다.",
+          "미국 경제는 소비와 기업투자를 중심으로 민간 국내 최종수요가 견조한 흐름을 이어가며 2%대의 양호한 성장세를 유지할 것으로 예상한다.",
+          "생성형 AI 활용률 상승과 업무용 AI 서비스 확산에 따른 추론 수요 증가도 관련 인프라 투자의 지속성을 뒷받침할 전망이다."
+        ],
+        "date": "2026-12-23",
+        "guid": "naver:economy:14161",
+        "title": "(매크로 따라잡기) 성장의 총량보다 구성이 중요해지는 시기",
+        "link": "https://stock.naver.com/research/economy/14161",
+        "by": "키움증권"
+      },
+      {
+        "key": "nv_invest",
+        "label": "증권사 투자전략",
+        "slot": "",
+        "summary": [
+          "FX: 유로화, 달러 흐름에 연동하며 강보합",
+          "달러화는 미국 소비자신뢰지수 부진과 PCE 물가 발표를 앞둔 차익실현 매물 출회 등에 소폭 하락.",
+          "미국 12월 컨퍼런스보드 소비자신뢰지수가 전월 102.4에서 92.2로 큰 폭 하락하며 시장 예상을 하회한 가운데 성탄절 연휴를 앞두고 거래량이 감소하면서 달러화는 소폭 약세.",
+          "미 국채금리는 장 초반 국제유가 상승에 따른 인플레이션 경계감에 상승했으나 미국의 대중국 반도체 수출 규제 강화 소식에 기술주가 급락하면서 상승폭을 반납.",
+          "11월 PCE 물가 발표를 앞두고 내년 1월 연준의 추가 금리 인상 확률이 82.7% 수준을 유지한 가운데 국제유가 상승과 위험자산 투자심리 위축은 달러의 하락폭을 제한."
+        ],
+        "date": "2026-12-23",
+        "guid": "naver:invest:41225",
+        "title": "12/23 달러, 지표 부진 속 약보합",
+        "link": "https://stock.naver.com/research/invest/41225",
+        "by": "키움증권"
+      }
     ]
   },
   "reports_used": [
@@ -4495,6 +4511,7 @@
     "naver:economy:14155",
     "naver:economy:14156",
     "naver:economy:14159",
+    "naver:economy:14161",
     "naver:invest:40559",
     "naver:invest:40569",
     "naver:invest:40571",
@@ -4556,6 +4573,7 @@
     "naver:invest:41198",
     "naver:invest:41212",
     "naver:invest:41219",
+    "naver:invest:41225",
     "naver:invest:41228",
     "naver:market:38041",
     "naver:market:38056",
@@ -4606,7 +4624,6 @@
     "naver:market:38619"
   ],
   "sent": [
-    "2026-12-12",
     "2026-12-13",
     "2026-12-14",
     "2026-12-15",
@@ -4619,33 +4636,10 @@
     "2026-12-22",
     "2026-12-23",
     "2026-12-24",
-    "2026-12-25"
+    "2026-12-25",
+    "2026-12-26"
   ],
   "markets_history": {
-    "2026-12-05": {
-      "KOSPI": "5,241.55",
-      "KOSDAQ": "711.39",
-      "KR 3Y": "3.74%",
-      "US 2Y": "4.86%",
-      "US 10Y": "5.08%",
-      "US 30Y": "5.42%",
-      "10Y-2Y spread": "+22bp",
-      "USD/KRW": "1,319.8",
-      "USD/JPY": "161.05",
-      "USD/EUR": "0.9258",
-      "S&P 500": "7,296.85",
-      "나스닥": "24,186.78",
-      "다우": "50,760.67",
-      "유로스톡스 50": "6,201.54",
-      "니케이 225": "59,944.73",
-      "상해종합": "3,618.69",
-      "항셍": "22,272.52",
-      "WTI": "$83.17",
-      "브렌트유": "$91.58",
-      "금": "$3,782.40",
-      "구리 (경기 선행)": "$5.5920",
-      "VIX (공포 지수)": "21.79"
-    },
     "2026-12-06": {
       "KOSPI": "5,241.55",
       "KOSDAQ": "711.39",
@@ -5100,6 +5094,27 @@
       "상해종합": "3,583.72",
       "항셍": "22,697.41",
       "브렌트유": "$87.97",
+      "VIX (공포 지수)": "14.82"
+    },
+    "2026-12-26": {
+      "KOSPI": "5,246.43",
+      "KOSDAQ": "737.23",
+      "KR 3Y": "3.46%",
+      "US 2Y": "4.86%",
+      "US 10Y": "5.03%",
+      "US 30Y": "5.43%",
+      "10Y-2Y spread": "+17bp",
+      "USD/KRW": "1,334.8",
+      "USD/JPY": "161.95",
+      "USD/EUR": "0.9350",
+      "S&P 500": "7,430.93",
+      "나스닥": "25,187.15",
+      "다우": "50,539.15",
+      "유로스톡스 50": "6,257.19",
+      "니케이 225": "60,245.04",
+      "상해종합": "3,557.74",
+      "항셍": "22,697.41",
+      "브렌트유": "$88.22",
       "VIX (공포 지수)": "14.82"
     }
   },
@@ -9033,24 +9048,6 @@
     "fff00dbd1989"
   ],
   "news_english": {
-    "2026-11-17": [
-      {
-        "en": "labor market",
-        "ko": "노동 시장",
-        "sentence": "Job openings posted big September gain in positive sign for labor market ahead of payrolls report.",
-        "match": "labor market",
-        "link": "https://www.cnbc.com/2026/11/03/job-openings-posted-big-september-gain-in-positive-sign-for-labor-market-ahead-of-payrolls-report.html",
-        "source": "CNBC Economy"
-      },
-      {
-        "en": "take over",
-        "ko": "인수하다, 장악하다",
-        "sentence": "Who is Nvidia's interim CEO Colette Kress - and who could take over permanently?",
-        "match": "take over",
-        "link": "https://www.bbc.co.uk/news/articles/cqgm37dv20e8o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Business"
-      }
-    ],
     "2026-11-18": [
       {
         "en": "comply with",
@@ -9572,6 +9569,24 @@
         "link": "https://www.cnbc.com/2026/12/09/kevin-warsh-trump-fed-rate-hike.html",
         "source": "CNBC Economy"
       }
+    ],
+    "2026-12-26": [
+      {
+        "en": "crack down on",
+        "ko": "~을 단속하다, 엄중히 다스리다",
+        "sentence": "Exclusive: Corporation tax, VAT and PAYE outstanding shows UK ‘running on very thin margins’, says expert Britain’s tax authority was owed £27bn in overdue payments this autumn despite continued attempts to crack down on the issue, suggesting many organisations are still struggling to find money to ",
+        "match": "crack down on",
+        "link": "https://www.theguardian.com/politics/2026/dec/25/hmrc-overdue-tax-vat-paye",
+        "source": "Guardian Business"
+      },
+      {
+        "en": "settle",
+        "ko": "합의하다, (분쟁을) 해결하다",
+        "sentence": "South Korea's 'divorce of the century' closes as court confirms $700m settlement.",
+        "match": "settlement",
+        "link": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business"
+      }
     ]
   },
   "plant": {
@@ -10005,6 +10020,22 @@
         "title": "플랜트 배관재료 : 금속재료의 구조와 특성 (2) (FCC, BCC, HCP, 면심입방구조, 체심입방구조, 육방조밀충진구조, 원자 충진도, 슬립면 방향)",
         "link": "https://blog.naver.com/palmarius/222617596901",
         "summary": "금속 재료를 구성하는 금속원자들은 금속 결합을 한다. 금속 결합은 본질적으로 결합의 방향성이 없으므로 인접 원자의 수, 위치가 제한되지 않는다."
+      }
+    ],
+    "2026-12-26": [
+      {
+        "kind": "이어 읽기",
+        "label": "배관기술",
+        "title": "플랜트 배관재료 : 결정 결함과 비정질 구조 (1) (결함, 점결함, 0차원 결함, 점결함의 종류, Schottky 결함, Frenkel 결함, 0차원 결함과 광학적 성질)",
+        "link": "https://blog.naver.com/palmarius/222618668519",
+        "summary": "보통의 재료과학, 재료물성 등 유명한 기본 교과서들은 기계공학뿐만 아니라 신소재공학(재료공학), 화학공학 등 다양한 공학 분야의 기본이론 전반을 체계화하고, 논리체계를 구성하다 보니 특별히 의식하지 않고 넘어가다"
+      },
+      {
+        "kind": "이어 읽기",
+        "label": "재료역학 톺아보기",
+        "title": "하중의 개념, 외력과 내력의 구분, 하중의 작용방향, 분포상태, 작용시간, 작용위치에 따른 분류, 인장, 압축, 전단, 굽힘, 비틀림, 정하중, 동하중, 사하중, 활하중, 등",
+        "link": "https://blog.naver.com/palmarius/222801208839",
+        "summary": "기계, 구조물 등의 물체에 작용하는 외력을 하중(load)라 한다. 기계의 역할은 기본적으로 외부에서 공급받은 에너지를 필요한 기계적 운동 또는 일로 변환시키는 것이다."
       }
     ]
   },
@@ -11719,6 +11750,7 @@
     "222616610826",
     "222617416985",
     "222617596901",
+    "222618668519",
     "222630496115",
     "222631179554",
     "222631915142",
@@ -11735,6 +11767,7 @@
     "222706083121",
     "222706686590",
     "222769276493",
+    "222801208839",
     "223712962848",
     "223714861180",
     "223867117043",
@@ -11767,25 +11800,6 @@
     "224527178468"
   ],
   "blogs": {
-    "2026-12-12": [
-      {
-        "label": "메르의 블로그",
-        "posts": [
-          {
-            "title": "겨울 굴과 노로바이러스, 그리고 남포동 포장마차",
-            "link": "https://blog.naver.com/ranto28/224512395482",
-            "category": "건강/의학/맛집/일상/역사등"
-          },
-          {
-            "title": "데이터센터 공사가 멈췄다. (feat 엔비디아, 앤트로픽, 엔스케일)",
-            "link": "https://blog.naver.com/ranto28/224511886788",
-            "category": "경제/주식/국제정세/사회"
-          }
-        ],
-        "more": 0,
-        "home": "https://blog.naver.com/ranto28"
-      }
-    ],
     "2026-12-13": [
       {
         "label": "메르의 블로그",
@@ -12114,6 +12128,25 @@
         "more": 0,
         "home": "https://blog.naver.com/tosoha1"
       }
+    ],
+    "2026-12-26": [
+      {
+        "label": "메르의 블로그",
+        "posts": [
+          {
+            "title": "한국은행이 세종시로 가도 될까? (feat. 미국, 스위스, 브라질)",
+            "link": "https://blog.naver.com/ranto28/224530689715",
+            "category": "경제/주식/국제정세/사회"
+          },
+          {
+            "title": "2년 9개월전 효성그룹 조석래 회장의 사망이 갑자기 주목받는 이유",
+            "link": "https://blog.naver.com/ranto28/224529998970",
+            "category": "경제/주식/국제정세/사회"
+          }
+        ],
+        "more": 0,
+        "home": "https://blog.naver.com/ranto28"
+      }
     ]
   },
   "blogs_seen": [
@@ -12190,6 +12223,8 @@
     "https://blog.naver.com/ranto28/224528705258",
     "https://blog.naver.com/ranto28/224529139121",
     "https://blog.naver.com/ranto28/224529747986",
+    "https://blog.naver.com/ranto28/224529998970",
+    "https://blog.naver.com/ranto28/224530689715",
     "https://blog.naver.com/tosoha1/224496213240",
     "https://blog.naver.com/tosoha1/224504310783",
     "https://blog.naver.com/tosoha1/224505730160",
