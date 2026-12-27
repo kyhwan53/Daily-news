@@ -1340,7 +1340,8 @@
     "2026-12-24": [],
     "2026-12-25": [],
     "2026-12-26": [],
-    "2026-12-27": []
+    "2026-12-27": [],
+    "2026-12-28": []
   },
   "articles": {
     "2026-10-11": [
@@ -3075,6 +3076,32 @@
         "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
         "summary": "The US northeast was hardest hit on Christmas, and flight delays and cancellations continue into Saturday morning."
       }
+    ],
+    "2026-12-28": [
+      {
+        "label": "Guardian World",
+        "section": "top",
+        "guid": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon",
+        "title": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
+        "link": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon",
+        "summary": "Thousands tried to pass through small entrances at venue in Yaoundé At ⁠least 21 people have been killed and ⁠31 ⁠others injured in ​a crush at a ⁠stadium in Cameroon as fans ‌queued ‌for a concert ‌by the French-Congolese rapper Tiakola. W…"
+      },
+      {
+        "label": "BBC Business",
+        "section": "business",
+        "guid": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo#0",
+        "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
+        "link": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
+        "summary": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland."
+      },
+      {
+        "label": "NPR Climate",
+        "section": "environment",
+        "guid": "https://www.npr.org/2026/12/26/nx-s1-6092745/post-christmas-noreaster-winter-storm",
+        "title": "Nor'easter could disrupt travel as millions head home after Christmas",
+        "link": "https://www.npr.org/2026/12/26/nx-s1-6092745/post-christmas-noreaster-winter-storm",
+        "summary": "A powerful nor'easter will \"explosively intensify,\" bringing heavy rain and inland snow to parts of the Mid-Atlantic and the Northeast regions, according to the National Weather Service."
+      }
     ]
   },
   "articles_used": [
@@ -3082,6 +3109,7 @@
     "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo#0",
     "https://www.bbc.co.uk/news/articles/c3dxw10rjn9no#1",
     "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo#0",
+    "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo#0",
     "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo#0",
     "https://www.bbc.co.uk/news/articles/c50meerl8xp1o#1",
     "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o#0",
@@ -3199,6 +3227,7 @@
     "https://www.npr.org/2026/12/19/nx-s1-6071666-e1/buy-now-pay-later-loans-being-used-more-and-more-for-groceries",
     "https://www.npr.org/2026/12/25/nx-s1-6092052/storms-continue-to-disrupt-travel-as-the-holidays-provide-no-break-from-winters-grasp",
     "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news",
+    "https://www.npr.org/2026/12/26/nx-s1-6092745/post-christmas-noreaster-winter-storm",
     "https://www.npr.org/sections/planet-money/2026/10/09/nx-s1-5995606/why-american-investors-love-european-defense-startups",
     "https://www.npr.org/sections/planet-money/2026/10/16/nx-s1-6001828/what-this-bankruptcy-says-about-ai-startups",
     "https://www.npr.org/sections/planet-money/2026/11/02/g-s1-151009/two-economists-studied-californias-billionaire-tax-they-reached-wildly-different-conclusions",
@@ -3280,6 +3309,7 @@
     "https://www.theguardian.com/world/2026/dec/23/gadi-eisenkot-donald-trump-meeting-netanyahu-israel",
     "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
     "https://www.theguardian.com/world/2026/dec/25/pope-leo-laments-darkness-of-wars-warns-ai-risks-christmas-message",
+    "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon",
     "https://www.theguardian.com/world/2026/nov/07/paraguay-ueno-bank-collapse-santiago-pena",
     "https://www.theguardian.com/world/2026/nov/10/french-police-raid-ritz-hotel-in-mohamed-al-fayed-sexual-abuse-investigation",
     "https://www.theguardian.com/world/2026/nov/17/how-ukraine-struck-kerch-bridge-symbol-vladimir-putin-rule",
@@ -3295,313 +3325,217 @@
   "calendar_cache": {
     "items": [
       {
-        "title": "Private Sector Credit m/m",
-        "country": "AUD",
-        "date": "2026-12-20T19:30:00-05:00",
-        "impact": "Low",
-        "forecast": "0.4%",
-        "previous": "0.4%"
-      },
-      {
-        "title": "1-y Loan Prime Rate",
-        "country": "CNY",
-        "date": "2026-12-20T20:00:00-05:00",
-        "impact": "Low",
-        "forecast": "3.00%",
-        "previous": "3.00%"
-      },
-      {
-        "title": "5-y Loan Prime Rate",
-        "country": "CNY",
-        "date": "2026-12-20T20:00:00-05:00",
-        "impact": "Low",
-        "forecast": "3.50%",
-        "previous": "3.50%"
-      },
-      {
-        "title": "Credit Card Spending y/y",
+        "title": "Bank Holiday",
         "country": "NZD",
-        "date": "2026-12-20T21:00:00-05:00",
-        "impact": "Low",
-        "forecast": "",
-        "previous": "5.0%"
-      },
-      {
-        "title": "German Buba Monthly Report",
-        "country": "EUR",
-        "date": "2026-12-21T06:00:00-05:00",
-        "impact": "Low",
+        "date": "2026-12-27T15:00:00-05:00",
+        "impact": "Holiday",
         "forecast": "",
         "previous": ""
       },
       {
-        "title": "CBI Realized Sales",
-        "country": "GBP",
-        "date": "2026-12-21T06:00:00-05:00",
-        "impact": "Low",
-        "forecast": "8",
-        "previous": "9"
-      },
-      {
-        "title": "Consumer Confidence",
-        "country": "EUR",
-        "date": "2026-12-21T10:00:00-05:00",
-        "impact": "Low",
-        "forecast": "-17",
-        "previous": "-17"
-      },
-      {
-        "title": "Monetary Policy Meeting Minutes",
+        "title": "Bank Holiday",
         "country": "AUD",
-        "date": "2026-12-21T19:30:00-05:00",
+        "date": "2026-12-27T16:00:00-05:00",
+        "impact": "Holiday",
+        "forecast": "",
+        "previous": ""
+      },
+      {
+        "title": "BOJ Summary of Opinions",
+        "country": "JPY",
+        "date": "2026-12-27T18:50:00-05:00",
         "impact": "Low",
         "forecast": "",
         "previous": ""
       },
       {
-        "title": "BOJ Core CPI y/y",
+        "title": "Prelim Industrial Production m/m",
         "country": "JPY",
-        "date": "2026-12-22T00:00:00-05:00",
+        "date": "2026-12-27T18:50:00-05:00",
         "impact": "Low",
+        "forecast": "1.3%",
+        "previous": "-1.6%"
+      },
+      {
+        "title": "Retail Sales y/y",
+        "country": "JPY",
+        "date": "2026-12-27T18:50:00-05:00",
+        "impact": "Low",
+        "forecast": "2.7%",
+        "previous": "3.6%"
+      },
+      {
+        "title": "Bank Holiday",
+        "country": "GBP",
+        "date": "2026-12-28T03:00:00-05:00",
+        "impact": "Holiday",
         "forecast": "",
-        "previous": "2.3%"
+        "previous": ""
       },
       {
-        "title": "Current Account",
-        "country": "GBP",
-        "date": "2026-12-22T02:00:00-05:00",
-        "impact": "Low",
-        "forecast": "-20.1B",
-        "previous": "-19.9B"
-      },
-      {
-        "title": "Final GDP q/q",
-        "country": "GBP",
-        "date": "2026-12-22T02:00:00-05:00",
-        "impact": "Low",
-        "forecast": "0.7%",
-        "previous": "0.7%"
-      },
-      {
-        "title": "Public Sector Net Borrowing",
-        "country": "GBP",
-        "date": "2026-12-22T02:00:00-05:00",
-        "impact": "Low",
-        "forecast": "10.9B",
-        "previous": "17.0B"
-      },
-      {
-        "title": "Revised Business Investment q/q",
-        "country": "GBP",
-        "date": "2026-12-22T02:00:00-05:00",
-        "impact": "Low",
-        "forecast": "0.4%",
-        "previous": "0.4%"
-      },
-      {
-        "title": "ADP Weekly Employment Change",
-        "country": "USD",
-        "date": "2026-12-22T08:15:00-05:00",
-        "impact": "Low",
-        "forecast": "",
-        "previous": "1.3K"
-      },
-      {
-        "title": "NHPI m/m",
+        "title": "Bank Holiday",
         "country": "CAD",
-        "date": "2026-12-22T08:30:00-05:00",
-        "impact": "Low",
-        "forecast": "-0.1%",
-        "previous": "-0.2%"
-      },
-      {
-        "title": "CB Leading Index m/m",
-        "country": "CNY",
-        "date": "2026-12-22T09:00:00-05:00",
-        "impact": "Low",
+        "date": "2026-12-28T08:00:00-05:00",
+        "impact": "Holiday",
         "forecast": "",
-        "previous": "-0.3%"
+        "previous": ""
       },
       {
-        "title": "CB Consumer Confidence",
+        "title": "Goods Trade Balance",
         "country": "USD",
-        "date": "2026-12-22T10:00:00-05:00",
-        "impact": "Medium",
-        "forecast": "101.6",
-        "previous": "103.3"
-      },
-      {
-        "title": "Richmond Manufacturing Index",
-        "country": "USD",
-        "date": "2026-12-22T10:00:00-05:00",
+        "date": "2026-12-28T08:30:00-05:00",
         "impact": "Low",
-        "forecast": "4",
-        "previous": "3"
+        "forecast": "-145.7B",
+        "previous": "-149.5B"
+      },
+      {
+        "title": "Prelim Wholesale Inventories m/m",
+        "country": "USD",
+        "date": "2026-12-28T08:30:00-05:00",
+        "impact": "Low",
+        "forecast": "0.5%",
+        "previous": "0.9%"
+      },
+      {
+        "title": "HPI m/m",
+        "country": "USD",
+        "date": "2026-12-29T09:00:00-05:00",
+        "impact": "Low",
+        "forecast": "0.1%",
+        "previous": "0.0%"
+      },
+      {
+        "title": "S&P/CS Composite-20 HPI y/y",
+        "country": "USD",
+        "date": "2026-12-29T09:00:00-05:00",
+        "impact": "Low",
+        "forecast": "2.4%",
+        "previous": "2.6%"
       },
       {
         "title": "API Weekly Statistical Bulletin",
         "country": "USD",
-        "date": "2026-12-22T16:30:00-05:00",
+        "date": "2026-12-29T16:30:00-05:00",
         "impact": "Low",
         "forecast": "",
         "previous": ""
       },
       {
-        "title": "Monetary Policy Meeting Minutes",
-        "country": "JPY",
-        "date": "2026-12-22T18:50:00-05:00",
+        "title": "Nationwide HPI m/m",
+        "country": "GBP",
+        "date": "2026-12-30T02:00:00-05:00",
         "impact": "Low",
         "forecast": "",
-        "previous": ""
+        "previous": "-0.2%"
       },
       {
-        "title": "German Import Prices m/m",
-        "country": "EUR",
-        "date": "2026-12-23T02:00:00-05:00",
-        "impact": "Low",
-        "forecast": "-0.4%",
-        "previous": "1.8%"
-      },
-      {
-        "title": "UBS Economic Expectations",
+        "title": "KOF Economic Barometer",
         "country": "CHF",
-        "date": "2026-12-23T04:00:00-05:00",
+        "date": "2026-12-30T03:00:00-05:00",
         "impact": "Low",
-        "forecast": "",
-        "previous": "2.3"
+        "forecast": "105.6",
+        "previous": "106.1"
       },
       {
-        "title": "GDP m/m",
-        "country": "CAD",
-        "date": "2026-12-23T08:30:00-05:00",
-        "impact": "High",
-        "forecast": "0.2%",
-        "previous": "-0.3%"
-      },
-      {
-        "title": "Core PCE Price Index m/m",
-        "country": "USD",
-        "date": "2026-12-23T08:30:00-05:00",
-        "impact": "High",
-        "forecast": "0.2%",
-        "previous": "0.3%"
-      },
-      {
-        "title": "Final GDP q/q",
-        "country": "USD",
-        "date": "2026-12-23T08:30:00-05:00",
-        "impact": "High",
-        "forecast": "4.3%",
-        "previous": "4.3%"
-      },
-      {
-        "title": "Final GDP Price Index q/q",
-        "country": "USD",
-        "date": "2026-12-23T08:30:00-05:00",
-        "impact": "Medium",
-        "forecast": "1.9%",
-        "previous": "1.9%"
-      },
-      {
-        "title": "Core Durable Goods Orders m/m",
-        "country": "USD",
-        "date": "2026-12-23T08:30:00-05:00",
+        "title": "Spanish Flash CPI y/y",
+        "country": "EUR",
+        "date": "2026-12-30T03:00:00-05:00",
         "impact": "Low",
-        "forecast": "0.4%",
-        "previous": "0.5%"
+        "forecast": "3.7%",
+        "previous": "4.1%"
       },
       {
-        "title": "Durable Goods Orders m/m",
-        "country": "USD",
-        "date": "2026-12-23T08:30:00-05:00",
+        "title": "M3 Money Supply y/y",
+        "country": "EUR",
+        "date": "2026-12-30T04:00:00-05:00",
         "impact": "Low",
-        "forecast": "-0.7%",
-        "previous": "0.2%"
+        "forecast": "3.5%",
+        "previous": "3.6%"
       },
       {
-        "title": "Personal Income m/m",
-        "country": "USD",
-        "date": "2026-12-23T08:30:00-05:00",
+        "title": "Private Loans y/y",
+        "country": "EUR",
+        "date": "2026-12-30T04:00:00-05:00",
         "impact": "Low",
-        "forecast": "0.3%",
-        "previous": "0.7%"
+        "forecast": "3.1%",
+        "previous": "3.1%"
       },
       {
-        "title": "Personal Spending m/m",
+        "title": "Chicago PMI",
         "country": "USD",
-        "date": "2026-12-23T08:30:00-05:00",
+        "date": "2026-12-30T09:45:00-05:00",
         "impact": "Low",
-        "forecast": "0.3%",
-        "previous": "0.3%"
-      },
-      {
-        "title": "Unemployment Claims",
-        "country": "USD",
-        "date": "2026-12-23T08:30:00-05:00",
-        "impact": "Low",
-        "forecast": "190K",
-        "previous": "181K"
-      },
-      {
-        "title": "New Home Sales",
-        "country": "USD",
-        "date": "2026-12-23T10:00:00-05:00",
-        "impact": "Low",
-        "forecast": "655K",
-        "previous": "701K"
+        "forecast": "56.1",
+        "previous": "57.4"
       },
       {
         "title": "Crude Oil Inventories",
         "country": "USD",
-        "date": "2026-12-23T10:30:00-05:00",
+        "date": "2026-12-30T10:30:00-05:00",
         "impact": "Low",
-        "forecast": "-0.9M",
-        "previous": "-2.1M"
+        "forecast": "",
+        "previous": "0.8M"
       },
       {
-        "title": "Natural Gas Storage",
+        "title": "FOMC Meeting Minutes",
         "country": "USD",
-        "date": "2026-12-23T12:00:00-05:00",
-        "impact": "Low",
-        "forecast": "-100B",
-        "previous": "-55B"
-      },
-      {
-        "title": "BOC Summary of Deliberations",
-        "country": "CAD",
-        "date": "2026-12-23T13:30:00-05:00",
-        "impact": "Low",
-        "forecast": "",
-        "previous": ""
-      },
-      {
-        "title": "SPPI y/y",
-        "country": "JPY",
-        "date": "2026-12-23T18:50:00-05:00",
-        "impact": "Low",
-        "forecast": "4.0%",
-        "previous": "4.2%"
-      },
-      {
-        "title": "BOJ Gov Ueda Speaks",
-        "country": "JPY",
-        "date": "2026-12-23T22:44:00-05:00",
+        "date": "2026-12-30T14:00:00-05:00",
         "impact": "High",
-        "forecast": "",
-        "previous": ""
-      },
-      {
-        "title": "German Bank Holiday",
-        "country": "EUR",
-        "date": "2026-12-24T02:02:00-05:00",
-        "impact": "Holiday",
         "forecast": "",
         "previous": ""
       },
       {
         "title": "Bank Holiday",
+        "country": "JPY",
+        "date": "2026-12-30T19:00:00-05:00",
+        "impact": "Holiday",
+        "forecast": "",
+        "previous": ""
+      },
+      {
+        "title": "Manufacturing PMI",
+        "country": "CNY",
+        "date": "2026-12-30T20:30:00-05:00",
+        "impact": "Low",
+        "forecast": "49.3",
+        "previous": "49.4"
+      },
+      {
+        "title": "Non-Manufacturing PMI",
+        "country": "CNY",
+        "date": "2026-12-30T20:30:00-05:00",
+        "impact": "Low",
+        "forecast": "49.7",
+        "previous": "49.7"
+      },
+      {
+        "title": "German Bank Holiday",
+        "country": "EUR",
+        "date": "2026-12-31T02:02:00-05:00",
+        "impact": "Holiday",
+        "forecast": "",
+        "previous": ""
+      },
+      {
+        "title": "Unemployment Claims",
+        "country": "USD",
+        "date": "2026-12-31T08:30:00-05:00",
+        "impact": "Low",
+        "forecast": "189K",
+        "previous": "181K"
+      },
+      {
+        "title": "Natural Gas Storage",
+        "country": "USD",
+        "date": "2026-12-31T10:30:00-05:00",
+        "impact": "Low",
+        "forecast": "",
+        "previous": "-101B"
+      },
+      {
+        "title": "Bank Holiday",
         "country": "NZD",
-        "date": "2026-12-24T15:00:00-05:00",
+        "date": "2026-12-31T15:00:00-05:00",
         "impact": "Holiday",
         "forecast": "",
         "previous": ""
@@ -3609,39 +3543,31 @@
       {
         "title": "Bank Holiday",
         "country": "AUD",
-        "date": "2026-12-24T16:00:00-05:00",
+        "date": "2026-12-31T16:00:00-05:00",
         "impact": "Holiday",
         "forecast": "",
         "previous": ""
       },
       {
-        "title": "Tokyo Core CPI y/y",
+        "title": "Bank Holiday",
         "country": "JPY",
-        "date": "2026-12-24T18:30:00-05:00",
-        "impact": "Medium",
-        "forecast": "3.2%",
-        "previous": "2.9%"
+        "date": "2026-12-31T19:00:00-05:00",
+        "impact": "Holiday",
+        "forecast": "",
+        "previous": ""
       },
       {
-        "title": "Unemployment Rate",
-        "country": "JPY",
-        "date": "2026-12-24T18:30:00-05:00",
-        "impact": "Low",
-        "forecast": "2.4%",
-        "previous": "2.4%"
-      },
-      {
-        "title": "Housing Starts y/y",
-        "country": "JPY",
-        "date": "2026-12-25T00:00:00-05:00",
-        "impact": "Low",
-        "forecast": "0.5%",
-        "previous": "-10.0%"
+        "title": "Bank Holiday",
+        "country": "CNY",
+        "date": "2026-12-31T19:01:00-05:00",
+        "impact": "Holiday",
+        "forecast": "",
+        "previous": ""
       },
       {
         "title": "Bank Holiday",
         "country": "CHF",
-        "date": "2026-12-25T02:00:00-05:00",
+        "date": "2027-01-01T02:00:00-05:00",
         "impact": "Holiday",
         "forecast": "",
         "previous": ""
@@ -3649,7 +3575,7 @@
       {
         "title": "French Bank Holiday",
         "country": "EUR",
-        "date": "2026-12-25T02:01:00-05:00",
+        "date": "2027-01-01T02:01:00-05:00",
         "impact": "Holiday",
         "forecast": "",
         "previous": ""
@@ -3657,7 +3583,7 @@
       {
         "title": "German Bank Holiday",
         "country": "EUR",
-        "date": "2026-12-25T02:02:00-05:00",
+        "date": "2027-01-01T02:02:00-05:00",
         "impact": "Holiday",
         "forecast": "",
         "previous": ""
@@ -3665,7 +3591,7 @@
       {
         "title": "Italian Bank Holiday",
         "country": "EUR",
-        "date": "2026-12-25T02:03:00-05:00",
+        "date": "2027-01-01T02:03:00-05:00",
         "impact": "Holiday",
         "forecast": "",
         "previous": ""
@@ -3673,23 +3599,15 @@
       {
         "title": "Bank Holiday",
         "country": "GBP",
-        "date": "2026-12-25T03:00:00-05:00",
+        "date": "2027-01-01T03:00:00-05:00",
         "impact": "Holiday",
         "forecast": "",
         "previous": ""
       },
       {
-        "title": "Foreign Direct Investment ytd/y",
-        "country": "CNY",
-        "date": "2026-12-25T04:00:00-05:00",
-        "impact": "Low",
-        "forecast": "",
-        "previous": "-2.4%"
-      },
-      {
         "title": "Bank Holiday",
         "country": "CAD",
-        "date": "2026-12-25T08:00:00-05:00",
+        "date": "2027-01-01T08:00:00-05:00",
         "impact": "Holiday",
         "forecast": "",
         "previous": ""
@@ -3697,7 +3615,7 @@
       {
         "title": "Bank Holiday",
         "country": "USD",
-        "date": "2026-12-25T08:00:00-05:00",
+        "date": "2027-01-01T08:00:00-05:00",
         "impact": "Holiday",
         "forecast": "",
         "previous": ""
@@ -3705,42 +3623,6 @@
     ]
   },
   "reports": {
-    "2026-12-14": [
-      {
-        "key": "nv_economy",
-        "label": "증권사 경제분석",
-        "slot": "",
-        "summary": [
-          "에너지 가격 하락에도 생활 물가 부담 지속",
-          "월 미국 소비자물가는 전월 대비 0.1% 하락했으며, 식품과 에너지를 제외한 근원물가는 0.2% 상승하며 모두 시장 예상치에 부합했다.",
-          "전년 대비 상승률은 각각 3.7%, 2.9%를 기록했다.",
-          "근원물가를 구성하는 일부 항목에서도 긍정적인 변화가 나타났다.",
-          "식품 가격의 상승세 확대에도 주목할 필요가 있다."
-        ],
-        "date": "2026-12-11",
-        "guid": "naver:economy:14129",
-        "title": "[매크로 COMMENT] 미국 11 월 CPI: 물가 둔화, 그 이면의 부담",
-        "link": "https://stock.naver.com/research/economy/14129",
-        "by": "SK증권"
-      },
-      {
-        "key": "nv_invest",
-        "label": "증권사 투자전략",
-        "slot": "",
-        "summary": [
-          "유례없는 저평가에도 작동하지 않는 밸류에이션 논리",
-          "국내 증시의 선행 12개월 PER(MSCI 한국 기준)은 3배 초반까지 낮아지며, 반도체 업종의 폭발적인 이익 개선에도 밸류에이션 논리가 유독 한국에서만 통용되고 있지 않은 것처럼 보인다.",
-          "그러나 이는 AI 관련 기업의 폭발적 이익성장과 함께 공통적으로 나타나는 현상이다.",
-          "이는 기본적으로 가파른 이익 성장 속도에 기인한다.",
-          "코스피의 2026년 영업이익은 전년 대비 3배 이상 늘어날 것으로 전망되고, S&P 500의 3분기 EPS 역시 전년 대비 +31.4% 증가하는 등 분모인 이익이 주가보다 훨씬 빠르게 높아졌다."
-        ],
-        "date": "2026-12-11",
-        "guid": "naver:invest:41128",
-        "title": "견조한 이익, 낮아진 성장주 멀티플: 의구심은 글로벌 공통",
-        "link": "https://stock.naver.com/research/invest/41128",
-        "by": "키움증권"
-      }
-    ],
     "2026-12-15": [
       {
         "key": "nv_us_close",
@@ -4440,6 +4322,21 @@
         "link": "https://stock.naver.com/research/invest/41235",
         "by": "키움증권"
       }
+    ],
+    "2026-12-28": [
+      {
+        "key": "bok_policy",
+        "label": "한국은행 통화정책",
+        "slot": "",
+        "summary": [
+          "2026년 12월 23일 한국은행 금융통화위원회는 「2027년 통화신용정책 운영방향」을 붙임과 같이 의결하였음"
+        ],
+        "date": "2026-12-27",
+        "guid": "https://www.bok.or.kr/portal/bbs/P0000559/view.do?nttId=11068190&menuNo=200690",
+        "title": "[보도자료] 2027년 통화신용정책 운영방향",
+        "link": "https://www.bok.or.kr/portal/bbs/P0000559/view.do?nttId=11068190&menuNo=200690",
+        "by": ""
+      }
     ]
   },
   "reports_used": [
@@ -4448,6 +4345,7 @@
     "https://www.bok.or.kr/portal/bbs/P0000559/view.do?nttId=11067084&menuNo=200690",
     "https://www.bok.or.kr/portal/bbs/P0000559/view.do?nttId=11067843&menuNo=200690",
     "https://www.bok.or.kr/portal/bbs/P0000559/view.do?nttId=11068125&menuNo=200690",
+    "https://www.bok.or.kr/portal/bbs/P0000559/view.do?nttId=11068190&menuNo=200690",
     "https://www.bok.or.kr/portal/bbs/P0002353/view.do?nttId=11065913&menuNo=200433",
     "https://www.bok.or.kr/portal/bbs/P0002353/view.do?nttId=11065979&menuNo=200433",
     "https://www.bok.or.kr/portal/bbs/P0002353/view.do?nttId=11066699&menuNo=200433",
@@ -4639,7 +4537,6 @@
     "naver:market:38619"
   ],
   "sent": [
-    "2026-12-14",
     "2026-12-15",
     "2026-12-16",
     "2026-12-17",
@@ -4652,33 +4549,10 @@
     "2026-12-24",
     "2026-12-25",
     "2026-12-26",
-    "2026-12-27"
+    "2026-12-27",
+    "2026-12-28"
   ],
   "markets_history": {
-    "2026-12-07": {
-      "KOSPI": "5,241.55",
-      "KOSDAQ": "711.39",
-      "KR 3Y": "3.74%",
-      "US 2Y": "4.86%",
-      "US 10Y": "5.08%",
-      "US 30Y": "5.42%",
-      "10Y-2Y spread": "+22bp",
-      "USD/KRW": "1,319.8",
-      "USD/JPY": "161.05",
-      "USD/EUR": "0.9258",
-      "S&P 500": "7,297.07",
-      "나스닥": "24,186.78",
-      "다우": "50,760.79",
-      "유로스톡스 50": "6,201.54",
-      "니케이 225": "59,944.73",
-      "상해종합": "3,618.69",
-      "항셍": "22,272.52",
-      "WTI": "$83.15",
-      "브렌트유": "$91.63",
-      "금": "$3,756.40",
-      "구리 (경기 선행)": "$5.5780",
-      "VIX (공포 지수)": "21.67"
-    },
     "2026-12-08": {
       "KOSPI": "5,223.94",
       "KOSDAQ": "707.27",
@@ -5109,6 +4983,27 @@
       "VIX (공포 지수)": "14.82"
     },
     "2026-12-27": {
+      "KOSPI": "5,246.43",
+      "KOSDAQ": "737.23",
+      "KR 3Y": "3.46%",
+      "US 2Y": "4.86%",
+      "US 10Y": "5.03%",
+      "US 30Y": "5.43%",
+      "10Y-2Y spread": "+17bp",
+      "USD/KRW": "1,334.8",
+      "USD/JPY": "161.95",
+      "USD/EUR": "0.9350",
+      "S&P 500": "7,430.93",
+      "나스닥": "25,187.15",
+      "다우": "50,539.15",
+      "유로스톡스 50": "6,257.19",
+      "니케이 225": "60,245.04",
+      "상해종합": "3,557.74",
+      "항셍": "22,697.41",
+      "브렌트유": "$88.22",
+      "VIX (공포 지수)": "14.82"
+    },
+    "2026-12-28": {
       "KOSPI": "5,246.43",
       "KOSDAQ": "737.23",
       "KR 3Y": "3.46%",
@@ -9060,24 +8955,6 @@
     "fff00dbd1989"
   ],
   "news_english": {
-    "2026-11-19": [
-      {
-        "en": "inflation",
-        "ko": "물가 상승, 인플레이션",
-        "sentence": "Typical energy bill forecast to go up by £443 a year from January as inflation rate rises again.",
-        "match": "inflation",
-        "link": "https://www.bbc.co.uk/news/articles/cmy498kdkx3xo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Business"
-      },
-      {
-        "en": "ramp up",
-        "ko": "(생산·투자를) 늘리다, 끌어올리다",
-        "sentence": "China worries the scandal could ramp up pressure on the US to further restrict the sale of advanced chips.",
-        "match": "ramp up",
-        "link": "https://www.bbc.co.uk/news/articles/c5vg23g92rj4o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Business"
-      }
-    ],
     "2026-11-20": [
       {
         "en": "crackdown",
@@ -9599,6 +9476,24 @@
         "link": "https://www.theguardian.com/politics/2026/dec/25/hmrc-overdue-tax-vat-paye",
         "source": "Guardian Business"
       }
+    ],
+    "2026-12-28": [
+      {
+        "en": "bet on",
+        "ko": "~에 걸다, ~을 예상하고 투자하다",
+        "sentence": "Japan's banking giants are making billion-dollar bets on India's growth as Western lenders cautiously eye expansion in the market.",
+        "match": "bets on",
+        "link": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
+        "source": "CNBC Economy"
+      },
+      {
+        "en": "take over",
+        "ko": "인수하다, 장악하다",
+        "sentence": "The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids.",
+        "match": "takeover",
+        "link": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business"
+      }
     ]
   },
   "plant": {
@@ -10064,6 +9959,22 @@
         "title": "6. 방사성물질 운반(운반물의 종류, 포장 및 운반 기술기준, 운반 규제 제도, 운반 시 준수 사항, 운반 중 사고 대응)",
         "link": "https://blog.naver.com/palmarius/222657713262",
         "summary": "* 점검 선원 수준의 낮은 방사성물질 운반물. 포장되는 방사성 물질의 양이 충분히 작아서 (A1 또는 A2 값의 1/1,000 ~ 1/10,000) 최소한의 요건이 적용되는 운반물 ■ IP형 운반물(Industrial Package)"
+      }
+    ],
+    "2026-12-28": [
+      {
+        "kind": "이어 읽기",
+        "label": "플랜트공학",
+        "title": "7. 방사선 오염 및 폐기물 관리",
+        "link": "https://blog.naver.com/palmarius/222657846825",
+        "summary": "① 직접법 : 고착성 오염에 대해 방사능오염측정기로 직접 측정 ② 간접법 : 유리성(제거성) 오염에 대해 100cm²의 면적을 여과지로 문질러측정"
+      },
+      {
+        "kind": "이어 읽기",
+        "label": "열역학 튜토리얼",
+        "title": "열기관과 내부에너지 (2) 열역학 제1법칙, 열역학 과정, 가역 과정, 비가역 과정, 샤를의 법칙",
+        "link": "https://blog.naver.com/palmarius/222711955297",
+        "summary": "열역학 제1법칙(first law of thermodynamics) 열역학 제1법칙은 에너지 보존의 법칙이다. 열역학 제1법칙은 '어떤 고립된 계의 내부에너지는 일정하고, 내부에너지의 증가량은 이 계가 흡수한 열에너지와 계가 외부로 방출한 일의 차이이다.'로 정의된다."
       }
     ]
   },
@@ -11792,9 +11703,11 @@
     "222657390835",
     "222657614100",
     "222657713262",
+    "222657846825",
     "222705637126",
     "222706083121",
     "222706686590",
+    "222711955297",
     "222769276493",
     "222801208839",
     "222809554515",
@@ -11830,37 +11743,6 @@
     "224527178468"
   ],
   "blogs": {
-    "2026-12-14": [
-      {
-        "label": "메르의 블로그",
-        "posts": [
-          {
-            "title": "이번주 국장에 체크해야 할 한가지가 있다면?",
-            "link": "https://blog.naver.com/ranto28/224514578748",
-            "category": "경제/주식/국제정세/사회"
-          },
-          {
-            "title": "제주도 귤 이야기 (feat 천혜향, 만다린, 황금향, 레드향, 조생)",
-            "link": "https://blog.naver.com/ranto28/224514164257",
-            "category": "건강/의학/맛집/일상/역사등"
-          }
-        ],
-        "more": 0,
-        "home": "https://blog.naver.com/ranto28"
-      },
-      {
-        "label": "이것 또한 지나가리라",
-        "posts": [
-          {
-            "title": "[Review] 인피니티 머신 - 구글AI 수장 데미스 허사비스 이야기",
-            "link": "https://blog.naver.com/tosoha1/224513704105",
-            "category": "Books"
-          }
-        ],
-        "more": 0,
-        "home": "https://blog.naver.com/tosoha1"
-      }
-    ],
     "2026-12-15": [
       {
         "label": "메르의 블로그",
@@ -12177,6 +12059,37 @@
         "more": 0,
         "home": "https://blog.naver.com/ranto28"
       }
+    ],
+    "2026-12-28": [
+      {
+        "label": "메르의 블로그",
+        "posts": [
+          {
+            "title": "미국 반도체 vs 중국 희토류 전쟁이 다시 시작되나?",
+            "link": "https://blog.naver.com/ranto28/224532313154",
+            "category": "경제/주식/국제정세/사회"
+          },
+          {
+            "title": "주절주절...대구탕 이야기",
+            "link": "https://blog.naver.com/ranto28/224532206415",
+            "category": "건강/의학/맛집/일상/역사등"
+          }
+        ],
+        "more": 0,
+        "home": "https://blog.naver.com/ranto28"
+      },
+      {
+        "label": "이것 또한 지나가리라",
+        "posts": [
+          {
+            "title": "[Review] 리더는 언제 차이를 만들어내는가 - 그리고 투자 관점에서는?",
+            "link": "https://blog.naver.com/tosoha1/224531221735",
+            "category": "Books"
+          }
+        ],
+        "more": 0,
+        "home": "https://blog.naver.com/tosoha1"
+      }
     ]
   },
   "blogs_seen": [
@@ -12257,6 +12170,8 @@
     "https://blog.naver.com/ranto28/224530553449",
     "https://blog.naver.com/ranto28/224530689715",
     "https://blog.naver.com/ranto28/224531155030",
+    "https://blog.naver.com/ranto28/224532206415",
+    "https://blog.naver.com/ranto28/224532313154",
     "https://blog.naver.com/tosoha1/224496213240",
     "https://blog.naver.com/tosoha1/224504310783",
     "https://blog.naver.com/tosoha1/224505730160",
@@ -12264,6 +12179,7 @@
     "https://blog.naver.com/tosoha1/224513704105",
     "https://blog.naver.com/tosoha1/224519127196",
     "https://blog.naver.com/tosoha1/224523515113",
-    "https://blog.naver.com/tosoha1/224529898295"
+    "https://blog.naver.com/tosoha1/224529898295",
+    "https://blog.naver.com/tosoha1/224531221735"
   ]
 }
