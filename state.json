@@ -1341,7 +1341,8 @@
     "2026-12-25": [],
     "2026-12-26": [],
     "2026-12-27": [],
-    "2026-12-28": []
+    "2026-12-28": [],
+    "2026-12-29": []
   },
   "articles": {
     "2026-10-11": [
@@ -3102,12 +3103,39 @@
         "link": "https://www.npr.org/2026/12/26/nx-s1-6092745/post-christmas-noreaster-winter-storm",
         "summary": "A powerful nor'easter will \"explosively intensify,\" bringing heavy rain and inland snow to parts of the Mid-Atlantic and the Northeast regions, according to the National Weather Service."
       }
+    ],
+    "2026-12-29": [
+      {
+        "label": "BBC Top Stories",
+        "section": "top",
+        "guid": "https://www.bbc.co.uk/news/articles/c3lyyerrvewqo#1",
+        "title": "Trump chose a limited strike on Cuba - but what comes next is unclear",
+        "link": "https://www.bbc.co.uk/news/articles/c3lyyerrvewqo?at_medium=RSS&at_campaign=rss",
+        "summary": "The US president's rationale for the attack will be tested in the weeks ahead, writes Washington correspondent Daniel Bush."
+      },
+      {
+        "label": "BBC Business",
+        "section": "business",
+        "guid": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo#0",
+        "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+        "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+        "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang."
+      },
+      {
+        "label": "Guardian Environment",
+        "section": "environment",
+        "guid": "https://www.theguardian.com/environment/2026/dec/28/campaign-uk-climate-and-nature-service-neets-youth-jobs",
+        "title": "‘Young people bring ideas’: how a UK climate and nature service could help solve Neets crisis",
+        "link": "https://www.theguardian.com/environment/2026/dec/28/campaign-uk-climate-and-nature-service-neets-youth-jobs",
+        "summary": "Ministers urged to back scheme that would tackle climate crisis and provide jobs that cannot be filled by AI When Nina Stubbington left school at 16 she feared she would never be able to hold down a job – especially one she loved. Suffering…"
+      }
     ]
   },
   "articles_used": [
     "https://www.bbc.co.uk/news/articles/c2l9vvj097lo#3",
     "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo#0",
     "https://www.bbc.co.uk/news/articles/c3dxw10rjn9no#1",
+    "https://www.bbc.co.uk/news/articles/c3lyyerrvewqo#1",
     "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo#0",
     "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo#0",
     "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo#0",
@@ -3124,6 +3152,7 @@
     "https://www.bbc.co.uk/news/articles/c6wy4rxn0141o#4",
     "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo#1",
     "https://www.bbc.co.uk/news/articles/c6wy94d84533o#0",
+    "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo#0",
     "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo#0",
     "https://www.bbc.co.uk/news/articles/c804wzp20ddvo#0",
     "https://www.bbc.co.uk/news/articles/c9p8gz7zx4peo#0",
@@ -3257,6 +3286,7 @@
     "https://www.theguardian.com/environment/2026/dec/20/ev-electric-cars-ditching-petrol-improved-finances-save-money",
     "https://www.theguardian.com/environment/2026/dec/21/sheldon-whitehouse-senate-baaja-climate",
     "https://www.theguardian.com/environment/2026/dec/24/devon-plans-for-39000-trees-to-restore-rainforest",
+    "https://www.theguardian.com/environment/2026/dec/28/campaign-uk-climate-and-nature-service-neets-youth-jobs",
     "https://www.theguardian.com/environment/2026/nov/06/uk-dairy-farmers-face-squeeze-as-milk-processor-cuts-prices",
     "https://www.theguardian.com/environment/2026/nov/10/leadbeaters-possum-victoria-endangered-species-australia-wildlife-conservation-haining-farm",
     "https://www.theguardian.com/environment/2026/nov/15/el-nino-cop31-turkey-climate",
@@ -3395,6 +3425,14 @@
         "impact": "Low",
         "forecast": "0.5%",
         "previous": "0.9%"
+      },
+      {
+        "title": "President Trump Speaks",
+        "country": "USD",
+        "date": "2026-12-28T09:30:00-05:00",
+        "impact": "Medium",
+        "forecast": "",
+        "previous": ""
       },
       {
         "title": "HPI m/m",
@@ -3623,56 +3661,6 @@
     ]
   },
   "reports": {
-    "2026-12-15": [
-      {
-        "key": "nv_us_close",
-        "label": "미국 시황 리포트",
-        "slot": "overnight",
-        "summary": [
-          "지난 주는 Kevin Warsh의 Fed가 'Fed put'을 거두고 금리 인상까지 거론하면서, AI·반도체가 실적에 따라 극단적으로 갈라진 위험 재평가의 한 주였습니다.",
-          "[이번 주 키워드: Fed put 소멸 · AI 양극화 · 극도의 공포]"
-        ],
-        "date": "2026-12-14",
-        "guid": "naver:market:38505",
-        "title": "유안타 AI 미국 주식시장 주간 시황 (26.12.14)",
-        "link": "https://stock.naver.com/research/market/38505",
-        "by": "유안타증권"
-      },
-      {
-        "key": "nv_economy",
-        "label": "증권사 경제분석",
-        "slot": "",
-        "summary": [
-          "주간 동향: 미 연준발 달러 강세 압력 확대",
-          "예상보다 매파적이었던 12월 FOMC 회의 결과와 11월 미국 소비자물가 지표가 미 연준의 추가 금리 인상 가능성을 높이면서 달러 강세 압력으로 작용함.",
-          "유로화는 달러화 강세 여파로 1.07달러대로 다시 하락함.",
-          "엔화 역시 매파적이었던 12월 FOMC 회의 결과 등으로 약세 폭이 확대 되었으나 일본 외환당국의 구두 개입으로 약세 폭이 일부 축소됨.",
-          "역외 위안화 가치도 소폭 하락함."
-        ],
-        "date": "2026-12-14",
-        "guid": "naver:economy:14134",
-        "title": "유가 급락, 달러 강세를 제어할 변수",
-        "link": "https://stock.naver.com/research/economy/14134",
-        "by": "iM증권"
-      },
-      {
-        "key": "nv_invest",
-        "label": "증권사 투자전략",
-        "slot": "",
-        "summary": [
-          "BEI는 기대인플레보다 TIPS 수급을 보여주는 중",
-          "기대인플레를 볼 때 5y5y나 10년 BEI를 척도로 삼는 경우가 많다.",
-          "BEI는 명목 국채금리에서 TIPS 실질금리를 뺀 값이다.",
-          "가장 큰 매수 주체가 빠지고 있다.",
-          "유가와의 괴리도 이를 보여준다."
-        ],
-        "date": "2026-12-14",
-        "guid": "naver:invest:41147",
-        "title": "[마켓 준클리] 흔들리는 AI 내러티브와 연준의 긴축",
-        "link": "https://stock.naver.com/research/invest/41147",
-        "by": "iM증권"
-      }
-    ],
     "2026-12-16": [
       {
         "key": "nv_us_close",
@@ -4337,6 +4325,57 @@
         "link": "https://www.bok.or.kr/portal/bbs/P0000559/view.do?nttId=11068190&menuNo=200690",
         "by": ""
       }
+    ],
+    "2026-12-29": [
+      {
+        "key": "nv_us_close",
+        "label": "미국 시황 리포트",
+        "slot": "overnight",
+        "summary": [
+          "지난 주는 미 국채 금리가 커브 전 구간에 걸쳐 올랐음에도 S&P500이 +1.78% 상승하며 위험자산 선호가 또렷하게 복원된 한 주였습니다.",
+          "금리 부담을 딛고 경기민감 섹터와 암호자산이 동반 상승한 반면, 반도체는 미국 AI칩 수출규제 입법 이슈에 눌려 기술 섹터를 홀로 마이너스로 끌어내렸습니다.",
+          "[이번 주 키워드: 금리 상승 속 위험선호 · 반도체 수출규제 · 비트코인 5만 달러]"
+        ],
+        "date": "2026-12-28",
+        "guid": "naver:market:38631",
+        "title": "유안타 AI 미국 주식시장 주간 시황 (26.12.28)",
+        "link": "https://stock.naver.com/research/market/38631",
+        "by": "유안타증권"
+      },
+      {
+        "key": "nv_economy",
+        "label": "증권사 경제분석",
+        "slot": "",
+        "summary": [
+          "현재 대비 미래에 대한 기대를 반영하는 장단기 금리차",
+          "장기금리는 문자 그대로 단기금리보다 더 먼 미래를 반영한다.",
+          "현재보다 미래에 대한 기대가 약해지면 수익률 곡선은 평탄화된다.",
+          "이론적으로 실업률이 자연실업률 수준에 도달하거나 이를 하회하게 되면, 실업률은 장기적으로 더 내려갈 확률보다는 상승할 확률이 높아진다.",
+          "반면 단기적으로는 연준이 금리를 인상할 확률이 인하할 확률보다 높아진다."
+        ],
+        "date": "2026-12-28",
+        "guid": "naver:economy:14169",
+        "title": "장단기 금리차, 이벤트 보다는 방향성을 제시 중",
+        "link": "https://stock.naver.com/research/economy/14169",
+        "by": "대신증권"
+      },
+      {
+        "key": "nv_invest",
+        "label": "증권사 투자전략",
+        "slot": "",
+        "summary": [
+          "FX: 달러, 미-중 무역 갈등 완화 시대로 약세",
+          "달러화는 주요국 통화 대비 하락 마감.",
+          "미국과 중국의 무역 휴전 연장으로 무역 갈등 완화 기대가 높아지고 뉴욕증시가 이틀 연속 상승하면서 위험선호 확대로 달러 약세 압력 강화.",
+          "특히 미-중 무역 갈등 완화 기대와 중국 인민은행의 위안화 강세 유도 속에 역외 위안화가 강세를 보이며 달러인덱스는 하락.",
+          "다만 트럼프 대통령의 대중국 반도체 수출 규제 강화 방침으로 무역 갈등 재확대 가능성은 상존."
+        ],
+        "date": "2026-12-28",
+        "guid": "naver:invest:41249",
+        "title": "12/28 달러, 위험 선호에 약세",
+        "link": "https://stock.naver.com/research/invest/41249",
+        "by": "키움증권"
+      }
     ]
   },
   "reports_used": [
@@ -4424,6 +4463,7 @@
     "naver:economy:14159",
     "naver:economy:14161",
     "naver:economy:14162",
+    "naver:economy:14169",
     "naver:invest:40559",
     "naver:invest:40569",
     "naver:invest:40571",
@@ -4488,6 +4528,7 @@
     "naver:invest:41225",
     "naver:invest:41228",
     "naver:invest:41235",
+    "naver:invest:41249",
     "naver:market:38041",
     "naver:market:38056",
     "naver:market:38069",
@@ -4534,10 +4575,10 @@
     "naver:market:38581",
     "naver:market:38593",
     "naver:market:38606",
-    "naver:market:38619"
+    "naver:market:38619",
+    "naver:market:38631"
   ],
   "sent": [
-    "2026-12-15",
     "2026-12-16",
     "2026-12-17",
     "2026-12-18",
@@ -4550,33 +4591,10 @@
     "2026-12-25",
     "2026-12-26",
     "2026-12-27",
-    "2026-12-28"
+    "2026-12-28",
+    "2026-12-29"
   ],
   "markets_history": {
-    "2026-12-08": {
-      "KOSPI": "5,223.94",
-      "KOSDAQ": "707.27",
-      "KR 3Y": "3.70%",
-      "US 2Y": "4.86%",
-      "US 10Y": "5.08%",
-      "US 30Y": "5.42%",
-      "10Y-2Y spread": "+22bp",
-      "USD/KRW": "1,312.3",
-      "USD/JPY": "160.43",
-      "USD/EUR": "0.9204",
-      "S&P 500": "7,222.57",
-      "나스닥": "23,826.04",
-      "다우": "50,420.85",
-      "유로스톡스 50": "6,188.39",
-      "니케이 225": "59,623.36",
-      "상해종합": "3,600.62",
-      "항셍": "22,351.86",
-      "WTI": "$81.28",
-      "브렌트유": "$89.53",
-      "금": "$3,772.90",
-      "구리 (경기 선행)": "$5.4895",
-      "VIX (공포 지수)": "23.34"
-    },
     "2026-12-09": {
       "KOSPI": "5,328.41",
       "KOSDAQ": "729.53",
@@ -5023,6 +5041,27 @@
       "항셍": "22,697.41",
       "브렌트유": "$88.22",
       "VIX (공포 지수)": "14.82"
+    },
+    "2026-12-29": {
+      "KOSPI": "5,139.09",
+      "KOSDAQ": "737.70",
+      "KR 3Y": "3.46%",
+      "US 2Y": "4.85%",
+      "US 10Y": "5.03%",
+      "US 30Y": "5.43%",
+      "10Y-2Y spread": "+18bp",
+      "USD/KRW": "1,339.4",
+      "USD/JPY": "162.57",
+      "USD/EUR": "0.9366",
+      "S&P 500": "7,418.96",
+      "나스닥": "25,090.63",
+      "다우": "50,482.13",
+      "유로스톡스 50": "6,290.64",
+      "니케이 225": "59,947.27",
+      "상해종합": "3,553.67",
+      "항셍": "22,383.55",
+      "브렌트유": "$88.15",
+      "VIX (공포 지수)": "15.64"
     }
   },
   "estate": {
@@ -8955,24 +8994,6 @@
     "fff00dbd1989"
   ],
   "news_english": {
-    "2026-11-20": [
-      {
-        "en": "crackdown",
-        "ko": "단속, 엄중 조치",
-        "sentence": "The unprecedented International Court of Justice verdict concerns a 2017 military crackdown that killed thousands.",
-        "match": "crackdown",
-        "link": "https://www.bbc.co.uk/news/articles/c804wzp20ddvo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC World"
-      },
-      {
-        "en": "drive",
-        "ko": "(성장 등을) 이끌다, 견인하다",
-        "sentence": "Record diesel prices drive UK inflation to 1-year high of 3.6%",
-        "match": "drive",
-        "link": "https://www.cnbc.com/2026/11/18/uk-inflation-cpi-fuel-prices.html",
-        "source": "CNBC"
-      }
-    ],
     "2026-11-21": [
       {
         "en": "sell-off",
@@ -9494,25 +9515,27 @@
         "link": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
         "source": "BBC Business"
       }
+    ],
+    "2026-12-29": [
+      {
+        "en": "pick up",
+        "ko": "(경기·속도가) 회복되다, 빨라지다",
+        "sentence": "The 21-year-old from Norfolk has worked in construction since he was 16, picking up qualifications and knowledge from the senior workers as he progressed.",
+        "match": "picking up",
+        "link": "https://www.theguardian.com/business/2026/dec/27/uk-construction-shortage-ageing-workforce",
+        "source": "Guardian Business"
+      },
+      {
+        "en": "drive",
+        "ko": "(성장 등을) 이끌다, 견인하다",
+        "sentence": "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.",
+        "match": "drive",
+        "link": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business"
+      }
     ]
   },
   "plant": {
-    "2026-11-29": [
-      {
-        "kind": "새 글",
-        "label": "기계설계",
-        "title": "윤활유 점도 등급(ISO VG)과 운전 온도",
-        "link": "https://blog.naver.com/palmarius/224479873309",
-        "summary": "ISO VG는 산업용 윤활유를 40 ℃에서의 동점성계수로 나눈 등급이며, 숫자는 그 등급의 중심값을 mm²/s(cSt) 단위로 나타낸 것이다. ISO VG 46은 40 ℃ 동점성계수가 46 mm²/s를 중심으로 ±10%, 곧 41.4~50.6 mm²/s 안에 드는 기름이다."
-      },
-      {
-        "kind": "이어 읽기",
-        "label": "한눈에 보이는 밸브의 역사",
-        "title": "한눈에 보이는 밸브의 역사 ① :: 밸브의 진화",
-        "link": "https://blog.naver.com/palmarius/223867117043",
-        "summary": "<한눈에 보이는 밸브의 역사> 시리즈는 '그림으로 쉽게 배우는 배관 기술(繪とき 配管技術 基礎のきそ)'의 저자 니시노 유우지(西野 悠司)가 일본 배관기술연구협회에서 발표한 77페이지 분량의 '보는 밸브 역사(観る配管の歴史)'를 바탕으로, 일부 내용을 보완하고 사진과 주석을 추가해 재구성한 자료이다."
-      }
-    ],
     "2026-11-30": [
       {
         "kind": "새 글",
@@ -9975,6 +9998,22 @@
         "title": "열기관과 내부에너지 (2) 열역학 제1법칙, 열역학 과정, 가역 과정, 비가역 과정, 샤를의 법칙",
         "link": "https://blog.naver.com/palmarius/222711955297",
         "summary": "열역학 제1법칙(first law of thermodynamics) 열역학 제1법칙은 에너지 보존의 법칙이다. 열역학 제1법칙은 '어떤 고립된 계의 내부에너지는 일정하고, 내부에너지의 증가량은 이 계가 흡수한 열에너지와 계가 외부로 방출한 일의 차이이다.'로 정의된다."
+      }
+    ],
+    "2026-12-29": [
+      {
+        "kind": "이어 읽기",
+        "label": "열역학 튜토리얼",
+        "title": "열기관과 내부에너지 (3) 정적과정, 단열과정, 보일의 법칙",
+        "link": "https://blog.naver.com/palmarius/222714529963",
+        "summary": "아래 포스트에 이어서 이번에는 부피가 일정한 상태에서 열이 가해지는 경우를 가정해 본다. 정적 과정은 부피가 일정한 상태에서 기체로 열에너지가 흡수 또는 방출되며 압력과 온도가 변화는 과정이다."
+      },
+      {
+        "kind": "이어 읽기",
+        "label": "배관기술",
+        "title": "플랜트 배관재료 : 결정 결함과 비정질 구조 (2) (선결함, 전위, 1차원 결함, 선결함의 종류, 칼날 전위, 나선 전위, 혼합 전위)",
+        "link": "https://blog.naver.com/palmarius/222621415442",
+        "summary": "점결함은 0차원 결함으로 열 교란에 의해 발생하는 구조적 결함이었다. 다음으로 선결함(linear defects)은 전위(dislocations)라고도 한다."
       }
     ]
   },
@@ -11690,6 +11729,7 @@
     "222617416985",
     "222617596901",
     "222618668519",
+    "222621415442",
     "222630496115",
     "222631179554",
     "222631915142",
@@ -11708,6 +11748,7 @@
     "222706083121",
     "222706686590",
     "222711955297",
+    "222714529963",
     "222769276493",
     "222801208839",
     "222809554515",
@@ -11743,30 +11784,6 @@
     "224527178468"
   ],
   "blogs": {
-    "2026-12-15": [
-      {
-        "label": "메르의 블로그",
-        "posts": [
-          {
-            "title": "연준이 다시 돈을 푸는 이유가 뭘까? (feat 유동성, RMP)",
-            "link": "https://blog.naver.com/ranto28/224515834052",
-            "category": "경제/주식/국제정세/사회"
-          },
-          {
-            "title": "[2026 마이 블로그 리포트] 데이터로 엮어보는 내 블로그 책",
-            "link": "https://blog.naver.com/ranto28/224515896745",
-            "category": "경제/주식/국제정세/사회"
-          },
-          {
-            "title": "피클 이야기",
-            "link": "https://blog.naver.com/ranto28/224515194749",
-            "category": "건강/의학/맛집/일상/역사등"
-          }
-        ],
-        "more": 0,
-        "home": "https://blog.naver.com/ranto28"
-      }
-    ],
     "2026-12-16": [
       {
         "label": "메르의 블로그",
@@ -12090,6 +12107,47 @@
         "more": 0,
         "home": "https://blog.naver.com/tosoha1"
       }
+    ],
+    "2026-12-29": [
+      {
+        "label": "메르의 블로그",
+        "posts": [
+          {
+            "title": "트럼프, 결국 F35로 쿠바를 공습했다. 이유가 뭘까?",
+            "link": "https://blog.naver.com/ranto28/224534260397",
+            "category": "경제/주식/국제정세/사회"
+          },
+          {
+            "title": "아시아나항공의 OZ는 누가 가져갈까? (feat. 스튜어디스)",
+            "link": "https://blog.naver.com/ranto28/224533606687",
+            "category": "주절주절"
+          }
+        ],
+        "more": 0,
+        "home": "https://blog.naver.com/ranto28"
+      },
+      {
+        "label": "시장을 보는 눈 (홍춘욱)",
+        "posts": [
+          {
+            "title": "\"저스트킵바잉\" - \"홍박사는 작은 부자라면서, 왜 그렇게 힘들게 살아요?\"라는 질문에 대한 해답을 얻다!",
+            "link": "https://blog.naver.com/hong8706/224533707681",
+            "category": "재테크"
+          },
+          {
+            "title": "\"정부의 원리(양재진 교수)\" - 소선구제도의 장단점과 결선 투표제라는 대안",
+            "link": "https://blog.naver.com/hong8706/224533585774",
+            "category": "역사/문화"
+          },
+          {
+            "title": "\"정부의 원리(양재진 교수)\" - 여소야대 상황 하에서 야당은 어떻게 행동하는 게 최선일까?",
+            "link": "https://blog.naver.com/hong8706/224533538177",
+            "category": "역사/문화"
+          }
+        ],
+        "more": 0,
+        "home": "https://blog.naver.com/hong8706"
+      }
     ]
   },
   "blogs_seen": [
@@ -12104,6 +12162,9 @@
     "https://blog.naver.com/hong8706/224506273243",
     "https://blog.naver.com/hong8706/224509582639",
     "https://blog.naver.com/hong8706/224525000217",
+    "https://blog.naver.com/hong8706/224533538177",
+    "https://blog.naver.com/hong8706/224533585774",
+    "https://blog.naver.com/hong8706/224533707681",
     "https://blog.naver.com/juliuschun/224495014287",
     "https://blog.naver.com/juliuschun/224496732062",
     "https://blog.naver.com/juliuschun/224502309013",
@@ -12172,6 +12233,8 @@
     "https://blog.naver.com/ranto28/224531155030",
     "https://blog.naver.com/ranto28/224532206415",
     "https://blog.naver.com/ranto28/224532313154",
+    "https://blog.naver.com/ranto28/224533606687",
+    "https://blog.naver.com/ranto28/224534260397",
     "https://blog.naver.com/tosoha1/224496213240",
     "https://blog.naver.com/tosoha1/224504310783",
     "https://blog.naver.com/tosoha1/224505730160",
