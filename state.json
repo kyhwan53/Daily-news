@@ -1342,7 +1342,8 @@
     "2026-12-26": [],
     "2026-12-27": [],
     "2026-12-28": [],
-    "2026-12-29": []
+    "2026-12-29": [],
+    "2026-12-30": []
   },
   "articles": {
     "2026-10-11": [
@@ -3129,6 +3130,32 @@
         "link": "https://www.theguardian.com/environment/2026/dec/28/campaign-uk-climate-and-nature-service-neets-youth-jobs",
         "summary": "Ministers urged to back scheme that would tackle climate crisis and provide jobs that cannot be filled by AI When Nina Stubbington left school at 16 she feared she would never be able to hold down a job – especially one she loved. Suffering…"
       }
+    ],
+    "2026-12-30": [
+      {
+        "label": "BBC Top Stories",
+        "section": "top",
+        "guid": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo#1",
+        "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+        "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+        "summary": "UN Secretary General António Guterres accused the US of breaching international law with the strike."
+      },
+      {
+        "label": "Guardian Business",
+        "section": "business",
+        "guid": "https://www.theguardian.com/us-news/2026/dec/29/congressional-hearing-ai-musk-zuckerberg-altman-amodei",
+        "title": "Musk, Zuckerberg, Altman, Amodei to face US congressional hearing on AI",
+        "link": "https://www.theguardian.com/us-news/2026/dec/29/congressional-hearing-ai-musk-zuckerberg-altman-amodei",
+        "summary": "Hearing comes as Democrats prepare to regulate artificial intelligence amid mounting concerns over its risks Five of the world’s most prominent technology executives, including Elon Musk , Mark Zuckerberg and Sam Altman , will testify befor…"
+      },
+      {
+        "label": "BBC Science & Environment",
+        "section": "environment",
+        "guid": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o#0",
+        "title": "Three dead after storms in US northeast as West Coast braces for more severe weather",
+        "link": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+        "summary": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather."
+      }
     ]
   },
   "articles_used": [
@@ -3168,8 +3195,10 @@
     "https://www.bbc.co.uk/news/articles/ckregdgnl0xpo#0",
     "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo#0",
     "https://www.bbc.co.uk/news/articles/cm4g1zrl2nrqo#0",
+    "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo#1",
     "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do#0",
     "https://www.bbc.co.uk/news/articles/cm782xw1dw56o#0",
+    "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o#0",
     "https://www.bbc.co.uk/news/articles/cmewv2kzq2e5o#3",
     "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo#0",
     "https://www.bbc.co.uk/news/articles/cmlyd76kyx44o#0",
@@ -3323,6 +3352,7 @@
     "https://www.theguardian.com/us-news/2026/dec/17/trump-veto-epstein-files-bills",
     "https://www.theguardian.com/us-news/2026/dec/21/spacex-elon-musk-trump-accounts-share-donation",
     "https://www.theguardian.com/us-news/2026/dec/22/trump-red-cross-headquarters-sale",
+    "https://www.theguardian.com/us-news/2026/dec/29/congressional-hearing-ai-musk-zuckerberg-altman-amodei",
     "https://www.theguardian.com/us-news/2026/nov/25/trump-new-china-tariffs-europe",
     "https://www.theguardian.com/us-news/2026/oct/23/father-killed-oregon-shooter-speaks-out",
     "https://www.theguardian.com/us-news/live/2026/oct/26/donald-trump-abdul-el-sayed-midterms-michigan-rally-space-latest-us-politics-news-updates",
@@ -3463,7 +3493,7 @@
         "country": "GBP",
         "date": "2026-12-30T02:00:00-05:00",
         "impact": "Low",
-        "forecast": "",
+        "forecast": "-0.1%",
         "previous": "-0.2%"
       },
       {
@@ -3503,7 +3533,7 @@
         "country": "USD",
         "date": "2026-12-30T09:45:00-05:00",
         "impact": "Low",
-        "forecast": "56.1",
+        "forecast": "56.2",
         "previous": "57.4"
       },
       {
@@ -3511,7 +3541,7 @@
         "country": "USD",
         "date": "2026-12-30T10:30:00-05:00",
         "impact": "Low",
-        "forecast": "",
+        "forecast": "-0.5M",
         "previous": "0.8M"
       },
       {
@@ -3535,7 +3565,7 @@
         "country": "CNY",
         "date": "2026-12-30T20:30:00-05:00",
         "impact": "Low",
-        "forecast": "49.3",
+        "forecast": "49.4",
         "previous": "49.4"
       },
       {
@@ -3559,7 +3589,7 @@
         "country": "USD",
         "date": "2026-12-31T08:30:00-05:00",
         "impact": "Low",
-        "forecast": "189K",
+        "forecast": "188K",
         "previous": "181K"
       },
       {
@@ -3661,84 +3691,6 @@
     ]
   },
   "reports": {
-    "2026-12-16": [
-      {
-        "key": "nv_us_close",
-        "label": "미국 시황 리포트",
-        "slot": "overnight",
-        "summary": [
-          "오라클의 호실적에도 엔비디아 네오클라우드 자금난 경고와 연준의 매파적 기조가 AI 성장주를 다시 끌어내린 하루였습니다.",
-          "기술주(나스닥 -1.18%)가 낙폭을 주도한 가운데 금·비트코인 같은 대체자산마저 동반 하락했고, 방어주 유틸리티(+0.81%)만 홀로 버텼습니다."
-        ],
-        "date": "2026-12-15",
-        "guid": "naver:market:38519",
-        "title": "유안타 AI 미국 주식시장 마감 시황 (26.12.15)",
-        "link": "https://stock.naver.com/research/market/38519",
-        "by": "유안타증권"
-      },
-      {
-        "key": "nv_economy",
-        "label": "증권사 경제분석",
-        "slot": "",
-        "summary": [
-          "미국 의회가 임시예산안을 통과시키고 트럼프 대통령이 최종 서명하면서 연방정부의 셧다운 위기는 해소됐다.",
-          "여야 간 주요 쟁점이었던 이란전 관련 자금 지원 제한과 대규모 국방부 추가 예산 문제는 내년으로 협상을 미뤘다.",
-          "전쟁 관련 예산 지원 제한이 트럼프 대통령의 종전 추진에 정치적 명분으로 활용될 경우 국제유가의 하향 안정 요인으로 작용할 수 있다.",
-          "최근 국제유가는 미국 하원의 이란전 관련 결의안 통과와 이스라엘 정권 교체 등에 따른 중동 지정학적 리스크 완화 기대를 반영하며 WTI 기준 배럴당 70 달러 후반까지 하락했다.",
-          "이와 관련해 2018 년 12 월 FOMC 이후 연준의 통화정책 변화에 주목할 필요가 있다."
-        ],
-        "date": "2026-12-14",
-        "guid": "naver:economy:14135",
-        "title": "(Macro Snapshot) 유가 안정과 연준의 긴축 경로",
-        "link": "https://stock.naver.com/research/economy/14135",
-        "by": "키움증권"
-      },
-      {
-        "key": "nv_invest",
-        "label": "증권사 투자전략",
-        "slot": "",
-        "summary": [
-          "신규 상장 ETF(12/15) - SOL 미국 AI광통신 TOP2 플러스",
-          "SOL 미국 AI광통신 TOP2 플러스: 미국 증시에 상장된 AI 데이터센터 광통신 관련 기업 10개 종목에 투자하는 패시브 ETF이다.",
-          "AI 데이터센터에서는 여러 GPU가 연산을 분담하는 과정에서 필요한 데이터가 적시에 도착하지 않으면 GPU의 대기시간이 길어져 전체 연산 효율이 낮아진다.",
-          "미국 증시에 상장된 보통주와 ADR 가운데 반도체와 통신장비 등의 산업에 해당하면서 유동성 조건(시가총액 30억달러↑, 최근 3개월 일평균 거래대금 100만달러↑)을 충족하는 종목들을 투자 대상 …",
-          "1차 평가에서 산출한 테마 관련도 절대점수와 2차 평가에서 산출한 문맥 유사도 점수를 곱하여 최종 LLM 점수를 결정한다."
-        ],
-        "date": "2026-12-14",
-        "guid": "naver:invest:41148",
-        "title": "[New K-ETF] 미국 AI광통신 TOP2+",
-        "link": "https://stock.naver.com/research/invest/41148",
-        "by": "하나증권"
-      },
-      {
-        "key": "bok_policy",
-        "label": "한국은행 통화정책",
-        "slot": "",
-        "summary": [],
-        "date": "2026-12-15",
-        "guid": "https://www.bok.or.kr/portal/bbs/P0000559/view.do?nttId=11067843&menuNo=200690",
-        "title": "금융통화위원회 의사록(2026년 제23차)(2026.11.26)",
-        "link": "https://www.bok.or.kr/portal/bbs/P0000559/view.do?nttId=11067843&menuNo=200690",
-        "by": ""
-      },
-      {
-        "key": "bok_issue",
-        "label": "한국은행 이슈노트",
-        "slot": "",
-        "summary": [
-          "최근 국내물가는 중동전쟁에 따른 비용충격의 전이가 이어지는 가운데 반도체 경기호황에 따른 수요측 물가압력도 점차 가시화 되면서, 수요·공급 양 측면에서 상방압력이 중첩되고 있다.",
-          "최근 국내물가는 비용압력의 전이가 지속되는 가운데 수요측 압력이 비용압력의 가격전가를 뒷받침하고 있는 국면으로 평가된 다.",
-          "앞으로 수요측 영향이 본격적으로 가세할 경우 물가흐름에 대한 시사점을 얻기 위해 러·우전쟁 초기 등을 중심으로 수요·공급 복합충격시 물가동학의 특징을 살펴본 결과, 복합충격기에는 물가의 전이와 …",
-          "이러한 과거 복합충격기의 경험에 비추어 볼 때, 러·우전쟁 초기와 비교해 물가 정점은 다소 낮을 수 있겠으나, 높은 물가상승률 이 상당기간 이어지고 디스인플레이션 과정도 더디게 진행될 가능성이 …",
-          "종합하면, 향후 물가흐름과 관련하여 수요·공급측 여건과 그 파급영향을 면밀히 점검함으로써 정밀하고 균형있게 대응하는 것 이 중요할 것이다."
-        ],
-        "date": "2026-12-15",
-        "guid": "https://www.bok.or.kr/portal/bbs/P0002353/view.do?nttId=11067826&menuNo=200433",
-        "title": "[제2026-37호] 수요&middot;공급 복합충격시 물가동학의 특징과 시사점",
-        "link": "https://www.bok.or.kr/portal/bbs/P0002353/view.do?nttId=11067826&menuNo=200433",
-        "by": ""
-      }
-    ],
     "2026-12-17": [
       {
         "key": "nv_us_close",
@@ -4376,6 +4328,66 @@
         "link": "https://stock.naver.com/research/invest/41249",
         "by": "키움증권"
       }
+    ],
+    "2026-12-30": [
+      {
+        "key": "nv_us_close",
+        "label": "미국 시황 리포트",
+        "slot": "overnight",
+        "summary": [
+          "미국의 쿠바 군사시설 타격과 대중 반도체 수출 규제 법안 통과가 겹친 하루, 위험회피 심리에 4대지수가 소폭 밀렸지만 안전자산 역할을 하던 금(-1.10%)마저 동반 하락하며 달러만 홀로 …"
+        ],
+        "date": "2026-12-29",
+        "guid": "naver:market:38645",
+        "title": "유안타 AI 미국 주식시장 마감 시황 (26.12.29)",
+        "link": "https://stock.naver.com/research/market/38645",
+        "by": "유안타증권"
+      },
+      {
+        "key": "nv_economy",
+        "label": "증권사 경제분석",
+        "slot": "",
+        "summary": [
+          "Review: 긴축 경계에 강달러 유지.",
+          "원/달러 수급 진정",
+          "달러화지수 106p 초중반 등락하며 21개월 만에 최고 수준 유지.",
+          "달러/유로 1.07달러 안팎의 좁은 범위 등락.",
+          "원/달러 1,340원대 중반에서 1,330원대 후반으로 하락."
+        ],
+        "date": "2026-12-28",
+        "guid": "naver:economy:14167",
+        "title": "신한 FX Check-up",
+        "link": "https://stock.naver.com/research/economy/14167",
+        "by": "신한투자증권"
+      },
+      {
+        "key": "nv_invest",
+        "label": "증권사 투자전략",
+        "slot": "",
+        "summary": [
+          "증시 Comment (전일 아시아 증시)",
+          "미국의 대중 반도체 수출통제 강화 우려에 하락.",
+          "트럼프 대통령이 관련 법안에 거부권을 행사하지 않겠다는 입장을 밝혔고, 대주주 양도세 기준일을 앞둔 개인의 대규모 순매도도 부담으로 작용하며 지수 하락을 견인.",
+          "KOSDAQ은 외국인·기관 동반 순매수와 일부 바이오주 강세에 전 거래일 대비 0.06% 상승한 737.70P로 마감",
+          "미국의 반도체 제재와 기술주 차익실현에 소폭 하락."
+        ],
+        "date": "2026-12-29",
+        "guid": "naver:invest:41262",
+        "title": "[IBKS Daily] Start with IBKS(2026.12.29) 미국의 쿠바 공격, 3대지수는 하락",
+        "link": "https://stock.naver.com/research/invest/41262",
+        "by": "IBK투자증권"
+      },
+      {
+        "key": "bok_policy",
+        "label": "한국은행 통화정책",
+        "slot": "",
+        "summary": [],
+        "date": "2026-12-29",
+        "guid": "https://www.bok.or.kr/portal/bbs/P0000559/view.do?nttId=11068166&menuNo=200690",
+        "title": "금융통화위원회 의사록(2026년 제24차)(2026.12.10)",
+        "link": "https://www.bok.or.kr/portal/bbs/P0000559/view.do?nttId=11068166&menuNo=200690",
+        "by": ""
+      }
     ]
   },
   "reports_used": [
@@ -4384,6 +4396,7 @@
     "https://www.bok.or.kr/portal/bbs/P0000559/view.do?nttId=11067084&menuNo=200690",
     "https://www.bok.or.kr/portal/bbs/P0000559/view.do?nttId=11067843&menuNo=200690",
     "https://www.bok.or.kr/portal/bbs/P0000559/view.do?nttId=11068125&menuNo=200690",
+    "https://www.bok.or.kr/portal/bbs/P0000559/view.do?nttId=11068166&menuNo=200690",
     "https://www.bok.or.kr/portal/bbs/P0000559/view.do?nttId=11068190&menuNo=200690",
     "https://www.bok.or.kr/portal/bbs/P0002353/view.do?nttId=11065913&menuNo=200433",
     "https://www.bok.or.kr/portal/bbs/P0002353/view.do?nttId=11065979&menuNo=200433",
@@ -4463,6 +4476,7 @@
     "naver:economy:14159",
     "naver:economy:14161",
     "naver:economy:14162",
+    "naver:economy:14167",
     "naver:economy:14169",
     "naver:invest:40559",
     "naver:invest:40569",
@@ -4529,6 +4543,7 @@
     "naver:invest:41228",
     "naver:invest:41235",
     "naver:invest:41249",
+    "naver:invest:41262",
     "naver:market:38041",
     "naver:market:38056",
     "naver:market:38069",
@@ -4576,10 +4591,10 @@
     "naver:market:38593",
     "naver:market:38606",
     "naver:market:38619",
-    "naver:market:38631"
+    "naver:market:38631",
+    "naver:market:38645"
   ],
   "sent": [
-    "2026-12-16",
     "2026-12-17",
     "2026-12-18",
     "2026-12-19",
@@ -4592,33 +4607,10 @@
     "2026-12-26",
     "2026-12-27",
     "2026-12-28",
-    "2026-12-29"
+    "2026-12-29",
+    "2026-12-30"
   ],
   "markets_history": {
-    "2026-12-09": {
-      "KOSPI": "5,328.41",
-      "KOSDAQ": "729.53",
-      "KR 3Y": "3.68%",
-      "US 2Y": "4.83%",
-      "US 10Y": "5.02%",
-      "US 30Y": "5.38%",
-      "10Y-2Y spread": "+19bp",
-      "USD/KRW": "1,319.0",
-      "USD/JPY": "160.66",
-      "USD/EUR": "0.9220",
-      "S&P 500": "7,256.95",
-      "나스닥": "24,026.11",
-      "다우": "50,738.44",
-      "유로스톡스 50": "6,173.87",
-      "니케이 225": "60,012.33",
-      "상해종합": "3,639.59",
-      "항셍": "22,552.78",
-      "WTI": "$82.25",
-      "브렌트유": "$90.72",
-      "금": "$3,789.60",
-      "구리 (경기 선행)": "$5.5035",
-      "VIX (공포 지수)": "21.57"
-    },
     "2026-12-10": {
       "KOSPI": "5,260.88",
       "KOSDAQ": "724.63",
@@ -5062,6 +5054,27 @@
       "항셍": "22,383.55",
       "브렌트유": "$88.15",
       "VIX (공포 지수)": "15.64"
+    },
+    "2026-12-30": {
+      "KOSPI": "5,238.44",
+      "KOSDAQ": "761.80",
+      "KR 3Y": "3.52%",
+      "US 2Y": "4.87%",
+      "US 10Y": "5.06%",
+      "US 30Y": "5.46%",
+      "10Y-2Y spread": "+20bp",
+      "USD/KRW": "1,331.3",
+      "USD/JPY": "162.79",
+      "USD/EUR": "0.9379",
+      "S&P 500": "7,393.44",
+      "나스닥": "24,936.33",
+      "다우": "50,456.12",
+      "유로스톡스 50": "6,296.88",
+      "니케이 225": "60,755.81",
+      "상해종합": "3,562.50",
+      "항셍": "22,496.09",
+      "브렌트유": "$86.94",
+      "VIX (공포 지수)": "15.58"
     }
   },
   "estate": {
@@ -8994,24 +9007,6 @@
     "fff00dbd1989"
   ],
   "news_english": {
-    "2026-11-21": [
-      {
-        "en": "sell-off",
-        "ko": "대량 매도, 투매",
-        "sentence": "Anthropic shares fall after blockbuster opening as wider tech sell-off continues.",
-        "match": "sell-off",
-        "link": "https://www.bbc.co.uk/news/articles/c6808ym10vzgo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Business"
-      },
-      {
-        "en": "slump",
-        "ko": "급락하다, 부진; 불황",
-        "sentence": "Other tech companies have also taken a hit as share markets broadly slump.",
-        "match": "slump",
-        "link": "https://www.bbc.co.uk/news/articles/c6808ym10vzgo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Business"
-      }
-    ],
     "2026-11-22": [
       {
         "en": "dampen",
@@ -9533,25 +9528,27 @@
         "link": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
         "source": "BBC Business"
       }
+    ],
+    "2026-12-30": [
+      {
+        "en": "on track",
+        "ko": "계획대로 진행 중인",
+        "sentence": "According to analysis by the accountancy firm PwC, the overall UK population is on track to rise by 47,000 in the year to June 2027, the smallest annual increase this century.",
+        "match": "on track",
+        "link": "https://www.theguardian.com/business/2026/dec/29/65s-and-over-projected-to-outnumber-children-uk-next-year-for-first-time",
+        "source": "Guardian Business"
+      },
+      {
+        "en": "labor market",
+        "ko": "노동 시장",
+        "sentence": "Company reports near 80% drop in number of graduate jobs advertised on its website over past four years Jobs in the UK are being “devoured” by artificial intelligence as the technology upends the labour market, the boss of Britain’s biggest recruitment company has said.",
+        "match": "labour market",
+        "link": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
+        "source": "Guardian Business"
+      }
     ]
   },
   "plant": {
-    "2026-11-30": [
-      {
-        "kind": "새 글",
-        "label": "플랜트공학",
-        "title": "복합화력발전소(CCPP)의 구성",
-        "link": "https://blog.naver.com/palmarius/224478202374",
-        "summary": "복합화력발전소(Combined Cycle Power Plant, CCPP)는 가스터빈으로 먼저 전기를 만들고, 가스터빈에서 나온 뜨거운 배기가스로 배열회수보일러(HRSG)에서 증기를 만들어 증기터빈으로 한 번 더 전기를 만드는 발전소다."
-      },
-      {
-        "kind": "이어 읽기",
-        "label": "기계설계",
-        "title": "플랜트 기계설계 : 터보기계, 유체기계, 회전기기 (intro)",
-        "link": "https://blog.naver.com/palmarius/222630496115",
-        "summary": "터보기계(turbo-machinery), 유체기계(fluid machinery), 회전기기(rotating equip.) 엄밀하게 구분하면 분명히 차이가 있지만, 모두 펌프 및 터빈을 아우르는 의미로 많이 사용된다."
-      }
-    ],
     "2026-12-01": [
       {
         "kind": "새 글",
@@ -10014,6 +10011,22 @@
         "title": "플랜트 배관재료 : 결정 결함과 비정질 구조 (2) (선결함, 전위, 1차원 결함, 선결함의 종류, 칼날 전위, 나선 전위, 혼합 전위)",
         "link": "https://blog.naver.com/palmarius/222621415442",
         "summary": "점결함은 0차원 결함으로 열 교란에 의해 발생하는 구조적 결함이었다. 다음으로 선결함(linear defects)은 전위(dislocations)라고도 한다."
+      }
+    ],
+    "2026-12-30": [
+      {
+        "kind": "이어 읽기",
+        "label": "배관기술",
+        "title": "플랜트 배관재료 : 결정 결함과 비정질 구조 (3) (면결함, 2차원 결함, 외부 표면 결함, 쌍정 경계, 결정립계, 경각 경계, 결정립, 전위 사이의 거리 공식 증명)",
+        "link": "https://blog.naver.com/palmarius/222622816849",
+        "summary": "사실, 점결함과 선결함 그리고 면결함 모두 결함 자체로 중요하기보단 자재의 원자 단위 구조부터 금속 공정(processing)의 주조(casting), 단조(forging) 등 배관 자재 spec 및 code의 원리, 정의를 이해한다는데 더 큰 의미가 있다. 면결함의 이해를 통해서 결정립과 결정립계를 정의할 수 있다."
+      },
+      {
+        "kind": "이어 읽기",
+        "label": "기계설계",
+        "title": "플랜트 기계설계 : 원심펌프 (2) (원심펌프의 분류, 안내 날개의 유무, 흡입구의 개수, 단의 개수, 임펠러의 형태, 축 방향, 케이싱 형태에 대한 분류)",
+        "link": "https://blog.naver.com/palmarius/222639241106",
+        "summary": "지난 포스트(원심펌프의 작동원리)에 이어서 원심펌프의 분류에 대해 알아보자. https://blog.naver.com/palmarius/222639129319"
       }
     ]
   },
@@ -11730,6 +11743,7 @@
     "222617596901",
     "222618668519",
     "222621415442",
+    "222622816849",
     "222630496115",
     "222631179554",
     "222631915142",
@@ -11737,6 +11751,7 @@
     "222636095725",
     "222637430677",
     "222639129319",
+    "222639241106",
     "222655485637",
     "222656526206",
     "222656991943",
@@ -11784,25 +11799,6 @@
     "224527178468"
   ],
   "blogs": {
-    "2026-12-16": [
-      {
-        "label": "메르의 블로그",
-        "posts": [
-          {
-            "title": "연준과 재무부의 돈풀기 합동작전이?",
-            "link": "https://blog.naver.com/ranto28/224517161047",
-            "category": "피드메이커4기(경제)"
-          },
-          {
-            "title": "부산 커피 이야기 (feat 마리포사,모모스, 가미)",
-            "link": "https://blog.naver.com/ranto28/224516417282",
-            "category": "건강/의학/맛집/일상/역사등"
-          }
-        ],
-        "more": 0,
-        "home": "https://blog.naver.com/ranto28"
-      }
-    ],
     "2026-12-17": [
       {
         "label": "메르의 블로그",
@@ -12148,6 +12144,42 @@
         "more": 0,
         "home": "https://blog.naver.com/hong8706"
       }
+    ],
+    "2026-12-30": [
+      {
+        "label": "메르의 블로그",
+        "posts": [
+          {
+            "title": "미래대응기금이 실제로 돈을 굴리기 시작했다. 의미는?",
+            "link": "https://blog.naver.com/ranto28/224533411651",
+            "category": "경제/주식/국제정세/사회"
+          },
+          {
+            "title": "효성그룹 조석래 회장의 죽음의 미스테리 A/S (feat. TPN)",
+            "link": "https://blog.naver.com/ranto28/224535024035",
+            "category": "건강/의학/맛집/일상/역사등"
+          }
+        ],
+        "more": 0,
+        "home": "https://blog.naver.com/ranto28"
+      },
+      {
+        "label": "시장을 보는 눈 (홍춘욱)",
+        "posts": [
+          {
+            "title": "\"저스트킵바잉\" - 얼마를 모아야 안락한 노후를 보낼 수 있을까? 4%룰에 대해 들어보셨나요?",
+            "link": "https://blog.naver.com/hong8706/224534906838",
+            "category": "재테크"
+          },
+          {
+            "title": "\"저스트킵바잉\" - 행동을 강제하는 장치(=부채)가 있을 때, 저축 동기가 높아진다!",
+            "link": "https://blog.naver.com/hong8706/224534851274",
+            "category": "재테크"
+          }
+        ],
+        "more": 0,
+        "home": "https://blog.naver.com/hong8706"
+      }
     ]
   },
   "blogs_seen": [
@@ -12165,6 +12197,8 @@
     "https://blog.naver.com/hong8706/224533538177",
     "https://blog.naver.com/hong8706/224533585774",
     "https://blog.naver.com/hong8706/224533707681",
+    "https://blog.naver.com/hong8706/224534851274",
+    "https://blog.naver.com/hong8706/224534906838",
     "https://blog.naver.com/juliuschun/224495014287",
     "https://blog.naver.com/juliuschun/224496732062",
     "https://blog.naver.com/juliuschun/224502309013",
@@ -12233,8 +12267,10 @@
     "https://blog.naver.com/ranto28/224531155030",
     "https://blog.naver.com/ranto28/224532206415",
     "https://blog.naver.com/ranto28/224532313154",
+    "https://blog.naver.com/ranto28/224533411651",
     "https://blog.naver.com/ranto28/224533606687",
     "https://blog.naver.com/ranto28/224534260397",
+    "https://blog.naver.com/ranto28/224535024035",
     "https://blog.naver.com/tosoha1/224496213240",
     "https://blog.naver.com/tosoha1/224504310783",
     "https://blog.naver.com/tosoha1/224505730160",
