@@ -1343,7 +1343,8 @@
     "2026-12-27": [],
     "2026-12-28": [],
     "2026-12-29": [],
-    "2026-12-30": []
+    "2026-12-30": [],
+    "2026-12-31": []
   },
   "articles": {
     "2026-10-11": [
@@ -3156,6 +3157,32 @@
         "link": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
         "summary": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather."
       }
+    ],
+    "2026-12-31": [
+      {
+        "label": "NPR World",
+        "section": "top",
+        "guid": "https://www.npr.org/2026/12/30/g-s1-161657/up-first-newsletter-cuba-un-security-council-tps-national-capital-planning-commission-meeting",
+        "title": "Lawmakers question Cuba's drone threat. And, Trump's D.C. projects",
+        "link": "https://www.npr.org/2026/12/30/g-s1-161657/up-first-newsletter-cuba-un-security-council-tps-national-capital-planning-commission-meeting",
+        "summary": "Lawmakers are questioning whether Cuba posed an imminent threat to the U.S. And, a lawsuit could block federal approval of Trump's construction projects in D.C."
+      },
+      {
+        "label": "Guardian Business",
+        "section": "business",
+        "guid": "https://www.theguardian.com/business/2026/dec/29/us-economy-in-charts-2026",
+        "title": "Record-high gas prices, AI and inflation: the 2026 US economy in six charts",
+        "link": "https://www.theguardian.com/business/2026/dec/29/us-economy-in-charts-2026",
+        "summary": "Economic data from 2026 shows why the US economy has felt unstable for many during a rollercoaster year It was a rollercoaster year for the US economy: war in the Middle East, record-high gas prices, the two largest share sales in history r…"
+      },
+      {
+        "label": "BBC Science & Environment",
+        "section": "environment",
+        "guid": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo#0",
+        "title": "California reels from another winter storm as New Year's parade faces uncertainty",
+        "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+        "summary": "Much of southern California is on flood watch as storms are expected to dump excessive rain and bring powerful winds."
+      }
     ]
   },
   "articles_used": [
@@ -3193,6 +3220,7 @@
     "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o#0",
     "https://www.bbc.co.uk/news/articles/ckr5g8edl94eo#0",
     "https://www.bbc.co.uk/news/articles/ckregdgnl0xpo#0",
+    "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo#0",
     "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo#0",
     "https://www.bbc.co.uk/news/articles/cm4g1zrl2nrqo#0",
     "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo#1",
@@ -3286,6 +3314,7 @@
     "https://www.npr.org/2026/12/25/nx-s1-6092052/storms-continue-to-disrupt-travel-as-the-holidays-provide-no-break-from-winters-grasp",
     "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news",
     "https://www.npr.org/2026/12/26/nx-s1-6092745/post-christmas-noreaster-winter-storm",
+    "https://www.npr.org/2026/12/30/g-s1-161657/up-first-newsletter-cuba-un-security-council-tps-national-capital-planning-commission-meeting",
     "https://www.npr.org/sections/planet-money/2026/10/09/nx-s1-5995606/why-american-investors-love-european-defense-startups",
     "https://www.npr.org/sections/planet-money/2026/10/16/nx-s1-6001828/what-this-bankruptcy-says-about-ai-startups",
     "https://www.npr.org/sections/planet-money/2026/11/02/g-s1-151009/two-economists-studied-californias-billionaire-tax-they-reached-wildly-different-conclusions",
@@ -3298,6 +3327,7 @@
     "https://www.theguardian.com/business/2026/dec/16/uk-inflation-steady-fuel-and-energy-prices-cpi-interest-rates",
     "https://www.theguardian.com/business/2026/dec/22/tough-new-rules-for-water-firms-could-blow-4bn-hole-in-public-finances-no-10-told",
     "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran",
+    "https://www.theguardian.com/business/2026/dec/29/us-economy-in-charts-2026",
     "https://www.theguardian.com/business/2026/nov/01/investors-take-out-36bn-from-binance-after-record-hack-that-stole-billions",
     "https://www.theguardian.com/business/2026/nov/20/global-stock-markets-slump-anthropic-ipo-ai-sell-off",
     "https://www.theguardian.com/business/2026/nov/27/norse-atlantic-airways-files-for-bankruptcy-cancels-all-future-flights",
@@ -3541,7 +3571,7 @@
         "country": "USD",
         "date": "2026-12-30T10:30:00-05:00",
         "impact": "Low",
-        "forecast": "-0.5M",
+        "forecast": "0.5M",
         "previous": "0.8M"
       },
       {
@@ -3597,7 +3627,7 @@
         "country": "USD",
         "date": "2026-12-31T10:30:00-05:00",
         "impact": "Low",
-        "forecast": "",
+        "forecast": "-92B",
         "previous": "-101B"
       },
       {
@@ -3691,72 +3721,6 @@
     ]
   },
   "reports": {
-    "2026-12-17": [
-      {
-        "key": "nv_us_close",
-        "label": "미국 시황 리포트",
-        "slot": "overnight",
-        "summary": [
-          "오라클(+9.86%)과 클라우드플레어의 대형 AI 계약 호재에도 엔비디아가 사상 최고가 대비 50% 급락하며 시장 전반을 짓눌렀고, 윌리엄스 뉴욕 연은 총재의 추가 긴축 발언까지 겹치며 다우가 …"
-        ],
-        "date": "2026-12-16",
-        "guid": "naver:market:38533",
-        "title": "유안타 AI 미국 주식시장 마감 시황 (26.12.16)",
-        "link": "https://stock.naver.com/research/market/38533",
-        "by": "유안타증권"
-      },
-      {
-        "key": "nv_economy",
-        "label": "증권사 경제분석",
-        "slot": "",
-        "summary": [
-          "에너지 가격 하락에도 더딘 생산비 안정",
-          "월 미국 생산자물가는 전월 대비 0.1% 하락하며 시장 예상치(-0.2%)를 웃돌았다.",
-          "식품과 에너지, 유통 서비스를 제외한 근원물가도 예상치인 0.2%를 상회하는 0.4% 상승을 기록했다.",
-          "상품 가격의 하락에도 기업의 생산비 절감 효과는 제한적일 것으로 보인다.",
-          "생산 과정에서도 원재료 가격 하락의 효과는 아직 충분히 확산되지 못한 모습이다."
-        ],
-        "date": "2026-12-16",
-        "guid": "naver:economy:14145",
-        "title": "미국 11월 PPI: 생산비 부담, 전가와 감내 사이",
-        "link": "https://stock.naver.com/research/economy/14145",
-        "by": "SK증권"
-      },
-      {
-        "key": "nv_invest",
-        "label": "증권사 투자전략",
-        "slot": "",
-        "summary": [
-          "최근 급락 장세, 실적 우려/금융경색/긴축 조합됐던 2018년 4분기와 유사",
-          "10월 이후 주식시장 급락 장세는 2018년 4분기 급락 장세와 여러모로 유사성이 있다.",
-          "1) 이전까지 견고했던 기술주 실적 전망이 순차적으로 흔들렸다.",
-          "금융여건 긴축과 신용경색에도 불구하고 연준의 매파 기조가 강경했다는 점이다.",
-          "현재 금융시장 모습도 2018년 4분기와 흡사하다."
-        ],
-        "date": "2026-12-15",
-        "guid": "naver:invest:41158",
-        "title": "2018년말을 닮은 시장, 공은 연준에게로",
-        "link": "https://stock.naver.com/research/invest/41158",
-        "by": "신한투자증권"
-      },
-      {
-        "key": "bok_issue",
-        "label": "한국은행 이슈노트",
-        "slot": "",
-        "summary": [
-          "최근 중동지역 불확실성 확대로 고유가 상황이 장기화되면서 그간 누적된 기업의 원가 부담이 소비자 판매가격으로 전가될 가능성에 대한 우려가 커지고 있다.",
-          "올해 들어 기업이 부담하는 원가와 관련이 높은 원재료와 중간재 가격은 유가 상승 등의 영향으로 크게 올 랐으나 금년 1~10월 중 각각 24.1%, 8.0% 국내 출하 기준 최종재 가격은 상승폭 …",
-          "올해 들어 기업은 예년보다 더 적극적으로 생필품 가격 인상에 나서는 모습을 보이는 가운데, 가격을 한 번에 크게 인상하기보다 더 자주 인상하는 방식으로 가격을 조정하고 있다.",
-          "유가 충격에 따른 기업의 가격 인상 움직임은 아직 마무리되지 않았으며, 향후 유가 경로를 감안하면 기업의 가격 인상 압력은 상당 기간 더 지속될 가능성이 있다.",
-          "지금까지의 논의 내용을 종합해보면, 중동전쟁 이후 기업은 유가 상승에 따른 비용 부담이 누적되면서 본격적으로 가격 인상에 나서 는 모습을 보이고 있다."
-        ],
-        "date": "2026-12-15",
-        "guid": "https://www.bok.or.kr/portal/bbs/P0002353/view.do?nttId=11067824&menuNo=200433",
-        "title": "[제2026-36호] 미시자료를 이용한 기업의 가격조정행태 변화 분석",
-        "link": "https://www.bok.or.kr/portal/bbs/P0002353/view.do?nttId=11067824&menuNo=200433",
-        "by": ""
-      }
-    ],
     "2026-12-18": [
       {
         "key": "nv_us_close",
@@ -4388,6 +4352,55 @@
         "link": "https://www.bok.or.kr/portal/bbs/P0000559/view.do?nttId=11068166&menuNo=200690",
         "by": ""
       }
+    ],
+    "2026-12-31": [
+      {
+        "key": "nv_us_close",
+        "label": "미국 시황 리포트",
+        "slot": "overnight",
+        "summary": [
+          "연말 거래 공백 속 국채금리(10년물 5.06%)가 다시 뛰고 마이크론발 메모리 가격 우려가 기술주를 눌렀지만, 쿠바·중동발 지정학 긴장에 정유주가 홀로 버텨낸 하루였습니다."
+        ],
+        "date": "2026-12-30",
+        "guid": "naver:market:38657",
+        "title": "유안타 AI 미국 주식시장 마감 시황 (26.12.30)",
+        "link": "https://stock.naver.com/research/market/38657",
+        "by": "유안타증권"
+      },
+      {
+        "key": "nv_economy",
+        "label": "증권사 경제분석",
+        "slot": "",
+        "summary": [
+          "Review: 미국 소비심리 위축에도 견조한 실물 수요",
+          "미국 12월 소비자신뢰지수 92.2로 전월(102.4)대비 대폭 후퇴.",
+          "미국 11월 핵심 PCE 디플레이터 전월대비 0.2% 상승해 예상 부합했으나 에너지 및 주거비 제외 서비스 물가 오름폭 확대해 물가 불안 잔존.",
+          "한국 12월 1~20일 일평균 수출 전년대비 95.4% 증가해 호조세 지속.",
+          "미국 의회의 대중 AI 반도체 수출통제 강화 법안 통과로 무역분쟁 재점화 우려 부각."
+        ],
+        "date": "2026-12-28",
+        "guid": "naver:economy:14166",
+        "title": "신한 Econ Check-up",
+        "link": "https://stock.naver.com/research/economy/14166",
+        "by": "신한투자증권"
+      },
+      {
+        "key": "nv_invest",
+        "label": "증권사 투자전략",
+        "slot": "",
+        "summary": [
+          "미국은 지난 28일(현지시간) 쿠바 아바나의 군사시설을 공습.",
+          "양국의 갈등은 1959년 쿠바 혁명에서 시작.",
+          "베네수엘라와 이란 사태의 증시 영향을 가른 것은 유가 급등의 유무.",
+          "쿠바 사태가 미국과 한국 증시에 미칠 영향은 제한적.",
+          "다만, 새 의회가 출범하는 1월 3일 전후로 해석은 달라져야 함."
+        ],
+        "date": "2026-12-29",
+        "guid": "naver:invest:41266",
+        "title": "[주황전략] 쿠바 공습보다 중요한 것은 1월 연준과 삼성전자",
+        "link": "https://stock.naver.com/research/invest/41266",
+        "by": "한화투자증권"
+      }
     ]
   },
   "reports_used": [
@@ -4476,6 +4489,7 @@
     "naver:economy:14159",
     "naver:economy:14161",
     "naver:economy:14162",
+    "naver:economy:14166",
     "naver:economy:14167",
     "naver:economy:14169",
     "naver:invest:40559",
@@ -4544,6 +4558,7 @@
     "naver:invest:41235",
     "naver:invest:41249",
     "naver:invest:41262",
+    "naver:invest:41266",
     "naver:market:38041",
     "naver:market:38056",
     "naver:market:38069",
@@ -4592,10 +4607,10 @@
     "naver:market:38606",
     "naver:market:38619",
     "naver:market:38631",
-    "naver:market:38645"
+    "naver:market:38645",
+    "naver:market:38657"
   ],
   "sent": [
-    "2026-12-17",
     "2026-12-18",
     "2026-12-19",
     "2026-12-20",
@@ -4608,33 +4623,10 @@
     "2026-12-27",
     "2026-12-28",
     "2026-12-29",
-    "2026-12-30"
+    "2026-12-30",
+    "2026-12-31"
   ],
   "markets_history": {
-    "2026-12-10": {
-      "KOSPI": "5,260.88",
-      "KOSDAQ": "724.63",
-      "KR 3Y": "3.60%",
-      "US 2Y": "4.80%",
-      "US 10Y": "4.96%",
-      "US 30Y": "5.33%",
-      "10Y-2Y spread": "+17bp",
-      "USD/KRW": "1,319.4",
-      "USD/JPY": "161.19",
-      "USD/EUR": "0.9191",
-      "S&P 500": "7,258.06",
-      "나스닥": "24,063.38",
-      "다우": "50,735.06",
-      "유로스톡스 50": "6,210.30",
-      "니케이 225": "59,354.99",
-      "상해종합": "3,635.07",
-      "항셍": "22,443.29",
-      "WTI": "$82.08",
-      "브렌트유": "$89.82",
-      "금": "$3,866.10",
-      "구리 (경기 선행)": "$5.5625",
-      "VIX (공포 지수)": "21.52"
-    },
     "2026-12-11": {
       "KOSPI": "5,351.09",
       "KOSDAQ": "733.78",
@@ -5075,6 +5067,27 @@
       "항셍": "22,496.09",
       "브렌트유": "$86.94",
       "VIX (공포 지수)": "15.58"
+    },
+    "2026-12-31": {
+      "KOSPI": "5,177.80",
+      "KOSDAQ": "779.11",
+      "KR 3Y": "3.51%",
+      "US 2Y": "4.85%",
+      "US 10Y": "5.08%",
+      "US 30Y": "5.49%",
+      "10Y-2Y spread": "+22bp",
+      "USD/KRW": "1,333.4",
+      "USD/JPY": "162.53",
+      "USD/EUR": "0.9437",
+      "S&P 500": "7,331.44",
+      "나스닥": "24,729.82",
+      "다우": "49,962.51",
+      "유로스톡스 50": "6,311.32",
+      "니케이 225": "61,060.46",
+      "상해종합": "3,583.57",
+      "항셍": "22,723.81",
+      "브렌트유": "$84.32",
+      "VIX (공포 지수)": "16.82"
     }
   },
   "estate": {
@@ -9007,24 +9020,6 @@
     "fff00dbd1989"
   ],
   "news_english": {
-    "2026-11-22": [
-      {
-        "en": "dampen",
-        "ko": "(기세를) 꺾다, 약화시키다",
-        "sentence": "Nasdaq erases all 2026 gains as AI sell-off dampens Anthropic’s second day of trading.",
-        "match": "dampens",
-        "link": "https://www.theguardian.com/business/2026/nov/20/global-stock-markets-slump-anthropic-ipo-ai-sell-off",
-        "source": "Guardian Business"
-      },
-      {
-        "en": "deadlock",
-        "ko": "교착 상태",
-        "sentence": "Fight over fossil fuels leaves COP31 climate talks in deadlock.",
-        "match": "deadlock",
-        "link": "https://www.bbc.co.uk/news/articles/c6ly5w40eg07o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Science & Environment"
-      }
-    ],
     "2026-11-23": [
       {
         "en": "fossil fuel",
@@ -9546,25 +9541,27 @@
         "link": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
         "source": "Guardian Business"
       }
+    ],
+    "2026-12-31": [
+      {
+        "en": "lawsuit",
+        "ko": "소송",
+        "sentence": "And, a lawsuit could block federal approval of Trump's construction projects in D.C.",
+        "match": "lawsuit",
+        "link": "https://www.npr.org/2026/12/30/g-s1-161657/up-first-newsletter-cuba-un-security-council-tps-national-capital-planning-commission-meeting",
+        "source": "NPR World"
+      },
+      {
+        "en": "uncertainty",
+        "ko": "불확실성",
+        "sentence": "California reels from another winter storm as New Year's parade faces uncertainty.",
+        "match": "uncertainty",
+        "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Science & Environment"
+      }
     ]
   },
   "plant": {
-    "2026-12-01": [
-      {
-        "kind": "새 글",
-        "label": "플랜트공학",
-        "title": "발전소의 에너지 변환과 열소비율(Heat Rate)",
-        "link": "https://blog.naver.com/palmarius/224478190075",
-        "summary": "이 포스팅에서는 연료의 화학 에너지가 열, 회전, 전기로 바뀌는 네 단계와 극수로 정해지는 동기속도, 열효율과 열소비율의 환산을 설명한다. 화력발전소와 복합화력발전소는 연료의 화학 에너지를 열에너지로 바꾸고, 그 열로 터빈을 돌려 기계 에너지를 얻은 뒤, 발전기에서 회전을 전기 에너지로 바꾼다."
-      },
-      {
-        "kind": "이어 읽기",
-        "label": "공정설계",
-        "title": "화학공정 설계의 기본 개념과 제조 공정의 구성",
-        "link": "https://blog.naver.com/palmarius/224259949147",
-        "summary": "저렇게 뚝딱 해낼 수 있는 일인가 싶지만, 이후의 카프로니의 행보를 보면 공학적으로 뛰어난 사람임은 분명해보인다. 대학을 졸업한 이후 항공기 엔진과 항공기를 설계하고 제작하였고(이건 심지어 기계공학임), 세계 대전에서 사용된 폭격기 카프로니 Ca.32도 개발하였다."
-      }
-    ],
     "2026-12-02": [
       {
         "kind": "새 글",
@@ -10027,6 +10024,22 @@
         "title": "플랜트 기계설계 : 원심펌프 (2) (원심펌프의 분류, 안내 날개의 유무, 흡입구의 개수, 단의 개수, 임펠러의 형태, 축 방향, 케이싱 형태에 대한 분류)",
         "link": "https://blog.naver.com/palmarius/222639241106",
         "summary": "지난 포스트(원심펌프의 작동원리)에 이어서 원심펌프의 분류에 대해 알아보자. https://blog.naver.com/palmarius/222639129319"
+      }
+    ],
+    "2026-12-31": [
+      {
+        "kind": "이어 읽기",
+        "label": "기계설계",
+        "title": "플랜트 기계설계 : 펌프의 기본이론 (1) (수마력, 제동마력, bhp, Bernoulli 수두 증가, 펌프의 효율, 마력, 전수두,  축동력, water horsepower)",
+        "link": "https://blog.naver.com/palmarius/222640613708",
+        "summary": "정상유동이 가정되어 있을 때, 펌프는 Bernoulli 수두를 증가시킨다. 쉽게 말하자면 이렇다."
+      },
+      {
+        "kind": "이어 읽기",
+        "label": "플랜트공학",
+        "title": "8. 방사선안전 관계 법령(방사선안전 관계 법령의 개요, 주요법령 내용, 의무위반에 대한 제재)",
+        "link": "https://blog.naver.com/palmarius/222657917775",
+        "summary": "* 1958년 3월 11일 제정된 원자력법 제정 * 2011년 7월 25일 원자력안전법과 원자력진흥법으로 분법 제정"
       }
     ]
   },
@@ -11752,6 +11765,7 @@
     "222637430677",
     "222639129319",
     "222639241106",
+    "222640613708",
     "222655485637",
     "222656526206",
     "222656991943",
@@ -11759,6 +11773,7 @@
     "222657614100",
     "222657713262",
     "222657846825",
+    "222657917775",
     "222705637126",
     "222706083121",
     "222706686590",
@@ -11799,37 +11814,6 @@
     "224527178468"
   ],
   "blogs": {
-    "2026-12-17": [
-      {
-        "label": "메르의 블로그",
-        "posts": [
-          {
-            "title": "한국에 장단기 금리역전이 일어났다. 이유가 뭐고 영향은 어떨까?",
-            "link": "https://blog.naver.com/ranto28/224518970200",
-            "category": "피드메이커4기(경제)"
-          },
-          {
-            "title": "일본이 미국 핵무기 반입을 허용하려는 비밀",
-            "link": "https://blog.naver.com/ranto28/224518402497",
-            "category": "경제/주식/국제정세/사회"
-          }
-        ],
-        "more": 0,
-        "home": "https://blog.naver.com/ranto28"
-      },
-      {
-        "label": "이것 또한 지나가리라",
-        "posts": [
-          {
-            "title": "몇 개의 그래프들 - 외국인 의료관광 결제액, 견조한 약국 매출, 한국 화장품",
-            "link": "https://blog.naver.com/tosoha1/224519127196",
-            "category": "Investment"
-          }
-        ],
-        "more": 0,
-        "home": "https://blog.naver.com/tosoha1"
-      }
-    ],
     "2026-12-18": [
       {
         "label": "메르의 블로그",
@@ -12180,6 +12164,61 @@
         "more": 0,
         "home": "https://blog.naver.com/hong8706"
       }
+    ],
+    "2026-12-31": [
+      {
+        "label": "메르의 블로그",
+        "posts": [
+          {
+            "title": "중국의 일본 희토류 규제가 일으키는 나비효과",
+            "link": "https://blog.naver.com/ranto28/224536237512",
+            "category": "경제/주식/국제정세/사회"
+          },
+          {
+            "title": "올해 주식투자가 잘되지 않은 분들에게 추천하는 음식",
+            "link": "https://blog.naver.com/ranto28/224534806586",
+            "category": "건강/의학/맛집/일상/역사등"
+          }
+        ],
+        "more": 0,
+        "home": "https://blog.naver.com/ranto28"
+      },
+      {
+        "label": "시장을 보는 눈 (홍춘욱)",
+        "posts": [
+          {
+            "title": "\"부동산 투자 불변 3대 법칙\" - 박정희 정부가 강남개발 할 때 쓴 정책의 1%라도 지금 실행 가능할까?",
+            "link": "https://blog.naver.com/hong8706/224536185444",
+            "category": "부동산"
+          }
+        ],
+        "more": 0,
+        "home": "https://blog.naver.com/hong8706"
+      },
+      {
+        "label": "이것 또한 지나가리라",
+        "posts": [
+          {
+            "title": "몇 개의 그래프들 - AI와 가성비 소비 (ZARA,UNIQLO > LVMH+Hermes)",
+            "link": "https://blog.naver.com/tosoha1/224536393626",
+            "category": "Investment"
+          }
+        ],
+        "more": 0,
+        "home": "https://blog.naver.com/tosoha1"
+      },
+      {
+        "label": "AI와 성장하는 법 (천영록)",
+        "posts": [
+          {
+            "title": "26년말, AI에 대한 다소 암울한 이야기",
+            "link": "https://blog.naver.com/juliuschun/224536423874",
+            "category": "AI 시대의 무형자산"
+          }
+        ],
+        "more": 0,
+        "home": "https://blog.naver.com/juliuschun"
+      }
     ]
   },
   "blogs_seen": [
@@ -12199,10 +12238,12 @@
     "https://blog.naver.com/hong8706/224533707681",
     "https://blog.naver.com/hong8706/224534851274",
     "https://blog.naver.com/hong8706/224534906838",
+    "https://blog.naver.com/hong8706/224536185444",
     "https://blog.naver.com/juliuschun/224495014287",
     "https://blog.naver.com/juliuschun/224496732062",
     "https://blog.naver.com/juliuschun/224502309013",
     "https://blog.naver.com/juliuschun/224525389734",
+    "https://blog.naver.com/juliuschun/224536423874",
     "https://blog.naver.com/ranto28/224494575952",
     "https://blog.naver.com/ranto28/224495421625",
     "https://blog.naver.com/ranto28/224495442492",
@@ -12270,7 +12311,9 @@
     "https://blog.naver.com/ranto28/224533411651",
     "https://blog.naver.com/ranto28/224533606687",
     "https://blog.naver.com/ranto28/224534260397",
+    "https://blog.naver.com/ranto28/224534806586",
     "https://blog.naver.com/ranto28/224535024035",
+    "https://blog.naver.com/ranto28/224536237512",
     "https://blog.naver.com/tosoha1/224496213240",
     "https://blog.naver.com/tosoha1/224504310783",
     "https://blog.naver.com/tosoha1/224505730160",
@@ -12279,6 +12322,7 @@
     "https://blog.naver.com/tosoha1/224519127196",
     "https://blog.naver.com/tosoha1/224523515113",
     "https://blog.naver.com/tosoha1/224529898295",
-    "https://blog.naver.com/tosoha1/224531221735"
+    "https://blog.naver.com/tosoha1/224531221735",
+    "https://blog.naver.com/tosoha1/224536393626"
   ]
 }
