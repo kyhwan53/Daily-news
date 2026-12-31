@@ -241,7 +241,7 @@ def build_articles(day, state):
 
 
 def render_email(queue, articles, day, ahead_html="", reports_html="", cards_html="", weekly_html="", now_html="",
-                 portfolio_html="", earnings_html="", plant_html="", blogs_html="", cert_html="", answers_html=""):
+                 portfolio_html="", earnings_html="", plant_html="", blogs_html="", cert_html=""):
     total = sum(e["minutes"] or 0 for e in queue)
     card = "background:#fff;border:1px solid #e3e6ea;border-radius:10px;padding:14px 16px;margin:0 0 10px"
     tag = "display:inline-block;font-size:11px;font-weight:600;color:#fff;background:#2f6fed;border-radius:4px;padding:2px 7px"
@@ -277,7 +277,7 @@ def render_email(queue, articles, day, ahead_html="", reports_html="", cards_htm
            "Tip: while reading, note 3 phrases you could reuse in a meeting or presentation.</div>")
     study_parts = read + english_article + cards_html
     study = (banner("STUDY · 뉴스 읽기 · 영어·일본어 공부", "#2f6fed") + study_parts + tip) if study_parts else ""
-    cert_block = (banner("CERT · 자격증 하루 한 문제", "#b45309") + cert_html) if cert_html else ""
+    cert_block = (banner("CERT · 자격증 문제풀이", "#b45309") + cert_html) if cert_html else ""
     plant_block = (banner("PLANT · 플랜트 엔지니어링", "#0f766e") + plant_html) if plant_html else ""
     blog_block = (banner("BLOGS · 구독 블로그", "#92400e") + blogs_html) if blogs_html else ""
     economy_parts = now_html + reports_html + ahead_html + earnings_html + portfolio_html
@@ -295,7 +295,6 @@ def render_email(queue, articles, day, ahead_html="", reports_html="", cards_htm
         f"{plant_block}"
         f"{economy}"
         f"{blog_block}"
-        f"{answers_html}"
         "</div>"
     )
 
@@ -357,6 +356,7 @@ def main():
     for old in sorted(hist)[:-21]:
         del hist[old]
     cards.write_study_page(day)
+    cards.write_cert_page(day)
     news_en = news_english.pick(articles, markets.get("headlines") or [], day, state)
     cards_html = (cards.render_english(cards.english(day)) + news_english.render(news_en)
                   + cards.render_japanese(cards.japanese(day), day))
@@ -369,7 +369,7 @@ def main():
     plant_html = cards.render_water(day) + (plant.render(plant.pick(day, state, PLANT)) if PLANT else "")
     blogs_html = blogs.render(blogs.pick(day, state, BLOGS)) if BLOGS else ""
     extra = {"earnings_html": earnings_html, "plant_html": plant_html, "blogs_html": blogs_html,
-             "cert_html": cards.render_cert(day), "answers_html": cards.render_cert_answers(day)}
+             "cert_html": cards.render_cert(day)}
     html = render_email(*parts, **extra)
     # Portfolio buy candidates go only into the owner's copy (never to EXTRA_RECIPIENTS, never printed: public repo)
     mine_html = portfolio.render(portfolio.load(day))

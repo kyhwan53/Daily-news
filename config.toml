@@ -170,21 +170,25 @@ rss = "https://www.bok.or.kr/portal/bbs/P0002353/news.rss?menuNo=200433"
 # 과목은 자격증마다 하루 한 칸씩 넘어가고(마지막 다음은 처음으로), 과목 차례가 돌아올 때마다 다음 카드가 나옵니다.
 # 자격증을 빼거나 더하려면 [[cert]] 블록과 cert_cards.toml의 카드를 함께 고치세요. start는 1일차(모든 자격증의 1과목).
 # url: 기출 회차를 더 풀고 싶을 때의 링크(전자문제집 CBT 종목 게시판). 수험생 복원 문제라 정답은 교재와 교차 확인.
+# weight: 중요도. 클수록 문제풀이 페이지의 세트에 자주 나오고 메일과 페이지에서 먼저 보임 (블록 순서는 바꾸지 말 것: 날짜별 기록이 순서로 저장됨)
 [cert_settings]
 start = "2026-12-09"
 
 [[cert]]
 name = "화공기사"
+weight = 2
 url = "https://www.comcbt.com/xe/cev"
 subjects = ["공업합성", "반응운전", "단위공정관리", "화공계측제어"]
 
 [[cert]]
 name = "수질환경기사"
+weight = 3
 url = "https://www.comcbt.com/xe/nk"
 subjects = ["수질오염개론", "상하수도계획", "수질오염방지기술", "수질오염공정시험기준", "수질환경관계법규"]
 
 [[cert]]
 name = "건설기계설비기사"
+weight = 1
 url = "https://www.comcbt.com/xe/e7"
 subjects = ["재료역학", "기계열역학", "유체역학", "유체기계 및 유압기기", "건설기계일반 및 플랜트배관"]
 

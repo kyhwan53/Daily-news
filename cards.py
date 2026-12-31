@@ -15,6 +15,7 @@ from pathlib import Path
 from urllib.parse import quote
 
 from indicators import COMMODITIES, WORLD
+import cert_gen
 from sources import BASE_URL, CARDS_START, CERT_START, CERTS, PLANT
 
 CONTENT = Path(__file__).parent / "content"
@@ -28,6 +29,9 @@ CERT_CARDS = {}
 with open(CONTENT / "cert_cards.toml", "rb") as f:
     for _c in tomllib.load(f)["card"]:
         CERT_CARDS.setdefault((_c["cert"], _c["subject"]), []).append(_c)
+with open(CONTENT / "cert_more.toml", "rb") as f:  # second batch: "cert/subject" -> written cards and gen entries
+    CERT_MORE = {tuple(k.split("/", 1)): v for k, v in tomllib.load(f).items()}
+CERT_MORE_START = date(2027, 1, 1)  # earlier days keep their original questions (answers are saved per day on the page)
 with open(CONTENT / "japanese.toml", "rb") as f:
     _jp = tomllib.load(f)
 KANA = [("히라가나", k, r) for k, r in _jp["hiragana"]] + [("가타카나", k, r) for k, r in _jp["katakana"]]
@@ -137,15 +141,36 @@ def write_study_page(day=None):
     last = _n(day) + 3 if day else 0  # quiz for every day up to a few days ahead of the build
     data = {"start": CARDS_START, "kanaPerDay": KANA_PER_DAY, "kana": KANA, "jpPhrases": JP_PHRASES,
             "quiz": [jp_quiz(date.fromisoformat(CARDS_START) + timedelta(days=i)) for i in range(last + 1)]}
-    if CERTS and day:  # certificate questions of every day so far (and a few ahead), for the 자격증 문제 tab
-        first = date.fromisoformat(CERT_START)
-        data["cert"] = {"start": CERT_START, "days": [
-            [{"cert": c["name"], "subject": c["subjects"][i], **{k: card[k] for k in ("title", "concept", "q", "choices", "answer", "why")}}
-             for c, i, card in certs(first + timedelta(days=j)) if card]
-            for j in range(max((day - first).days + 4, 0))]}
     page = (ROOT / "templates" / "study.html").read_text(encoding="utf-8")
     (ROOT / "docs").mkdir(exist_ok=True)
     (ROOT / "docs" / "study.html").write_text(page.replace("/*DATA*/null", json.dumps(data, ensure_ascii=False)), encoding="utf-8")
+
+
+CERT_URL = BASE_URL.rstrip("/") + "/cert.html"
+CERT_VARIANTS = 12  # number sets per calculation question on the practice page
+
+
+def write_cert_page(day):
+    """docs/cert.html: the practice page. `days` = the daily questions so far (and a few ahead), `bank` = every
+    question by subject, calculation questions with several sets of numbers."""
+    keep = ("title", "concept", "q", "choices", "answer", "why")
+    first = date.fromisoformat(CERT_START)
+    bank = []
+    for c in CERTS:
+        for subject in c["subjects"]:
+            items = []
+            for e in CERT_MORE.get((c["name"], subject), []) + CERT_CARDS.get((c["name"], subject), []):
+                made = [cert_gen.make(e["gen"], f"bank/{k}") for k in range(CERT_VARIANTS)] if "gen" in e else [e]
+                versions = {m["q"]: {k: m[k] for k in ("q", "choices", "answer", "why")} for m in made}  # drop same numbers
+                items.append({"title": made[0]["title"], "concept": made[0]["concept"], "v": list(versions.values())})
+            bank.append({"cert": c["name"], "subject": subject, "items": items})
+    data = {"start": CARDS_START, "certStart": CERT_START, "bank": bank, "certs": [{"name": c["name"], "url": c["url"], "weight": c.get("weight", 1)} for c in CERTS],
+            "days": [[{"cert": c["name"], "subject": c["subjects"][i], **{k: card[k] for k in keep}}
+                      for c, i, card in certs(first + timedelta(days=j)) if card]
+                     for j in range(max((day - first).days + 4, 0))]}
+    page = (ROOT / "templates" / "cert.html").read_text(encoding="utf-8")
+    (ROOT / "docs").mkdir(exist_ok=True)
+    (ROOT / "docs" / "cert.html").write_text(page.replace("/*DATA*/null", json.dumps(data, ensure_ascii=False)), encoding="utf-8")
 
 
 def _review_links(tab, day, what):
@@ -190,61 +215,52 @@ def render_water(day):
 
 def certs(day):
     """Every certificate every day: [(cert, subject index, card)]. Each certificate moves one subject a day,
-    and a subject shows its next card every time its turn comes back. [] before the start date."""
-    n = (day - date.fromisoformat(CERT_START)).days
+    and a subject shows its next card every time its turn comes back. [] before the start date.
+    From CERT_MORE_START the pool is cert_more.toml followed by the original cards."""
+    first = date.fromisoformat(CERT_START)
+    n = (day - first).days
     if n < 0:
         return []
     out = []
     for c in CERTS:
-        i = n % len(c["subjects"])
-        pool = CERT_CARDS.get((c["name"], c["subjects"][i]), [])
-        out.append((c, i, pool[(n // len(c["subjects"])) % len(pool)] if pool else None))
+        size = len(c["subjects"])
+        i = n % size
+        key = (c["name"], c["subjects"][i])
+        turn, pool = n // size, CERT_CARDS.get(key, [])
+        if day >= CERT_MORE_START:
+            before = len(range(i, (CERT_MORE_START - first).days, size))  # turns this subject had with the old pool
+            turn, pool = turn - before, CERT_MORE.get(key, []) + pool
+            card = _cert_card(pool[turn % len(pool)], f"{key[0]}/{key[1]}/{day}") if pool else None
+        else:
+            card = pool[turn % len(pool)] if pool else None
+        out.append((c, i, card))
     return out
+
+
+def _cert_card(entry, seed):
+    """A gen entry gets fresh numbers; a written card gets its choices shuffled, so the position of the answer
+    cannot be memorised."""
+    if "gen" in entry:
+        return cert_gen.make(entry["gen"], seed)
+    order = list(range(len(entry["choices"])))
+    random.Random(seed).shuffle(order)
+    return {**entry, "choices": [entry["choices"][k] for k in order], "answer": order.index(entry["answer"] - 1) + 1}
 
 
 
 def render_cert(day):
-    """CERT block: per certificate, today's subject with a two-line concept and one 4-choice question.
-    Answers are at the end of the email (render_cert_answers) so the question can be tried first."""
-    picked = certs(day)
+    """CERT block: only what today is about and a button. Questions are solved on the page (docs/cert.html), which
+    checks answers at once and brings missed ones back; Gmail cannot do either."""
+    picked = sorted(((c, i, card) for c, i, card in certs(day) if card), key=lambda x: -x[0].get("weight", 1))
     if not picked:
         return ""
-    tag = "display:inline-block;font-size:11px;font-weight:600;color:#fff;background:#b45309;border-radius:4px;padding:2px 7px"
-    blocks = []
-    for c, i, card in picked:
-        head = (f"<span style='{tag}'>{escape(c['name'])}</span>"
-                f"<span style='font-size:12px;color:#92400e;margin-left:6px'>{escape(c['subjects'][i])} · {i + 1}/{len(c['subjects'])}과목</span>")
-        if not card:
-            blocks.append(f"<div style='{CARD}'>{head}</div>")
-            continue
-        concept = "".join(f"<li style='margin:0 0 3px'>{escape(x)}</li>" for x in card["concept"])
-        choices = "<br>".join(f"{CIRCLED[k]} {escape(x)}" for k, x in enumerate(card["choices"]))
-        blocks.append(
-            f"<div style='{CARD};border-color:#f3d19c;background:#fffaf0'>{head}"
-            f"<div style='font-size:16px;font-weight:700;margin:8px 0 2px'>{escape(card['title'])}</div>"
-            f"<ul style='font-size:13.5px;color:#374151;line-height:1.55;margin:0 0 8px;padding-left:18px'>{concept}</ul>"
-            f"<div style='font-size:14px;border-top:1px dashed #f3d19c;padding-top:8px'><b>Q.</b> {escape(card['q'])}</div>"
-            f"<div style='font-size:14px;line-height:1.7;margin-top:4px'>{choices}</div></div>")
-    links = " · ".join(f"<a style='color:#92400e;text-decoration:none' href='{escape(c['url'])}'>{escape(c['name'])}</a>" for c, _, _ in picked)
-    page = f"{STUDY_URL}#cq-{day}"
-    return ("".join(blocks)
-            + f"<div style='margin:4px 0 6px'><a style='{LINK};color:#fff;background:#b45309;border-radius:6px;padding:8px 14px;display:inline-block' "
-              f"href='{escape(page)}'>눌러서 바로 채점하기 · 지난 문제 복습 →</a></div>"
-            + f"<div style='font-size:12px;color:#6b7280;margin:2px 0 0'>정답과 해설은 메일 맨 아래에도 있습니다. "
-              f"기출 회차를 더 풀려면: {links} (전자문제집 CBT)</div>")
-
-
-def render_cert_answers(day):
-    picked = [(c, card) for c, _, card in certs(day) if card]
-    if not picked:
-        return ""
-    rows = "".join(
-        f"<div style='margin:0 0 8px'><b>{escape(c['name'])}</b> · {escape(card['title'])} → "
-        f"<b style='color:#b45309'>{CIRCLED[card['answer'] - 1]} {escape(card['choices'][card['answer'] - 1])}</b>"
-        f"<div style='color:#4b5563'>{escape(card['why'])}</div></div>"
-        for c, card in picked)
-    return (f"<div style='{HEAD}'>ANSWERS · 오늘 자격증 문제 정답</div><div style='{CARD};font-size:13.5px;line-height:1.5'>{rows}"
-            "<div style='font-size:11px;color:#9ca3af'>직접 쓴 요약 문제입니다. 숫자와 기준은 교재·최신 기준서로 확인하세요.</div></div>")
+    rows = "".join(f"<div style='margin:0 0 4px'><b>{escape(c['name'])}</b> "
+                   f"<span style='color:#6b7280'>{escape(c['subjects'][i])}</span> · {escape(card['title'])}</div>" for c, i, card in picked)
+    return (f"<div style='{CARD};border-color:#f3d19c;background:#fffaf0;font-size:14px;line-height:1.55'>{rows}"
+            f"<div style='margin:10px 0 0'><a style='{LINK};font-size:14px;font-weight:600;color:#fff;background:#b45309;border-radius:6px;"
+            f"padding:10px 16px;display:inline-block' href='{escape(CERT_URL)}#set'>5문제 풀기 (약 3분) →</a>"
+            f" &nbsp;<a style='{LINK};color:#92400e' href='{escape(CERT_URL)}'>과목별 연습 · 모의고사</a></div>"
+            "<div style='font-size:12px;color:#6b7280;margin-top:8px'>매일 풀지 않아도 됩니다. 일주일에 2~3번이면 충분하고, 밀려도 쌓이지 않습니다.</div></div>")
 
 
 def render_english(p):
