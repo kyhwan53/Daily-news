@@ -134,7 +134,8 @@ def summarize(deals, cfg, seen, day):
             mine = [d for d in named if _area_ok(d, w.get("area"))] or named
             last = mine[0] if mine else None
             prev = next((d for d in mine[1:] if abs(d["area"] - last["area"]) < 1), None) if last else None
-            watch.append({"label": w["label"], "area": w.get("area"), "last": last, "prev": prev, "n": len(mine)})
+            watch.append({"label": w["label"], "area": w.get("area"), "last": last, "prev": prev, "n": len(mine),
+                          "new": not seen or (last is not None and _hid(last) not in seen)})   # not in an earlier email
         out.append({"label": a["label"], "total": len(near), "new": new[:a.get("show", 3)], "n_new": len(new),
                     "first": not seen, "watch": watch, "trend": trend(area_all, _months(day, cfg.get("trend_months", 12) + 1)[1:]),
                     "empty": not any(d["code"] == a["code"] for d in deals)})  # no deal at all: wrong code?
@@ -151,12 +152,13 @@ def snapshot(day, state):
     key = _key()
     codes = sorted({a["code"] for a in ESTATE_DEALS["area"]})
     n_months = max(ESTATE_DEALS.get("months", 3), ESTATE_DEALS.get("trend_months", 12) + 1)  # +1: this month (not in the trend)
-    deals = []
+    deals, failed = [], False
     for code in codes:
         try:
             for ym in _months(day, n_months):
                 deals += _fetch(code, ym, key)
         except Exception as e:  # noqa: BLE001 - that district is shown as empty, the rest still go out
+            failed = True
             print(f"  (MOLIT deals for {code} failed: {type(e).__name__}: {e})")
     if not deals:
         return None
@@ -165,7 +167,9 @@ def snapshot(day, state):
     out = {"areas": summarize(deals, ESTATE_DEALS, seen, day), "months": ESTATE_DEALS.get("months", 3)}
     recent = set(_months(day, ESTATE_DEALS.get("months", 3)))
     # only deals inside the recent window can still be "new" later, so only they are remembered
-    state["estate_deals_seen2"] = sorted({_hid(d) for d in deals if d["date"][:7].replace("-", "") in recent})
+    now_seen = {_hid(d) for d in deals if d["date"][:7].replace("-", "") in recent}
+    # a failed district is missing from `deals`: keep the old ids, or all its deals would be "new" again next week
+    state["estate_deals_seen2"] = sorted(now_seen | seen if failed else now_seen)
     cache.clear()
     cache[str(day)] = out
     print(f"  MOLIT: {len(deals)} deals from {len(codes)} districts, {n_months} months")

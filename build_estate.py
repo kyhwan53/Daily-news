@@ -9,6 +9,7 @@ Usage:
     python build_estate.py --date 2026-11-20
 """
 import argparse
+import hashlib
 import json
 import os
 import tomllib
@@ -53,15 +54,25 @@ def study_cards(day):
     return [cards[(n + i) % len(cards)] for i in range(k)]
 
 
-def render_note(day):
+def _note_id():
+    """Changes whenever the note file is edited (line endings do not count)."""
+    return hashlib.sha1((CONTENT / "estate_note.toml").read_text(encoding="utf-8").encode()).hexdigest()[:10]
+
+
+def render_note(day, state):
+    """The note is written by hand, so it goes out in one weekly email only; after that (or once it is
+    NOTE_STALE_DAYS old) a single line stands in for it until a new one is written."""
     try:
         n = _toml("estate_note.toml")
+        sent_id, sent_day = state.get("estate_note_sent") or ("", "")
+        already = sent_id == _note_id() and sent_day < str(day)   # same day: a retry shows the same email
     except (OSError, tomllib.TOMLDecodeError) as e:
         print(f"  (estate note unreadable: {e})")
         return ""
     age = (day - date.fromisoformat(n["date"])).days
-    stale = (f"<div style='{SUB};margin-top:8px;color:{ACCENT}'>작성 {age}일 전입니다. Claude Code에게 "
-             f"\"부동산 코멘트 업데이트해줘\"라고 요청하면 새로 씁니다.</div>") if age >= NOTE_STALE_DAYS else ""
+    if already or age >= NOTE_STALE_DAYS:
+        return (f"<div style='{SUB};margin:0 0 4px'>이번 주 새 시장 코멘트는 없습니다 (마지막 작성 {escape(n['date'])}). "
+                f"Claude Code에게 \"부동산 코멘트 업데이트해줘\"라고 요청하면 새로 씁니다.</div>")
     points = "".join(f"<div style='margin:0 0 9px'><div style='font-size:14px;font-weight:700'>{escape(p['head'])}</div>"
                      f"<div style='font-size:13.5px;color:#374151;line-height:1.6'>{escape(p['text'])}</div></div>"
                      for p in n.get("point", []))
@@ -75,7 +86,7 @@ def render_note(day):
             + (f"<div style='font-size:13px;font-weight:700;margin:4px 0 2px'>다가오는 체크 포인트</div>"
                f"<table style='font-size:13px;border-collapse:collapse'>{watch}</table>" if watch else "")
             + (f"<div style='{SUB};margin-top:8px;line-height:1.6'>근거: {src}</div>" if src else "")
-            + f"{stale}</div>")
+            + "</div>")
 
 
 def render_news(sec, items):
@@ -180,10 +191,14 @@ def render_deals(snap, day):
                                      f"{d['area']:g}㎡ · {escape(d['floor'])}층", estate_deals.won(d["price"]))) for d in a["new"])
         body = (f"<table style='width:100%;font-size:13px;border-collapse:collapse'>{rows}</table>" if rows
                 else f"<div style='{SUB}'>새로 신고된 거래가 없습니다.</div>")
-        watch = "".join(_watch_row(w) for w in a["watch"])
-        if watch:
-            body += (f"<div style='font-size:12px;font-weight:700;color:#6b7280;margin:8px 0 2px'>관심 단지</div>"
-                     f"<table style='width:100%;font-size:13.5px;border-collapse:collapse'>{watch}</table>")
+        if a["watch"]:   # full rows only for complexes with a new latest deal; the rest are just named
+            watch = "".join(_watch_row(w) for w in a["watch"] if w.get("new", True))
+            same = ", ".join(escape(w["label"]) for w in a["watch"] if not w.get("new", True))
+            body += "<div style='font-size:12px;font-weight:700;color:#6b7280;margin:8px 0 2px'>관심 단지</div>"
+            if watch:
+                body += f"<table style='width:100%;font-size:13.5px;border-collapse:collapse'>{watch}</table>"
+            if same:
+                body += f"<div style='{SUB};margin-top:4px;line-height:1.5'>새 거래 없음: {same}</div>"
         sub = f"<div style='font-size:12px;font-weight:700;color:#6b7280;margin:10px 0 2px'>새로 신고된 거래</div>" if chart else ""
         parts.append(head + chart + sub + body)
     note = (f"<div style='{SUB};margin-top:10px;line-height:1.5'>국토부 실거래가 · 전용 59~84㎡형만 · 해제 거래 제외 · "
@@ -228,7 +243,7 @@ def render_email(day, state, news, deals):
         "<div style='font-size:20px;font-weight:700'>부동산 주간 브리핑</div>"
         f"<div style='{SUB};font-size:13px;margin:2px 0 16px'>{day - timedelta(days=6):%m/%d} ~ {day:%m/%d} · "
         "영등포역 일대 · 사당/이수 · 동탄2 · 수도권 시세 · 투자 체크</div>"
-        f"{render_note(day)}{''.join(blocks)}{render_cards(study_cards(day))}"
+        f"{render_note(day, state)}{''.join(blocks)}{render_cards(study_cards(day))}"
         f"<div style='font-size:12px;color:#6b7280;margin-top:14px;line-height:1.7'>바로가기: {links}<br>"
         "기사는 Google News 검색 결과의 제목·링크만 사용합니다. 투자 판단의 근거가 아닌 참고용입니다.</div></div>"
     )
@@ -265,6 +280,8 @@ def main():
         extra = [a.strip() for a in os.environ.get("ESTATE_RECIPIENTS", "").split(",") if a.strip()]
         send_email(html, day, ["me"] + extra, subject=f"부동산 주간 브리핑 {day}")
         state["estate_sent"] = sorted(set(state.get("estate_sent", [])) | {str(day)})[-14:]
+        if not args.force and (CONTENT / "estate_note.toml").exists():   # a manual test does not use up the note
+            state["estate_note_sent"] = [_note_id(), str(day)]
         STATE.write_text(json.dumps(state, ensure_ascii=False, indent=2), encoding="utf-8")
     print(f"{day}: real estate briefing, {sum(len(v) for v in news.values())} articles")
 
