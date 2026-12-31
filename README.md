@@ -29,7 +29,7 @@
 | `estate.py` | 부동산 뉴스 선정 (Google News RSS 검색 → 주제 필터 → 같은 사건 묶기 → 보도 매체 수로 순위) |
 | `estate_deals.py` | 국토부 아파트 실거래가(선택, `MOLIT_API_KEY`): 관심 지역(영등포역·사당/이수·동탄2)별 12개월 추이 + 새 신고 거래 + 관심 단지 최근 거래 |
 | `content/real_estate.toml` | 주거용 부동산 투자 공부 카드 (하루 1장, 카드마다 '더 알아보기' 링크: 공식 사이트 또는 네이버 지식백과) |
-| `content/estate_note.toml` | Claude의 시장 코멘트 (메일 맨 위). Claude Code에게 "부동산 코멘트 업데이트해줘"로 갱신 |
+| `content/estate_note.toml` | Claude의 시장 코멘트 (메일 맨 위). 매주 목요일 밤 Claude 예약 작업이 갱신, "부동산 코멘트 업데이트해줘"로 수동 갱신도 가능 |
 | `docs/feed.xml` | GitHub Pages로 게시되는 개인 피드 (안드로이드 AntennaPod 등에서 구독) |
 | `state.json` | 이미 쓴 에피소드/기사 기록 (git 제외, 로컬 전용) |
 | `out/email.html` | 마지막으로 만든 메일 미리보기 (git 제외) |
@@ -84,8 +84,9 @@
 ## 부동산 주간 브리핑 (`build_estate.py`, 별도 메일 "부동산 주간 브리핑 YYYY-MM-DD", 매주 금요일)
 워크플로는 매일 돌지만 이 단계는 `[estate_settings].weekday`(금)에만 보냅니다. 금요일 실행이 실패하면 주말 안에 다시 시도하고,
 그 주에 이미 보냈으면 건너뜁니다(`state.json`의 `estate_sent`). Daily study와는 서로 영향이 없습니다.
-1. **CLAUDE · 이번 주 시장 코멘트**: `content/estate_note.toml`. 유료 API 금지 원칙에 따라 자동 생성하지 않고, Claude Code 세션에서
-   "부동산 코멘트 업데이트해줘"라고 요청하면 최근 기사(`state.json`의 `estate`)와 웹 검색으로 새로 씁니다. 같은 코멘트는 **한 번만** 실리고, 이미 보냈거나 작성 14일이 지나면 "새 코멘트 없음" 한 줄로 대신합니다.
+1. **CLAUDE · 이번 주 시장 코멘트**: `content/estate_note.toml`. 매주 목요일 21:00(KST) Claude 클라우드 예약 작업("부동산 주간 코멘트 작성",
+   https://claude.ai/code/routines 에서 관리)이 최근 기사(`state.json`의 `estate`)와 웹 검색으로 새로 써서 main에 푸시합니다. 유료 API가 아니라 Claude 구독 사용량을 씁니다.
+   Claude Code 세션에서 "부동산 코멘트 업데이트해줘"라고 요청해도 됩니다. 같은 코멘트는 **한 번만** 실리고, 이미 보냈거나 작성 14일이 지나면 "새 코멘트 없음" 한 줄로 대신합니다.
 2. **뉴스 4칸** (`config.toml`의 `[[estate]]`, 모두 최근 7일): 영등포역 일대 재개발/시세(6건 — 비중 최대),
    관심 지역 사당/이수·동탄2(4건, 지역마다 1건씩 먼저 `spread`), 수도권 아파트 시세(5건), 투자 체크 · 정책/대출/세금/청약(5건).
    칸마다 검색어(`queries`)를 모두 Google News RSS로 검색 → 주제어(`topic`)·지역(`must`)·제외어(`exclude`) 필터 →
