@@ -1345,7 +1345,8 @@
     "2026-12-29": [],
     "2026-12-30": [],
     "2026-12-31": [],
-    "2027-01-01": []
+    "2027-01-01": [],
+    "2027-01-02": []
   },
   "articles": {
     "2026-10-11": [
@@ -3210,6 +3211,32 @@
         "link": "https://www.npr.org/2026/12/30/nx-s1-6096153/california-rain-flooding-extreme-weather",
         "summary": "A massive winter storm is pounding California with high winds and powerful coastal surf. The forecast is for more to come in the days ahead."
       }
+    ],
+    "2027-01-02": [
+      {
+        "label": "NPR World",
+        "section": "top",
+        "guid": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir",
+        "title": "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir",
+        "link": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir",
+        "summary": "At least 65 people were killed after an avalanche buried a remote village in Indian-controlled Kashmir, an Indian minister said Thursday."
+      },
+      {
+        "label": "BBC Business",
+        "section": "business",
+        "guid": "https://www.bbc.co.uk/news/articles/cxr556j571y1o#0",
+        "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+        "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+        "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China."
+      },
+      {
+        "label": "BBC Science & Environment",
+        "section": "environment",
+        "guid": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo#0",
+        "title": "Storm Eric brings snow and ice for parts of the UK",
+        "link": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
+        "summary": "New ice warnings are issued and the Cheltenham New Year's Day meet is cancelled as snow, wind and rain cause disruption."
+      }
     ]
   },
   "articles_used": [
@@ -3237,6 +3264,7 @@
     "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo#0",
     "https://www.bbc.co.uk/news/articles/c804wzp20ddvo#0",
     "https://www.bbc.co.uk/news/articles/c9p8gz7zx4peo#0",
+    "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo#0",
     "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o#0",
     "https://www.bbc.co.uk/news/articles/ck055pjm7gyno#0",
     "https://www.bbc.co.uk/news/articles/ck20v651473qo#3",
@@ -3293,6 +3321,7 @@
     "https://www.bbc.co.uk/news/articles/cwvg25nypmrvo#3",
     "https://www.bbc.co.uk/news/articles/cwx2en2vrxmdo#0",
     "https://www.bbc.co.uk/news/articles/cxnv4g5n9qd9o#1",
+    "https://www.bbc.co.uk/news/articles/cxr556j571y1o#0",
     "https://www.bbc.co.uk/news/videos/ckq6nqqlj8nro#5",
     "https://www.bbc.co.uk/news/videos/cm0e0del4jewo#2",
     "https://www.bbc.co.uk/weather/articles/c6ge3pj23qe1o#0",
@@ -3343,6 +3372,7 @@
     "https://www.npr.org/2026/12/26/nx-s1-6092745/post-christmas-noreaster-winter-storm",
     "https://www.npr.org/2026/12/30/g-s1-161657/up-first-newsletter-cuba-un-security-council-tps-national-capital-planning-commission-meeting",
     "https://www.npr.org/2026/12/30/nx-s1-6096153/california-rain-flooding-extreme-weather",
+    "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir",
     "https://www.npr.org/sections/planet-money/2026/10/09/nx-s1-5995606/why-american-investors-love-european-defense-startups",
     "https://www.npr.org/sections/planet-money/2026/10/16/nx-s1-6001828/what-this-bankruptcy-says-about-ai-startups",
     "https://www.npr.org/sections/planet-money/2026/11/02/g-s1-151009/two-economists-studied-californias-billionaire-tax-they-reached-wildly-different-conclusions",
@@ -3751,55 +3781,6 @@
     ]
   },
   "reports": {
-    "2026-12-19": [
-      {
-        "key": "nv_us_close",
-        "label": "미국 시황 리포트",
-        "slot": "overnight",
-        "summary": [
-          "국채 금리가 일제히 뛰어오르는 와중에도 엔비디아의 신규 칩 공급 소식과 마이크론 실적 호조가 성장주 전반의 AI 트레이드에 다시 불을 지피며, 나스닥이 연중 최고의 이틀 상승을 완성한 하루였습니다."
-        ],
-        "date": "2026-12-18",
-        "guid": "naver:market:38565",
-        "title": "유안타 AI 미국 주식시장 마감 시황 (26.12.18)",
-        "link": "https://stock.naver.com/research/market/38565",
-        "by": "유안타증권"
-      },
-      {
-        "key": "nv_economy",
-        "label": "증권사 경제분석",
-        "slot": "",
-        "summary": [
-          "다음 주에는 크리스마스 연휴를 앞두고 연준위원들의 공식 발언 일정이 제한적인 만큼 미국의 11 월 PCE 물가와 주요 실물경제지표를 통해 연준의 추가 통화긴축 가능성을 점검하는 한 주가 될 …",
-          "특히 근원 PCE 물가의 상승세가 둔화될 경우 내년 1 월 추가 금리 인상 우려를 완화하며 미 국채금리와 달러화의 하향 안정 요인으로 작용할 수 있다.",
-          "3 분기 GDP 확정치와 11 월 내구재 주문, 개인소비지출을 통해 미국의 견조한 내수 성장세와 기업 투자 모멘텀이 지속되고 있는지도 확인할 필요가 있다.",
-          "일본은행이 금일 추가 기준금리 인상에 나설 것으로 예상되는 가운데 다음 주 우에다 총재의 연설과 12 월 도쿄 소비자물가를 통해 내년 추가 긴축 가능성을 가늠할 수 있을 전망이다.",
-          "특히 일본은행의 통화정책 정상화 기조가 최근 이어진 엔화 약세 흐름을 제한할 수 있을지에 주목할 필요가 있다."
-        ],
-        "date": "2026-12-18",
-        "guid": "naver:economy:14149",
-        "title": "12/18 Weekly Macro : 미국 물가와 엔화 방향성에 주목",
-        "link": "https://stock.naver.com/research/economy/14149",
-        "by": "키움증권"
-      },
-      {
-        "key": "nv_invest",
-        "label": "증권사 투자전략",
-        "slot": "",
-        "summary": [
-          "증시 Comment (전일 아시아 증시)",
-          "최근 급락에 따른 가격 매력 부각으로 AI 밸류체인 중심의 저가 매수세 유입에 반등.",
-          "반도체주를 중심으로 낙폭 과대 인식이 확산되며 삼성전자, SK하이닉스 등 대형 반도체주와 전력기기주 강세.",
-          "KOSDAQ은 외국인과 기관의 순매도에 전 거래일 대비 1.08% 하락한 732.52P로 마감",
-          "부진한 11월 경제지표에 따른 경기 둔화 우려로 약보합 마감."
-        ],
-        "date": "2026-12-17",
-        "guid": "naver:invest:41179",
-        "title": "[IBKS Daily] Start with IBKS(2026.12.17) 매파 연준에도 살아난 반도체",
-        "link": "https://stock.naver.com/research/invest/41179",
-        "by": "IBK투자증권"
-      }
-    ],
     "2026-12-20": [
       {
         "key": "nv_economy",
@@ -4413,6 +4394,42 @@
         "link": "https://stock.naver.com/research/invest/41261",
         "by": "키움증권"
       }
+    ],
+    "2027-01-02": [
+      {
+        "key": "nv_economy",
+        "label": "증권사 경제분석",
+        "slot": "",
+        "summary": [
+          "2027년 시장 컨센서스(2~3회)와 달리 연준 1회 인상 전망",
+          "당사는 연준이 2027년 기준금리를 한 차례 올린 뒤 동결을 전망한다.",
+          "정책금리 상단은 4.50%다.",
+          "시장은 내년 초 두 차례 인상을 반영하고 있고 점도표 역시 2~3회 인상에 몰려 있다.",
+          "1회 인상을 제시한 연준 위원은 없다."
+        ],
+        "date": "2026-12-30",
+        "guid": "naver:economy:14172",
+        "title": "유가 하락, 긴축을 연장할까?",
+        "link": "https://stock.naver.com/research/economy/14172",
+        "by": "신한투자증권"
+      },
+      {
+        "key": "nv_invest",
+        "label": "증권사 투자전략",
+        "slot": "",
+        "summary": [
+          "1월 미국 증시 전망 : 순풍을 기다리며 돛을 고르는 시간",
+          "1월 미국 증시 전망 : 순풍을 기다리며 돛을 고르는 시간",
+          "1월 미국 증시는 물가 둔화에 따른 금리 안정으로 점진적인 회복세를 보이겠으나, 월말 AI 기업들의 자금 조달 여건 개선 여부가 확인되기 전까지 더딘 상승 속도를 보일 전망.",
+          "시장은 1월 FOMC 금리 인상 가능성을 80% 이상 반영하고 있으나, 에너지 물가 기여도 하락, 근원 CPI MoM 상승률 둔화, 0%대로 낮아진 4Q 성장률 추정치, 낮은 저축률, 실질 소비 …",
+          "10월 이후 지수는 금리보다 신용 스프레드 변화에 더 민감하게 반응."
+        ],
+        "date": "2026-12-31",
+        "guid": "naver:invest:41277",
+        "title": "키움 글로벌 2027년 1월 Monthly - Before Sunrise",
+        "link": "https://stock.naver.com/research/invest/41277",
+        "by": "키움증권"
+      }
     ]
   },
   "reports_used": [
@@ -4505,6 +4522,7 @@
     "naver:economy:14167",
     "naver:economy:14169",
     "naver:economy:14170",
+    "naver:economy:14172",
     "naver:invest:40559",
     "naver:invest:40569",
     "naver:invest:40571",
@@ -4573,6 +4591,7 @@
     "naver:invest:41261",
     "naver:invest:41262",
     "naver:invest:41266",
+    "naver:invest:41277",
     "naver:market:38041",
     "naver:market:38056",
     "naver:market:38069",
@@ -4626,7 +4645,6 @@
     "naver:market:38664"
   ],
   "sent": [
-    "2026-12-19",
     "2026-12-20",
     "2026-12-21",
     "2026-12-22",
@@ -4639,33 +4657,10 @@
     "2026-12-29",
     "2026-12-30",
     "2026-12-31",
-    "2027-01-01"
+    "2027-01-01",
+    "2027-01-02"
   ],
   "markets_history": {
-    "2026-12-12": {
-      "KOSPI": "5,064.32",
-      "KOSDAQ": "707.88",
-      "KR 3Y": "3.56%",
-      "US 2Y": "4.76%",
-      "US 10Y": "4.89%",
-      "US 30Y": "5.28%",
-      "10Y-2Y spread": "+13bp",
-      "USD/KRW": "1,325.5",
-      "USD/JPY": "161.20",
-      "USD/EUR": "0.9242",
-      "S&P 500": "7,066.15",
-      "나스닥": "23,587.96",
-      "다우": "48,993.88",
-      "유로스톡스 50": "6,075.43",
-      "니케이 225": "57,564.61",
-      "상해종합": "3,629.10",
-      "항셍": "22,227.41",
-      "WTI": "$77.11",
-      "브렌트유": "$84.66",
-      "금": "$3,742.60",
-      "구리 (경기 선행)": "$5.5520",
-      "VIX (공포 지수)": "23.48"
-    },
     "2026-12-13": {
       "KOSPI": "5,064.32",
       "KOSDAQ": "707.88",
@@ -5100,6 +5095,27 @@
       "항셍": "22,773.48",
       "브렌트유": "$90.15",
       "VIX (공포 지수)": "17.95"
+    },
+    "2027-01-02": {
+      "KOSPI": "5,177.80",
+      "KOSDAQ": "779.11",
+      "KR 3Y": "3.51%",
+      "US 2Y": "4.98%",
+      "US 10Y": "5.20%",
+      "US 30Y": "5.58%",
+      "10Y-2Y spread": "+22bp",
+      "USD/KRW": "1,328.3",
+      "USD/JPY": "162.60",
+      "USD/EUR": "0.9447",
+      "S&P 500": "7,265.61",
+      "나스닥": "24,493.17",
+      "다우": "49,520.78",
+      "유로스톡스 50": "6,300.81",
+      "니케이 225": "61,060.46",
+      "상해종합": "3,610.97",
+      "항셍": "22,773.48",
+      "브렌트유": "$90.33",
+      "VIX (공포 지수)": "17.69"
     }
   },
   "estate": {
@@ -9522,24 +9538,6 @@
     "fff00dbd1989"
   ],
   "news_english": {
-    "2026-11-24": [
-      {
-        "en": "warn",
-        "ko": "경고하다",
-        "sentence": "The Kremlin warns of an \"escalation of tensions in the region\", but declines to comment directly on the attacks in Libya.",
-        "match": "warns",
-        "link": "https://www.bbc.co.uk/news/articles/cr894gjz0j0yo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC World"
-      },
-      {
-        "en": "weigh on",
-        "ko": "~에 부담을 주다, 짓누르다",
-        "sentence": "Pressures weighed on US markets, with the S&P 500 and the Dow Jones Industrial Average pushed into correction territory.",
-        "match": "weighed on",
-        "link": "https://www.bbc.co.uk/news/articles/c6808ym10vzgo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Business"
-      }
-    ],
     "2026-11-25": [
       {
         "en": "rally",
@@ -10061,25 +10059,27 @@
         "link": "https://www.theguardian.com/business/2026/dec/31/uk-rise-energy-bills-gas-electricity-price-cap",
         "source": "Guardian Business"
       }
+    ],
+    "2027-01-02": [
+      {
+        "en": "tariff",
+        "ko": "관세",
+        "sentence": "Trump raises US auto tariffs on Canada in trade war escalation.",
+        "match": "tariffs",
+        "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business"
+      },
+      {
+        "en": "soft landing",
+        "ko": "연착륙 (침체 없이 물가만 잡는 것)",
+        "sentence": "The consensus is optimistic, but some believe a belligerent White House and uncertainty over AI could mean a painful crash for the global economy The coming year will bring steady global growth, disinflation and a soft landing for the AI boom in the US.",
+        "match": "soft landing",
+        "link": "https://www.theguardian.com/business/2027/jan/01/city-of-london-wall-street-analysts-predictions-2027-markets-global-economy",
+        "source": "Guardian Business"
+      }
     ]
   },
   "plant": {
-    "2026-12-03": [
-      {
-        "kind": "새 글",
-        "label": "배관기술",
-        "title": "배관 구성품 약어(BW, SW, WN, RF, ECC)와 치수 규격",
-        "link": "https://blog.naver.com/palmarius/224478371714",
-        "summary": "도면과 자재 목록의 약어를 접합 방법, 플랜지 형식, 부품 모양별로 나누고 각 약어가 따르는 ASME 치수 규격과 연결한다. 배관 도면, 배관 등급표, 자재 목록에 적힌 BW, SW, WN, RF, ECC RED 같은 약어는 부품의 접합 방법, 플랜지 형식, 면 형상, 모양을 줄여 쓴 것이다."
-      },
-      {
-        "kind": "이어 읽기",
-        "label": "재료역학 톺아보기",
-        "title": "재료역학 톺아보기 (1) : 도심, 단면 1차 모멘트, 단면 2차 모멘트의 물리적, 공학적 의미",
-        "link": "https://blog.naver.com/palmarius/222635475131",
-        "summary": "도심, 단면 1차 모멘트, 단면 2차 모멘트(= 관성모멘트)는 기계공학과나 토목공학과에서 가장 먼저 배우는 정역학, 재료역학에서 다룬다. 때문에 몇 가지 공식 암기와 예제풀이를 통해서 교과서의 연습문제나 일반기계기사, 건설기계설비기사 등에서 출제되는 문제를 해결하는 데 큰 어려움이 없다."
-      }
-    ],
     "2026-12-04": [
       {
         "kind": "새 글",
@@ -10542,6 +10542,22 @@
         "title": "플랜트 배관재료 : 결정 결함과 비정질 구조 (4) (비정질 고체, 비결정질, 무정형, 3차원 결함, 단범위 규칙, 장범위 규칙, Zachariasen 모형, 과냉각 액체)",
         "link": "https://blog.naver.com/palmarius/222624457092",
         "summary": "비정질, 비결정질, 무정형 모두 같은 의미를 나타내는 3차원 결함 구조이다. 비정질 고체(noncrystalline 또는 amorphous solids)는 구성 입자(원자, 분자 또는 이온)의 배열에 규칙성이 없고, 결정성이 없어진 형태를 의미한다."
+      }
+    ],
+    "2027-01-02": [
+      {
+        "kind": "이어 읽기",
+        "label": "배관기술",
+        "title": "플랜트 배관재료 : 동소체 변환(동소변태, 동질이상, 변태점, 철의 4가지 상변화, 페라이트, 오스테나이트, 열처리)",
+        "link": "https://blog.naver.com/palmarius/222638344306",
+        "summary": "보통 물질은 고체, 액체, 기체 3가지 상태를 갖는다. 산업재로 가장 많이 사용되는 금속들의 경우, 기체로 상 변화가 어렵기도 하고, 필요도 없기 때문에 보통 액체와 고체 상태 2가지를 갖는게 보통이다."
+      },
+      {
+        "kind": "이어 읽기",
+        "label": "유체역학 온앤오프",
+        "title": "유체 기계의 종류와 분류 방법, 펌프의 설치와 운전 시 유의 사항",
+        "link": "https://blog.naver.com/palmarius/224121207568",
+        "summary": "유체기계의 종류와 분류 방법, 펌프의 설치와 운전 시 유의사항 유체기계란 유체(액체 또는 기체)가 가진 에너지를 기계적인 일(work)로 변환하거나, 반대로 기계적인 일을 유체의 에너지로 변환하는 장치를 총칭한다. 예를 들면 물이나 공기의 흐름을 이용해 프로펠러를 돌려 전기를 만드는 터빈, 모터를 돌려 유체를 강제로 이동시키는 펌프나 팬 등이 유체기계에 해당한다."
       }
     ]
   },
@@ -12266,6 +12282,7 @@
     "222635475131",
     "222636095725",
     "222637430677",
+    "222638344306",
     "222639129319",
     "222639241106",
     "222640613708",
@@ -12293,6 +12310,7 @@
     "223868310883",
     "223868603760",
     "224120839106",
+    "224121207568",
     "224259949147",
     "224260891930",
     "224325868962",
@@ -12318,25 +12336,6 @@
     "224527178468"
   ],
   "blogs": {
-    "2026-12-19": [
-      {
-        "label": "메르의 블로그",
-        "posts": [
-          {
-            "title": "치매에 획기적 치료법이?",
-            "link": "https://blog.naver.com/ranto28/224521316928",
-            "category": "건강/의학/맛집/일상/역사등"
-          },
-          {
-            "title": "이번주 국장에체크해야 할 한가지가 있다면? A/S",
-            "link": "https://blog.naver.com/ranto28/224521205606",
-            "category": "경제/주식/국제정세/사회"
-          }
-        ],
-        "more": 0,
-        "home": "https://blog.naver.com/ranto28"
-      }
-    ],
     "2026-12-20": [
       {
         "label": "메르의 블로그",
@@ -12735,6 +12734,37 @@
         "more": 0,
         "home": "https://blog.naver.com/hong8706"
       }
+    ],
+    "2027-01-02": [
+      {
+        "label": "메르의 블로그",
+        "posts": [
+          {
+            "title": "SK하이닉스가 20년된 구형 DUV를 9조원어치나 사는 비밀",
+            "link": "https://blog.naver.com/ranto28/224539637156",
+            "category": "피드메이커4기(경제)"
+          },
+          {
+            "title": "주절주절...부대찌개 이야기",
+            "link": "https://blog.naver.com/ranto28/224539108306",
+            "category": "건강/의학/맛집/일상/역사등"
+          }
+        ],
+        "more": 0,
+        "home": "https://blog.naver.com/ranto28"
+      },
+      {
+        "label": "시장을 보는 눈 (홍춘욱)",
+        "posts": [
+          {
+            "title": "\"도쿄 프로듀서\" - 일본은 어떻게 '국토 균형 발전' 노선을 버리고 '도시 재생'으로 방향을 틀었나?",
+            "link": "https://blog.naver.com/hong8706/224539603372",
+            "category": "부동산"
+          }
+        ],
+        "more": 0,
+        "home": "https://blog.naver.com/hong8706"
+      }
     ]
   },
   "blogs_seen": [
@@ -12756,6 +12786,7 @@
     "https://blog.naver.com/hong8706/224534906838",
     "https://blog.naver.com/hong8706/224536185444",
     "https://blog.naver.com/hong8706/224537591034",
+    "https://blog.naver.com/hong8706/224539603372",
     "https://blog.naver.com/juliuschun/224495014287",
     "https://blog.naver.com/juliuschun/224496732062",
     "https://blog.naver.com/juliuschun/224502309013",
@@ -12833,6 +12864,8 @@
     "https://blog.naver.com/ranto28/224536237512",
     "https://blog.naver.com/ranto28/224537764522",
     "https://blog.naver.com/ranto28/224538020706",
+    "https://blog.naver.com/ranto28/224539108306",
+    "https://blog.naver.com/ranto28/224539637156",
     "https://blog.naver.com/tosoha1/224496213240",
     "https://blog.naver.com/tosoha1/224504310783",
     "https://blog.naver.com/tosoha1/224505730160",
