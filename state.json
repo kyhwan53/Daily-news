@@ -1346,7 +1346,8 @@
     "2026-12-30": [],
     "2026-12-31": [],
     "2027-01-01": [],
-    "2027-01-02": []
+    "2027-01-02": [],
+    "2027-01-03": []
   },
   "articles": {
     "2026-10-11": [
@@ -3237,6 +3238,32 @@
         "link": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
         "summary": "New ice warnings are issued and the Cheltenham New Year's Day meet is cancelled as snow, wind and rain cause disruption."
       }
+    ],
+    "2027-01-03": [
+      {
+        "label": "NPR World",
+        "section": "top",
+        "guid": "https://www.npr.org/2027/01/02/nx-s1-6099132/trump-iran-attacks-news-conference",
+        "title": "Trump says attacks on Iran will continue until 'total victory'",
+        "link": "https://www.npr.org/2027/01/02/nx-s1-6099132/trump-iran-attacks-news-conference",
+        "summary": "Secretary of Defense Pete Hegseth said there will be no negotiation. Administration officials describe the renewed attacks as necessary for preventing potential threats."
+      },
+      {
+        "label": "BBC Business",
+        "section": "business",
+        "guid": "https://www.bbc.co.uk/news/articles/cmqll2xvedgno#3",
+        "title": "Surge in heating oil prices after strikes on Iran",
+        "link": "https://www.bbc.co.uk/news/articles/cmqll2xvedgno?at_medium=RSS&at_campaign=rss",
+        "summary": "Some suppliers have been quoting around £330 for 300 litres, which had an average price of £275 on New Year's Eve."
+      },
+      {
+        "label": "NPR Climate",
+        "section": "environment",
+        "guid": "https://www.npr.org/2027/01/01/nx-s1-6099053/rose-bowl-postponed-storm-california",
+        "title": "Rose Bowl Game postponed as severe weather pummels Southern California",
+        "link": "https://www.npr.org/2027/01/01/nx-s1-6099053/rose-bowl-postponed-storm-california",
+        "summary": "With more storms headed to the area, organizers decided to push the game to Saturday just hours before it was scheduled to kick off."
+      }
     ]
   },
   "articles_used": [
@@ -3293,6 +3320,7 @@
     "https://www.bbc.co.uk/news/articles/cmp3v6yr055no#3",
     "https://www.bbc.co.uk/news/articles/cmp8ggn9gpjjo#1",
     "https://www.bbc.co.uk/news/articles/cmq8n513x523o#1",
+    "https://www.bbc.co.uk/news/articles/cmqll2xvedgno#3",
     "https://www.bbc.co.uk/news/articles/cmvg269xzpppo#0",
     "https://www.bbc.co.uk/news/articles/cmy498kdkx3xo#0",
     "https://www.bbc.co.uk/news/articles/cmzxjvpqrjxro#0",
@@ -3373,6 +3401,8 @@
     "https://www.npr.org/2026/12/30/g-s1-161657/up-first-newsletter-cuba-un-security-council-tps-national-capital-planning-commission-meeting",
     "https://www.npr.org/2026/12/30/nx-s1-6096153/california-rain-flooding-extreme-weather",
     "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir",
+    "https://www.npr.org/2027/01/01/nx-s1-6099053/rose-bowl-postponed-storm-california",
+    "https://www.npr.org/2027/01/02/nx-s1-6099132/trump-iran-attacks-news-conference",
     "https://www.npr.org/sections/planet-money/2026/10/09/nx-s1-5995606/why-american-investors-love-european-defense-startups",
     "https://www.npr.org/sections/planet-money/2026/10/16/nx-s1-6001828/what-this-bankruptcy-says-about-ai-startups",
     "https://www.npr.org/sections/planet-money/2026/11/02/g-s1-151009/two-economists-studied-californias-billionaire-tax-they-reached-wildly-different-conclusions",
@@ -3777,46 +3807,18 @@
         "impact": "Holiday",
         "forecast": "",
         "previous": ""
+      },
+      {
+        "title": "President Trump Speaks",
+        "country": "USD",
+        "date": "2027-01-02T09:00:00-05:00",
+        "impact": "Medium",
+        "forecast": "",
+        "previous": ""
       }
     ]
   },
   "reports": {
-    "2026-12-20": [
-      {
-        "key": "nv_economy",
-        "label": "증권사 경제분석",
-        "slot": "",
-        "summary": [
-          "ECB, 재융자금리(정책금리) 2.90%로 25bp 인상.",
-          "예금금리(2.75%)와 한계대출금리(3.15%)도 마찬가지로 인상.",
-          "ECB는 에너지 충격이 예상보다 오래 이어지며 단기 물가 상승 압력이 커지고 있어, 높은 에너지 가격이 여타 품목 물가로 전이되는 것을 억제할 필요가 있다고 설명",
-          "올해 경제 성장률 전망치(경제 성장률: 0.9% → 1.1%)와 물가 상승률 전망치 소폭 조정(HICP: 3.0% → 3.1%, Core HICP: 2.5% → 2.4%).",
-          "내년 성장률 전망치(1.4%)는 유지했으나, 물가 상승률 전망치는 큰 폭 상향 조정(HICP: 2.5% → 3.1%, Core HICP: 2.6% → 2.8%)."
-        ],
-        "date": "2026-12-18",
-        "guid": "naver:economy:14151",
-        "title": "ECB, Terminal Rate 도달",
-        "link": "https://stock.naver.com/research/economy/14151",
-        "by": "한화투자증권"
-      },
-      {
-        "key": "nv_invest",
-        "label": "증권사 투자전략",
-        "slot": "",
-        "summary": [
-          "달러화는 주요국 통화 대비 큰 폭 상승 마감.",
-          "미국 11월 핵심 소매판매가 예상치를 상회하고 4분기 성장률 전망치도 상향 조정되면서 견조한 경기 여건과 연준의 추가 긴축 기대가 달러 강세를 뒷받침.",
-          "여기에 기술주 중심의 뉴욕증시 반등으로 미국 자산에 대한 투자 수요가 확대되면서 달러 매수세 강화.",
-          "반면 유로존과 영국의 경제지표 부진으로 주요국의 추가 긴축 기대가 약화되면서 미국과의 통화정책 차별화 부각.",
-          "이에 달러인덱스는 21개월만의 최고치를 기록하고 달러-엔 환율도 162엔을 상회했으나, 단기 급등에 따른 차익실현 경계감도 지속."
-        ],
-        "date": "2026-12-17",
-        "guid": "naver:invest:41180",
-        "title": "12/17 달러, 견조한 지표 속 강세",
-        "link": "https://stock.naver.com/research/invest/41180",
-        "by": "키움증권"
-      }
-    ],
     "2026-12-21": [
       {
         "key": "nv_economy",
@@ -4430,6 +4432,25 @@
         "link": "https://stock.naver.com/research/invest/41277",
         "by": "키움증권"
       }
+    ],
+    "2027-01-03": [
+      {
+        "key": "nv_invest",
+        "label": "증권사 투자전략",
+        "slot": "",
+        "summary": [
+          "1월은 상반기 주도 업종을 결정하는 시기다.",
+          "2027년 1월 지수가 상승하는 조건은 두 가지다.",
+          "두번째는 축소되고 있는 미국 장단기금리차(10yr-2yr)가 연준 기준금리 인상 우려 완화를 기반으로 반등하는 것이다.",
+          "오히려 장단기금리차 역전(마이너스) 국면에서는 기준금리 인상 우려 완화 및 동결 기대감이 형성되면서 S&P500지수(월 평균 수익률 +0.6%)와 코스피(+0.5%)가 반등했고, 이전 낙폭과대였던 …",
+          "2007~26년까지 매년 1월 코스피 상승/하락과 미국 장단기금리차 상승/하락 변수를 조합해 국면을 구분해 1월 주가 수익률을 보면, 모든 국면에서 PER 또는 PBR 하위 10% 기업들이 PER …"
+        ],
+        "date": "2026-12-31",
+        "guid": "naver:invest:41280",
+        "title": "[1월 주식시장 전망과 전략] 오를 주식에는 이유가 있다",
+        "link": "https://stock.naver.com/research/invest/41280",
+        "by": "하나증권"
+      }
     ]
   },
   "reports_used": [
@@ -4592,6 +4613,7 @@
     "naver:invest:41262",
     "naver:invest:41266",
     "naver:invest:41277",
+    "naver:invest:41280",
     "naver:market:38041",
     "naver:market:38056",
     "naver:market:38069",
@@ -4645,7 +4667,6 @@
     "naver:market:38664"
   ],
   "sent": [
-    "2026-12-20",
     "2026-12-21",
     "2026-12-22",
     "2026-12-23",
@@ -4658,33 +4679,10 @@
     "2026-12-30",
     "2026-12-31",
     "2027-01-01",
-    "2027-01-02"
+    "2027-01-02",
+    "2027-01-03"
   ],
   "markets_history": {
-    "2026-12-13": {
-      "KOSPI": "5,064.32",
-      "KOSDAQ": "707.88",
-      "KR 3Y": "3.56%",
-      "US 2Y": "4.76%",
-      "US 10Y": "4.89%",
-      "US 30Y": "5.28%",
-      "10Y-2Y spread": "+13bp",
-      "USD/KRW": "1,325.5",
-      "USD/JPY": "161.20",
-      "USD/EUR": "0.9242",
-      "S&P 500": "7,066.17",
-      "나스닥": "23,587.96",
-      "다우": "48,993.88",
-      "유로스톡스 50": "6,075.43",
-      "니케이 225": "57,564.61",
-      "상해종합": "3,629.10",
-      "항셍": "22,227.41",
-      "WTI": "$77.20",
-      "브렌트유": "$84.77",
-      "금": "$3,743.70",
-      "구리 (경기 선행)": "$5.4640",
-      "VIX (공포 지수)": "23.25"
-    },
     "2026-12-14": {
       "KOSPI": "5,064.32",
       "KOSDAQ": "707.88",
@@ -5097,6 +5095,27 @@
       "VIX (공포 지수)": "17.95"
     },
     "2027-01-02": {
+      "KOSPI": "5,177.80",
+      "KOSDAQ": "779.11",
+      "KR 3Y": "3.51%",
+      "US 2Y": "4.98%",
+      "US 10Y": "5.20%",
+      "US 30Y": "5.58%",
+      "10Y-2Y spread": "+22bp",
+      "USD/KRW": "1,328.3",
+      "USD/JPY": "162.60",
+      "USD/EUR": "0.9447",
+      "S&P 500": "7,265.61",
+      "나스닥": "24,493.17",
+      "다우": "49,520.78",
+      "유로스톡스 50": "6,300.81",
+      "니케이 225": "61,060.46",
+      "상해종합": "3,610.97",
+      "항셍": "22,773.48",
+      "브렌트유": "$90.33",
+      "VIX (공포 지수)": "17.69"
+    },
+    "2027-01-03": {
       "KOSPI": "5,177.80",
       "KOSDAQ": "779.11",
       "KR 3Y": "3.51%",
@@ -9538,24 +9557,6 @@
     "fff00dbd1989"
   ],
   "news_english": {
-    "2026-11-25": [
-      {
-        "en": "rally",
-        "ko": "(주가 등이) 반등·상승하다; 랠리",
-        "sentence": "US president says he ‘convinced’ chipmaker’s board to reinstate CEO, as Nvidia shares fall after previous day’s rally Nvidia staff: what do you think of Jensen Huang’s return as chief executive?",
-        "match": "rally",
-        "link": "https://www.theguardian.com/technology/2026/nov/24/donald-trump-nvidia-stock-jensen-huang-stock-market",
-        "source": "Guardian Business"
-      },
-      {
-        "en": "consumer confidence",
-        "ko": "소비자 신뢰(심리)",
-        "sentence": "Consumer confidence shoots up after Democrats' midterm victories — though inflation worries persist",
-        "match": "Consumer confidence",
-        "link": "https://www.cnbc.com/2026/11/24/consumer-confidence-november-election-midterm.html",
-        "source": "CNBC"
-      }
-    ],
     "2026-11-26": [
       {
         "en": "tariff",
@@ -10077,25 +10078,27 @@
         "link": "https://www.theguardian.com/business/2027/jan/01/city-of-london-wall-street-analysts-predictions-2027-markets-global-economy",
         "source": "Guardian Business"
       }
+    ],
+    "2027-01-03": [
+      {
+        "en": "surge",
+        "ko": "급등하다; 급증",
+        "sentence": "Surge in heating oil prices after strikes on Iran.",
+        "match": "Surge",
+        "link": "https://www.bbc.co.uk/news/articles/cmqll2xvedgno?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business"
+      },
+      {
+        "en": "fossil fuel",
+        "ko": "화석 연료",
+        "sentence": "UN framework aims to generate billions of dollars a year for poor and vulnerable communities hit by the climate crisis A global tax treaty that could force fossil fuel companies to pay for their damage to the climate is being held up by rows over existing tax arrangements among leading countries, th",
+        "match": "fossil fuel",
+        "link": "https://www.theguardian.com/global-development/2027/jan/02/rich-countries-holding-up-global-treaty-to-tax-oil-and-gas-profits-greenpeace-says",
+        "source": "Guardian Business"
+      }
     ]
   },
   "plant": {
-    "2026-12-04": [
-      {
-        "kind": "새 글",
-        "label": "배관기술",
-        "title": "배관 도면의 높이 약어(EL, BOP, CL, TOS)와 기준면 | 배관기술",
-        "link": "https://blog.naver.com/palmarius/224503333785",
-        "summary": "높이 치수를 기준면과 측정점의 짝으로 읽고, 관 바깥지름으로 BOP, CL, TOP을, 슈 높이로 TOS와 BOP를 서로 환산하는 관계를 설명한다. 배관 도면의 높이 치수는 어느 면을 기준으로 어느 점까지 잰 값인지가 함께 적혀야 뜻이 정해진다."
-      },
-      {
-        "kind": "이어 읽기",
-        "label": "플랜트공학",
-        "title": "1. 방사선의 기본개념과 방사선장해방어",
-        "link": "https://blog.naver.com/palmarius/222655485637",
-        "summary": "전자파 또는 입자선 중 직접 또는 간접으로 공기를 전리하는 능력을 가진 물질. 즉, 불안정한 원자핵이 안정한 원자핵으로 변환될 때 방출되는 입자 또는 파동."
-      }
-    ],
     "2026-12-05": [
       {
         "kind": "새 글",
@@ -10558,6 +10561,22 @@
         "title": "유체 기계의 종류와 분류 방법, 펌프의 설치와 운전 시 유의 사항",
         "link": "https://blog.naver.com/palmarius/224121207568",
         "summary": "유체기계의 종류와 분류 방법, 펌프의 설치와 운전 시 유의사항 유체기계란 유체(액체 또는 기체)가 가진 에너지를 기계적인 일(work)로 변환하거나, 반대로 기계적인 일을 유체의 에너지로 변환하는 장치를 총칭한다. 예를 들면 물이나 공기의 흐름을 이용해 프로펠러를 돌려 전기를 만드는 터빈, 모터를 돌려 유체를 강제로 이동시키는 펌프나 팬 등이 유체기계에 해당한다."
+      }
+    ],
+    "2027-01-03": [
+      {
+        "kind": "이어 읽기",
+        "label": "유체역학 온앤오프",
+        "title": "유압 기기의 구성과 특징(장점과 단점)",
+        "link": "https://blog.naver.com/palmarius/224159924091",
+        "summary": "유압과 유압동력을 용어 구분없이 혼용하는 경우가 있으나, 엄밀하게 구분하면 유압 동력(hydraulic power)은 압력과 유량의 곱으로 정의되는 동력이다. 유체동력 시스템은 압력과 유량을 제어하여 유체 에너지를 배관으로 전달한 뒤, 액추에이터에서 힘과 속도 또는 토크와 회전수로 변환하여 기계적 출력을 얻는 체계이다."
+      },
+      {
+        "kind": "이어 읽기",
+        "label": "한눈에 보이는 밸브의 역사",
+        "title": "한눈에 보이는 밸브의 역사 ⑤ :: 리프트형 체크밸브(Lift-type Check Valve), 스윙형 체크밸브(Swing-type Check Valve)",
+        "link": "https://blog.naver.com/palmarius/223869442749",
+        "summary": "<한눈에 보이는 밸브의 역사> 시리즈는 '그림으로 쉽게 배우는 배관 기술(繪とき 配管技術 基礎のきそ)'의 저자 니시노 유우지(西野 悠司)가 일본 배관기술연구협회에서 발표한 77페이지 분량의 '보는 밸브 역사(観る配管の歴史)'를 바탕으로, 일부 내용을 보완하고 사진과 주석을 추가해 재구성한 자료이다. 5️⃣-ⓔ 리프트형 체크밸브(Lift-type Check Valve)"
       }
     ]
   },
@@ -12309,8 +12328,10 @@
     "223867806221",
     "223868310883",
     "223868603760",
+    "223869442749",
     "224120839106",
     "224121207568",
+    "224159924091",
     "224259949147",
     "224260891930",
     "224325868962",
@@ -12336,25 +12357,6 @@
     "224527178468"
   ],
   "blogs": {
-    "2026-12-20": [
-      {
-        "label": "메르의 블로그",
-        "posts": [
-          {
-            "title": "주절주절...자본주의와 감자탕 이야기",
-            "link": "https://blog.naver.com/ranto28/224523135039",
-            "category": "주절주절"
-          },
-          {
-            "title": "옛날 망한회사 이야기 (feat 엔비디아, IBM, 코어위브, 아이텔)",
-            "link": "https://blog.naver.com/ranto28/224522492334",
-            "category": "피드메이커4기(경제)"
-          }
-        ],
-        "more": 0,
-        "home": "https://blog.naver.com/ranto28"
-      }
-    ],
     "2026-12-21": [
       {
         "label": "메르의 블로그",
@@ -12765,6 +12767,25 @@
         "more": 0,
         "home": "https://blog.naver.com/hong8706"
       }
+    ],
+    "2027-01-03": [
+      {
+        "label": "메르의 블로그",
+        "posts": [
+          {
+            "title": "트럼프는 왜 새해 첫날 이란을 공격했을까? (feat. 바히디)",
+            "link": "https://blog.naver.com/ranto28/224540523239",
+            "category": "경제/주식/국제정세/사회"
+          },
+          {
+            "title": "2026년 마지막날 미국 국채가 발작한 이유",
+            "link": "https://blog.naver.com/ranto28/224540073969",
+            "category": "피드메이커4기(경제)"
+          }
+        ],
+        "more": 0,
+        "home": "https://blog.naver.com/ranto28"
+      }
     ]
   },
   "blogs_seen": [
@@ -12866,6 +12887,8 @@
     "https://blog.naver.com/ranto28/224538020706",
     "https://blog.naver.com/ranto28/224539108306",
     "https://blog.naver.com/ranto28/224539637156",
+    "https://blog.naver.com/ranto28/224540073969",
+    "https://blog.naver.com/ranto28/224540523239",
     "https://blog.naver.com/tosoha1/224496213240",
     "https://blog.naver.com/tosoha1/224504310783",
     "https://blog.naver.com/tosoha1/224505730160",
